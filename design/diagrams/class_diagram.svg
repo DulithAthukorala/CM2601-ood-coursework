@@ -1,0 +1,666 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1960" viewBox="0 0 2400 1960">
+<rect x="0" y="0" width="2400" height="1960" fill="#fff"/>
+<rect x="380" y="20" width="284.4" height="124" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="522.2" y="36.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TablePrinter</text>
+<line x1="380" y1="44" x2="664.4" y2="44" stroke="#000" stroke-width="1"/>
+<text x="386.0" y="58.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-out: PrintStream</text>
+<line x1="380" y1="66" x2="664.4" y2="66" stroke="#000" stroke-width="1"/>
+<text x="386.0" y="80.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+printIncidents(incidents: List): void</text>
+<text x="386.0" y="94.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+printIncidentDetails(i): void</text>
+<text x="386.0" y="108.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+printTeams(teams: List): void</text>
+<text x="386.0" y="122.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+printMatches(matches: List): void</text>
+<text x="386.0" y="136.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+printBatchResult(result: BatchResult): void</text>
+<rect x="720" y="20" width="302.7" height="152" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="871.4" y="36.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">InputHelper</text>
+<line x1="720" y1="44" x2="1022.7" y2="44" stroke="#000" stroke-width="1"/>
+<text x="726.0" y="58.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-scanner: Scanner</text>
+<line x1="720" y1="66" x2="1022.7" y2="66" stroke="#000" stroke-width="1"/>
+<text x="726.0" y="80.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readLine(prompt): String</text>
+<text x="726.0" y="94.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readNonBlank(prompt): String</text>
+<text x="726.0" y="108.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readInt(prompt, min: int, max: int): int</text>
+<text x="726.0" y="122.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readYesNo(prompt): boolean</text>
+<text x="726.0" y="136.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readPhone(prompt, required: boolean): String</text>
+<text x="726.0" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readEnum(prompt, options: E[]): E</text>
+<text x="726.0" y="164.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readEnumSet(prompt, options, required): Set&lt;E&gt;</text>
+<rect x="1180" y="20" width="229.5" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1294.8" y="36.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Main</text>
+<line x1="1180" y1="44" x2="1409.5" y2="44" stroke="#000" stroke-width="1"/>
+<text x="1186.0" y="58.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+WORKER_THREADS: int = 4 {readOnly}</text>
+<line x1="1186.0" y1="60.9" x2="1357.3" y2="60.9" stroke="#000" stroke-width="0.8"/>
+<line x1="1180" y1="66" x2="1409.5" y2="66" stroke="#000" stroke-width="1"/>
+<text x="1186.0" y="80.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+main(args: String[]): void</text>
+<line x1="1186.0" y1="82.8" x2="1318.2" y2="82.8" stroke="#000" stroke-width="0.8"/>
+<rect x="380" y="190" width="211.2" height="152" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="485.6" y="206.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000">Menu</text>
+<line x1="380" y1="214" x2="591.2" y2="214" stroke="#000" stroke-width="1"/>
+<text x="386.0" y="228.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#ui: ConsoleUI</text>
+<text x="386.0" y="242.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#input: InputHelper</text>
+<text x="386.0" y="256.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#printer: TablePrinter</text>
+<line x1="380" y1="264" x2="591.2" y2="264" stroke="#000" stroke-width="1"/>
+<text x="386.0" y="278.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">#getTitle(): String</text>
+<text x="386.0" y="292.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">#getOptions(): String[]</text>
+<text x="386.0" y="306.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">#handleChoice(choice: int): void</text>
+<text x="386.0" y="320.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#onEnter(): boolean</text>
+<text x="386.0" y="334.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+run(): void {final}</text>
+<rect x="840" y="230" width="314.9" height="250" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="997.5" y="246.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">ConsoleUI</text>
+<line x1="840" y1="254" x2="1154.9" y2="254" stroke="#000" stroke-width="1"/>
+<text x="846.0" y="268.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-manager: IncidentManager</text>
+<text x="846.0" y="282.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-registry: TeamRegistry</text>
+<text x="846.0" y="296.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-fileManager: FileManager</text>
+<text x="846.0" y="310.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-processor: ConcurrentProcessor</text>
+<text x="846.0" y="324.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-input: InputHelper</text>
+<text x="846.0" y="338.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-printer: TablePrinter</text>
+<text x="846.0" y="352.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-reporterMenu: ReporterMenu</text>
+<text x="846.0" y="366.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-coordinatorMenu: CoordinatorMenu</text>
+<text x="846.0" y="380.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-teamMenu: TeamMenu</text>
+<line x1="840" y1="388" x2="1154.9" y2="388" stroke="#000" stroke-width="1"/>
+<text x="846.0" y="402.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+start(): void</text>
+<text x="846.0" y="416.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+loadData(): void</text>
+<text x="846.0" y="430.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+saveIncidents(): void</text>
+<text x="846.0" y="444.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+saveTeams(): void</text>
+<text x="846.0" y="458.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+saveAll(): void</text>
+<text x="846.0" y="472.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+logActivity(incident, action, performedBy): void</text>
+<rect x="60" y="390" width="253.89999999999998" height="82" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="186.9" y="406.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">ReporterMenu</text>
+<line x1="60" y1="414" x2="313.9" y2="414" stroke="#000" stroke-width="1"/>
+<line x1="60" y1="422" x2="313.9" y2="422" stroke="#000" stroke-width="1"/>
+<text x="66.0" y="436.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#handleChoice(choice: int): void</text>
+<text x="66.0" y="450.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-reportIncident(): void</text>
+<text x="66.0" y="464.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-readReporter(staff: boolean): Reporter</text>
+<rect x="330" y="390" width="241.7" height="236" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="450.9" y="406.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">CoordinatorMenu</text>
+<line x1="330" y1="414" x2="571.7" y2="414" stroke="#000" stroke-width="1"/>
+<text x="336.0" y="428.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-coordinator: RescueCoordinator</text>
+<line x1="330" y1="436" x2="571.7" y2="436" stroke="#000" stroke-width="1"/>
+<text x="336.0" y="450.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#onEnter(): boolean</text>
+<text x="336.0" y="464.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#handleChoice(choice: int): void</text>
+<text x="336.0" y="478.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-viewIncidents(): void</text>
+<text x="336.0" y="492.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-viewIncidentDetails(): void</text>
+<text x="336.0" y="506.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-reassessPriorities(): void</text>
+<text x="336.0" y="520.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-registerTeam(): void</text>
+<text x="336.0" y="534.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-searchTeams(): void</text>
+<text x="336.0" y="548.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-assignTeam(): void</text>
+<text x="336.0" y="562.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-autoAssign(): void</text>
+<text x="336.0" y="576.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-processIncomingReports(): void</text>
+<text x="336.0" y="590.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-updateStatus(): void</text>
+<text x="336.0" y="604.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-generateReport(): void</text>
+<text x="336.0" y="618.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-showMatches(incident, matches): void</text>
+<rect x="590" y="390" width="223.39999999999998" height="110" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="701.7" y="406.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TeamMenu</text>
+<line x1="590" y1="414" x2="813.4" y2="414" stroke="#000" stroke-width="1"/>
+<text x="596.0" y="428.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-team: RescueTeam</text>
+<line x1="590" y1="436" x2="813.4" y2="436" stroke="#000" stroke-width="1"/>
+<text x="596.0" y="450.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#onEnter(): boolean</text>
+<text x="596.0" y="464.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#handleChoice(choice: int): void</text>
+<text x="596.0" y="478.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-readOwnIncident(): RescueIncident</text>
+<text x="596.0" y="492.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-updateStatus(): void</text>
+<rect x="1230" y="250" width="333.2" height="180" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1396.6" y="266.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">ConcurrentProcessor</text>
+<line x1="1230" y1="274" x2="1563.2" y2="274" stroke="#000" stroke-width="1"/>
+<text x="1236.0" y="288.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-manager: IncidentManager</text>
+<text x="1236.0" y="302.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-threadCount: int</text>
+<line x1="1230" y1="310" x2="1563.2" y2="310" stroke="#000" stroke-width="1"/>
+<text x="1236.0" y="324.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+processIncomingReports(rows: List&lt;CsvRow&gt;)</text>
+<text x="1236.0" y="338.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : BatchResult</text>
+<text x="1236.0" y="352.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+processReport(row: CsvRow): RescueIncident</text>
+<text x="1236.0" y="366.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+recalculatePriorities(incidents: List): BatchResult</text>
+<text x="1236.0" y="380.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+searchTeamsForPending(): BatchResult</text>
+<text x="1236.0" y="394.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+findMatchesInParallel(incidents, result): Map</text>
+<text x="1236.0" y="408.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+autoAssignPending(by: RescueCoordinator)</text>
+<text x="1236.0" y="422.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : BatchResult</text>
+<rect x="1630" y="250" width="186.79999999999998" height="152" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1723.4" y="266.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">BatchResult</text>
+<line x1="1630" y1="274" x2="1816.8" y2="274" stroke="#000" stroke-width="1"/>
+<text x="1636.0" y="288.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-title: String</text>
+<text x="1636.0" y="302.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-succeeded: List&lt;String&gt;</text>
+<text x="1636.0" y="316.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-failed: List&lt;String&gt;</text>
+<text x="1636.0" y="330.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-threadNames: Set&lt;String&gt;</text>
+<text x="1636.0" y="344.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-elapsedMillis: long</text>
+<line x1="1630" y1="352" x2="1816.8" y2="352" stroke="#000" stroke-width="1"/>
+<text x="1636.0" y="366.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addSuccess(message): void</text>
+<text x="1636.0" y="380.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addFailure(message): void</text>
+<text x="1636.0" y="394.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+recordCurrentThread(): void</text>
+<rect x="20" y="680" width="369.79999999999995" height="194" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="204.9" y="696.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">FileManager</text>
+<line x1="20" y1="704" x2="389.79999999999995" y2="704" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="718.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-dataDir: Path</text>
+<line x1="20" y1="726" x2="389.79999999999995" y2="726" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="740.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+loadTeams(registry: TeamRegistry): LoadResult&lt;RescueTeam&gt;</text>
+<text x="26.0" y="754.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+loadIncidents(manager: IncidentManager)</text>
+<text x="26.0" y="768.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : LoadResult&lt;RescueIncident&gt;</text>
+<text x="26.0" y="782.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+saveTeams(teams: Collection): void</text>
+<text x="26.0" y="796.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+saveIncidents(incidents: Collection): void</text>
+<text x="26.0" y="810.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+appendActivityLog(incident, action, performedBy): void</text>
+<text x="26.0" y="824.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+readIncomingReports(file: Path): List&lt;CsvRow&gt;</text>
+<text x="26.0" y="838.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+buildReportText(incidents: List): String</text>
+<text x="26.0" y="852.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+writeRescueReport(incidents: List): Path</text>
+<text x="26.0" y="866.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-writeAtomically(target, header, lines): void</text>
+<rect x="20" y="940" width="162.39999999999998" height="124" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="101.2" y="956.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">LoadResult&lt;T&gt;</text>
+<line x1="20" y1="964" x2="182.39999999999998" y2="964" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="978.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-items: List&lt;T&gt;</text>
+<text x="26.0" y="992.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-errors: List&lt;String&gt;</text>
+<line x1="20" y1="1000" x2="182.39999999999998" y2="1000" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="1014.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addItem(item: T): void</text>
+<text x="26.0" y="1028.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addError(message): void</text>
+<text x="26.0" y="1042.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getLoadedCount(): int</text>
+<text x="26.0" y="1056.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRejectedCount(): int</text>
+<rect x="215" y="940" width="272.2" height="110" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="351.1" y="956.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">CsvRow</text>
+<line x1="215" y1="964" x2="487.2" y2="964" stroke="#000" stroke-width="1"/>
+<text x="221.0" y="978.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-fileName: String</text>
+<text x="221.0" y="992.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-lineNumber: int</text>
+<text x="221.0" y="1006.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-line: String</text>
+<line x1="215" y1="1014" x2="487.2" y2="1014" stroke="#000" stroke-width="1"/>
+<text x="221.0" y="1028.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getFields(expectedColumns: int): String[]</text>
+<text x="221.0" y="1042.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+error(detail): InvalidCsvDataException</text>
+<rect x="500" y="680" width="440" height="404" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="720.0" y="696.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">IncidentManager</text>
+<line x1="500" y1="704" x2="940" y2="704" stroke="#000" stroke-width="1"/>
+<text x="506.0" y="718.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-incidents: Map&lt;String, RescueIncident&gt;</text>
+<text x="506.0" y="732.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-idCounter: AtomicInteger</text>
+<text x="506.0" y="746.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-priorityCalculator: PriorityCalculator</text>
+<text x="506.0" y="760.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-teamMatcher: TeamMatcher</text>
+<text x="506.0" y="774.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-teamRegistry: TeamRegistry</text>
+<line x1="500" y1="782" x2="940" y2="782" stroke="#000" stroke-width="1"/>
+<text x="506.0" y="796.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+IncidentManager(registry: TeamRegistry)</text>
+<text x="506.0" y="810.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+IncidentManager(registry, calculator, matcher)</text>
+<text x="506.0" y="824.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+generateIncidentId(): String</text>
+<text x="506.0" y="838.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+reportIncident(category, species, condition, location,</text>
+<text x="506.0" y="852.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      count, danger, needs, reporter): RescueIncident</text>
+<text x="506.0" y="866.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+reportIncident(category, species, condition, location,</text>
+<text x="506.0" y="880.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      reporter): RescueIncident</text>
+<text x="506.0" y="894.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addIncident(incident: RescueIncident): void</text>
+<text x="506.0" y="908.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getIncident(id: String): RescueIncident</text>
+<text x="506.0" y="922.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getAllIncidents(): List&lt;RescueIncident&gt;</text>
+<text x="506.0" y="936.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getAllByPriority(): List&lt;RescueIncident&gt;</text>
+<text x="506.0" y="950.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getPendingByPriority(): List&lt;RescueIncident&gt;</text>
+<text x="506.0" y="964.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getIncidentsForTeam(teamId: String): List&lt;RescueIncident&gt;</text>
+<text x="506.0" y="978.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+assessPriority(incidentId: String): PriorityLevel</text>
+<text x="506.0" y="992.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+findSuitableTeams(incidentId: String): List&lt;TeamMatch&gt;</text>
+<text x="506.0" y="1006.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+assignTeam(incidentId, teamId, by: RescueCoordinator)</text>
+<text x="506.0" y="1020.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : void {synchronized}</text>
+<text x="506.0" y="1034.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+updateStatus(incidentId, next: IncidentStatus, teamId)</text>
+<text x="506.0" y="1048.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : void {synchronized}</text>
+<text x="506.0" y="1062.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+restoreAssignment(incident, teamId): void</text>
+<text x="506.0" y="1076.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+countByStatus(): Map&lt;IncidentStatus, Integer&gt;</text>
+<rect x="1010" y="690" width="308.79999999999995" height="124" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1164.4" y="706.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">PriorityCalculator</text>
+<line x1="1010" y1="714" x2="1318.8" y2="714" stroke="#000" stroke-width="1"/>
+<text x="1016.0" y="728.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+MAX_SCORE: int = 100 {readOnly}</text>
+<line x1="1016.0" y1="730.9" x2="1172.6" y2="730.9" stroke="#000" stroke-width="0.8"/>
+<text x="1016.0" y="742.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-strategy: PriorityStrategy</text>
+<line x1="1010" y1="750" x2="1318.8" y2="750" stroke="#000" stroke-width="1"/>
+<text x="1016.0" y="764.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+PriorityCalculator()</text>
+<text x="1016.0" y="778.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+PriorityCalculator(strategy: PriorityStrategy)</text>
+<text x="1016.0" y="792.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+assess(incident: RescueIncident): PriorityLevel</text>
+<text x="1016.0" y="806.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+setStrategy(strategy: PriorityStrategy): void</text>
+<rect x="1010" y="830" width="302.7" height="96" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1161.3" y="846.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TeamMatcher</text>
+<line x1="1010" y1="854" x2="1312.7" y2="854" stroke="#000" stroke-width="1"/>
+<line x1="1010" y1="862" x2="1312.7" y2="862" stroke="#000" stroke-width="1"/>
+<text x="1016.0" y="876.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+findSuitableTeams(incident, teams: Collection)</text>
+<text x="1016.0" y="890.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : List&lt;TeamMatch&gt;</text>
+<text x="1016.0" y="904.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getUnsuitableReason(incident, team): String</text>
+<text x="1016.0" y="918.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+checkAssignable(incident, team): void</text>
+<rect x="1010" y="960" width="241.7" height="124" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1130.8" y="976.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TeamRegistry</text>
+<line x1="1010" y1="984" x2="1251.7" y2="984" stroke="#000" stroke-width="1"/>
+<text x="1016.0" y="998.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-teams: Map&lt;String, RescueTeam&gt;</text>
+<line x1="1010" y1="1006" x2="1251.7" y2="1006" stroke="#000" stroke-width="1"/>
+<text x="1016.0" y="1020.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+registerTeam(team: RescueTeam): void</text>
+<text x="1016.0" y="1034.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getTeam(teamId: String): RescueTeam</text>
+<text x="1016.0" y="1048.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+contains(teamId: String): boolean</text>
+<text x="1016.0" y="1062.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getAllTeams(): List&lt;RescueTeam&gt;</text>
+<text x="1016.0" y="1076.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+suggestNextId(): String</text>
+<rect x="1390" y="690" width="296.59999999999997" height="82" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1538.3" y="706.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«interface»</text>
+<text x="1538.3" y="720.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">PriorityStrategy</text>
+<line x1="1390" y1="728" x2="1686.6" y2="728" stroke="#000" stroke-width="1"/>
+<line x1="1390" y1="736" x2="1686.6" y2="736" stroke="#000" stroke-width="1"/>
+<text x="1396.0" y="750.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+calculateScore(incident: RescueIncident): int</text>
+<text x="1396.0" y="764.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getName(): String</text>
+<rect x="1750" y="690" width="296.59999999999997" height="96" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1898.3" y="706.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">WeightedPriorityStrategy</text>
+<line x1="1750" y1="714" x2="2046.6" y2="714" stroke="#000" stroke-width="1"/>
+<text x="1756.0" y="728.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+DANGER_POINTS: int = 30 {readOnly}</text>
+<line x1="1756.0" y1="730.9" x2="1927.3" y2="730.9" stroke="#000" stroke-width="0.8"/>
+<line x1="1750" y1="736" x2="2046.6" y2="736" stroke="#000" stroke-width="1"/>
+<text x="1756.0" y="750.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+calculateScore(incident: RescueIncident): int</text>
+<text x="1756.0" y="764.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getName(): String</text>
+<text x="1756.0" y="778.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-countPoints(numberOfAnimals: int): int</text>
+<rect x="1390" y="830" width="150.2" height="96" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1465.1" y="846.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TeamMatch</text>
+<line x1="1390" y1="854" x2="1540.2" y2="854" stroke="#000" stroke-width="1"/>
+<text x="1396.0" y="868.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-team: RescueTeam</text>
+<text x="1396.0" y="882.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-matchScore: int</text>
+<line x1="1390" y1="890" x2="1540.2" y2="890" stroke="#000" stroke-width="1"/>
+<text x="1396.0" y="904.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getTeam(): RescueTeam</text>
+<text x="1396.0" y="918.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getMatchScore(): int</text>
+<rect x="20" y="1150" width="229.5" height="96" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="134.8" y="1166.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Location</text>
+<line x1="20" y1="1174" x2="249.5" y2="1174" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="1188.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-description: String</text>
+<text x="26.0" y="1202.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-environment: EnvironmentType</text>
+<line x1="20" y1="1210" x2="249.5" y2="1210" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="1224.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+Location(description: String,</text>
+<text x="26.0" y="1238.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      environment: EnvironmentType)</text>
+<rect x="20" y="1330" width="321.0" height="152" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="180.5" y="1346.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000">Animal</text>
+<line x1="20" y1="1354" x2="341.0" y2="1354" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="1368.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-species: String</text>
+<line x1="20" y1="1376" x2="341.0" y2="1376" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="1390.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#Animal(species: String)</text>
+<text x="26.0" y="1404.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+create(category: AnimalCategory, species: String)</text>
+<line x1="26.0" y1="1406.8" x2="270.8" y2="1406.8" stroke="#000" stroke-width="0.8"/>
+<text x="26.0" y="1418.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : Animal</text>
+<line x1="45.8" y1="1420.8" x2="85.0" y2="1420.8" stroke="#000" stroke-width="0.8"/>
+<text x="26.0" y="1432.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">+getCategory(): AnimalCategory</text>
+<text x="26.0" y="1446.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">+getRequiredSkill(): RescueSkill</text>
+<text x="26.0" y="1460.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">+getVulnerabilityModifier(): int</text>
+<text x="26.0" y="1474.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">+getHandlingAdvice(): String</text>
+<rect x="20" y="1600" width="211.2" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="125.6" y="1616.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Bird</text>
+<line x1="20" y1="1624" x2="231.2" y2="1624" stroke="#000" stroke-width="1"/>
+<line x1="20" y1="1632" x2="231.2" y2="1632" stroke="#000" stroke-width="1"/>
+<text x="26.0" y="1646.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRequiredSkill(): RescueSkill</text>
+<text x="26.0" y="1660.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getVulnerabilityModifier(): int</text>
+<rect x="245" y="1600" width="211.2" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="350.6" y="1616.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Reptile</text>
+<line x1="245" y1="1624" x2="456.2" y2="1624" stroke="#000" stroke-width="1"/>
+<line x1="245" y1="1632" x2="456.2" y2="1632" stroke="#000" stroke-width="1"/>
+<text x="251.0" y="1646.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRequiredSkill(): RescueSkill</text>
+<text x="251.0" y="1660.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getVulnerabilityModifier(): int</text>
+<rect x="470" y="1600" width="211.2" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="575.6" y="1616.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Mammal</text>
+<line x1="470" y1="1624" x2="681.2" y2="1624" stroke="#000" stroke-width="1"/>
+<line x1="470" y1="1632" x2="681.2" y2="1632" stroke="#000" stroke-width="1"/>
+<text x="476.0" y="1646.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRequiredSkill(): RescueSkill</text>
+<text x="476.0" y="1660.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getVulnerabilityModifier(): int</text>
+<rect x="460" y="1150" width="449.09999999999997" height="376" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="684.5" y="1166.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">RescueIncident</text>
+<line x1="460" y1="1174" x2="909.0999999999999" y2="1174" stroke="#000" stroke-width="1"/>
+<text x="466.0" y="1188.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-incidentId: String</text>
+<text x="466.0" y="1202.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-animal: Animal</text>
+<text x="466.0" y="1216.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-condition: AnimalCondition</text>
+<text x="466.0" y="1230.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-location: Location</text>
+<text x="466.0" y="1244.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-numberOfAnimals: int</text>
+<text x="466.0" y="1258.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-immediateDanger: boolean</text>
+<text x="466.0" y="1272.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-specialRequirements: Set&lt;EquipmentType&gt;</text>
+<text x="466.0" y="1286.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-reporter: Reporter</text>
+<text x="466.0" y="1300.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-reportedAt: LocalDateTime</text>
+<text x="466.0" y="1314.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-status: IncidentStatus</text>
+<text x="466.0" y="1328.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-priorityScore: int</text>
+<text x="466.0" y="1342.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-priorityLevel: PriorityLevel</text>
+<text x="466.0" y="1356.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-assignedTeam: RescueTeam</text>
+<line x1="460" y1="1364" x2="909.0999999999999" y2="1364" stroke="#000" stroke-width="1"/>
+<text x="466.0" y="1378.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+RescueIncident(id, category, species, condition, location,</text>
+<text x="466.0" y="1392.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      count, danger, needs, reporter)</text>
+<text x="466.0" y="1406.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+RescueIncident(..., reportedAt: LocalDateTime, status: IncidentStatus)</text>
+<text x="466.0" y="1420.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getId(): String</text>
+<text x="466.0" y="1434.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRequiredSkills(): Set&lt;RescueSkill&gt;</text>
+<text x="466.0" y="1448.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+setPriority(score: int, level: PriorityLevel): void</text>
+<text x="466.0" y="1462.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+assignTeam(team: RescueTeam): void</text>
+<text x="466.0" y="1476.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+restoreTeam(team: RescueTeam): void</text>
+<text x="466.0" y="1490.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+changeStatus(next: IncidentStatus): void</text>
+<text x="466.0" y="1504.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+toCsvRow(): String</text>
+<text x="466.0" y="1518.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+compareTo(other: RescueIncident): int</text>
+<rect x="998" y="1300" width="113.6" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1054.8" y="1316.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«interface»</text>
+<text x="1054.8" y="1330.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Identifiable</text>
+<line x1="998" y1="1338" x2="1111.6" y2="1338" stroke="#000" stroke-width="1"/>
+<line x1="998" y1="1346" x2="1111.6" y2="1346" stroke="#000" stroke-width="1"/>
+<text x="1004.0" y="1360.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getId(): String</text>
+<rect x="989" y="1400" width="131.89999999999998" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1055.0" y="1416.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«interface»</text>
+<text x="1055.0" y="1430.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">CsvSerializable</text>
+<line x1="989" y1="1438" x2="1120.9" y2="1438" stroke="#000" stroke-width="1"/>
+<line x1="989" y1="1446" x2="1120.9" y2="1446" stroke="#000" stroke-width="1"/>
+<text x="995.0" y="1460.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+toCsvRow(): String</text>
+<rect x="1200" y="1150" width="382.0" height="432" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1391.0" y="1166.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">RescueTeam</text>
+<line x1="1200" y1="1174" x2="1582.0" y2="1174" stroke="#000" stroke-width="1"/>
+<text x="1206.0" y="1188.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-teamId: String {readOnly}</text>
+<text x="1206.0" y="1202.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-name: String</text>
+<text x="1206.0" y="1216.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-maxIncidents: int</text>
+<text x="1206.0" y="1230.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-status: TeamStatus</text>
+<text x="1206.0" y="1244.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-members: List&lt;TeamMember&gt;</text>
+<text x="1206.0" y="1258.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-categories: Set&lt;AnimalCategory&gt;</text>
+<text x="1206.0" y="1272.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-skills: Set&lt;RescueSkill&gt;</text>
+<text x="1206.0" y="1286.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-equipment: List&lt;Equipment&gt;</text>
+<text x="1206.0" y="1300.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-activeIncidents: List&lt;RescueIncident&gt;</text>
+<line x1="1200" y1="1308" x2="1582.0" y2="1308" stroke="#000" stroke-width="1"/>
+<text x="1206.0" y="1322.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+RescueTeam(teamId: String, name: String, maxIncidents: int)</text>
+<text x="1206.0" y="1336.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addMember(name, phone, role): TeamMember</text>
+<text x="1206.0" y="1350.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+removeMember(memberName: String): boolean</text>
+<text x="1206.0" y="1364.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addCategory(category: AnimalCategory): void</text>
+<text x="1206.0" y="1378.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addSkill(skill: RescueSkill): void</text>
+<text x="1206.0" y="1392.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addEquipment(item: Equipment): void</text>
+<text x="1206.0" y="1406.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+removeEquipment(type: EquipmentType): Equipment</text>
+<text x="1206.0" y="1420.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+canHandle(category: AnimalCategory): boolean</text>
+<text x="1206.0" y="1434.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+hasAllSkills(required: Set): boolean</text>
+<text x="1206.0" y="1448.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getMissingEquipment(required: Set)</text>
+<text x="1206.0" y="1462.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : Set&lt;EquipmentType&gt;</text>
+<text x="1206.0" y="1476.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+isAvailableForWork(): boolean</text>
+<text x="1206.0" y="1490.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+addIncident(incident: RescueIncident)</text>
+<text x="1206.0" y="1504.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : void {synchronized}</text>
+<text x="1206.0" y="1518.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+removeIncident(incident: RescueIncident)</text>
+<text x="1206.0" y="1532.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">      : void {synchronized}</text>
+<text x="1206.0" y="1546.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+setStatus(newStatus: TeamStatus): void</text>
+<text x="1206.0" y="1560.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+validate(): void</text>
+<text x="1206.0" y="1574.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+toCsvRow(): String</text>
+<rect x="1680" y="1150" width="296.59999999999997" height="124" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1828.3" y="1166.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Equipment</text>
+<line x1="1680" y1="1174" x2="1976.6" y2="1174" stroke="#000" stroke-width="1"/>
+<text x="1686.0" y="1188.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-type: EquipmentType</text>
+<text x="1686.0" y="1202.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-quantity: int</text>
+<line x1="1680" y1="1210" x2="1976.6" y2="1210" stroke="#000" stroke-width="1"/>
+<text x="1686.0" y="1224.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+Equipment(type: EquipmentType, quantity: int)</text>
+<text x="1686.0" y="1238.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+Equipment(type: EquipmentType)</text>
+<text x="1686.0" y="1252.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+toCsv(): String</text>
+<text x="1686.0" y="1266.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+parse(text: String): Equipment</text>
+<line x1="1686.0" y1="1268.8" x2="1837.7" y2="1268.8" stroke="#000" stroke-width="0.8"/>
+<rect x="1690" y="1370" width="235.6" height="110" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1807.8" y="1386.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000">Person</text>
+<line x1="1690" y1="1394" x2="1925.6" y2="1394" stroke="#000" stroke-width="1"/>
+<text x="1696.0" y="1408.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-name: String</text>
+<text x="1696.0" y="1422.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-phone: String</text>
+<line x1="1690" y1="1430" x2="1925.6" y2="1430" stroke="#000" stroke-width="1"/>
+<text x="1696.0" y="1444.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">#Person(name: String, phone: String)</text>
+<text x="1696.0" y="1458.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+setPhone(phone: String): void</text>
+<text x="1696.0" y="1472.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-style="italic" fill="#000">+getRole(): String</text>
+<rect x="1610" y="1580" width="125.8" height="82" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1672.9" y="1596.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TeamMember</text>
+<line x1="1610" y1="1604" x2="1735.8" y2="1604" stroke="#000" stroke-width="1"/>
+<text x="1616.0" y="1618.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-role: String</text>
+<line x1="1610" y1="1626" x2="1735.8" y2="1626" stroke="#000" stroke-width="1"/>
+<text x="1616.0" y="1640.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRole(): String</text>
+<text x="1616.0" y="1654.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+toCsv(): String</text>
+<rect x="1760" y="1580" width="192.89999999999998" height="110" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1856.5" y="1596.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Reporter</text>
+<line x1="1760" y1="1604" x2="1952.9" y2="1604" stroke="#000" stroke-width="1"/>
+<text x="1766.0" y="1618.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-email: String</text>
+<line x1="1760" y1="1626" x2="1952.9" y2="1626" stroke="#000" stroke-width="1"/>
+<text x="1766.0" y="1640.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+Reporter(name, phone, email)</text>
+<text x="1766.0" y="1654.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+Reporter(name, phone)</text>
+<text x="1766.0" y="1668.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getContactDetails(): String</text>
+<text x="1766.0" y="1682.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRole(): String</text>
+<rect x="1980" y="1580" width="260.0" height="96" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2110.0" y="1596.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">RescueCoordinator</text>
+<line x1="1980" y1="1604" x2="2240.0" y2="1604" stroke="#000" stroke-width="1"/>
+<text x="1986.0" y="1618.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">-staffId: String</text>
+<line x1="1980" y1="1626" x2="2240.0" y2="1626" stroke="#000" stroke-width="1"/>
+<text x="1986.0" y="1640.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+RescueCoordinator(name, phone, staffId)</text>
+<text x="1986.0" y="1654.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+RescueCoordinator(name, staffId)</text>
+<text x="1986.0" y="1668.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRole(): String</text>
+<rect x="2080" y="230" width="95.2" height="20" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="2080" y="250" width="300" height="844" fill="none" stroke="#000" stroke-width="1"/>
+<text x="2088.0" y="243.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">enumerations</text>
+<rect x="2095" y="268" width="270" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="284.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="298.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">AnimalCategory</text>
+<line x1="2095" y1="306" x2="2365" y2="306" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="320.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">BIRD, REPTILE, MAMMAL</text>
+<rect x="2095" y="352" width="270" height="96" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="368.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="382.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">AnimalCondition</text>
+<line x1="2095" y1="390" x2="2365" y2="390" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="404.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">INJURED(40), TRAPPED(35),</text>
+<text x="2101.0" y="418.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">ABANDONED(25), DISPLACED(15)</text>
+<line x1="2095" y1="426" x2="2365" y2="426" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="440.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getSeverityPoints(): int</text>
+<rect x="2095" y="464" width="270" height="110" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="480.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="494.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">EnvironmentType</text>
+<line x1="2095" y1="502" x2="2365" y2="502" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="516.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">ROAD, WATER, ROOFTOP,</text>
+<text x="2101.0" y="530.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">TREE, RESIDENTIAL, PARK</text>
+<line x1="2095" y1="538" x2="2365" y2="538" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="552.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRiskPoints(): int</text>
+<text x="2101.0" y="566.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+getRequiredSkill(): RescueSkill</text>
+<rect x="2095" y="590" width="270" height="124" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="606.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="620.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">IncidentStatus</text>
+<line x1="2095" y1="628" x2="2365" y2="628" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="642.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">PENDING_ASSIGNMENT, ASSIGNED,</text>
+<text x="2101.0" y="656.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">IN_PROGRESS, COMPLETED, CANCELLED</text>
+<line x1="2095" y1="664" x2="2365" y2="664" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="678.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+canMoveTo(next: IncidentStatus): boolean</text>
+<text x="2101.0" y="692.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+isActive(): boolean</text>
+<text x="2101.0" y="706.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+isClosed(): boolean</text>
+<rect x="2095" y="730" width="270" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="746.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="760.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TeamStatus</text>
+<line x1="2095" y1="768" x2="2365" y2="768" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="782.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">AVAILABLE, ASSIGNED, UNAVAILABLE</text>
+<rect x="2095" y="814" width="270" height="96" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="830.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="844.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">PriorityLevel</text>
+<line x1="2095" y1="852" x2="2365" y2="852" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="866.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">CRITICAL(75), HIGH(55),</text>
+<text x="2101.0" y="880.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">MEDIUM(35), LOW(0)</text>
+<line x1="2095" y1="888" x2="2365" y2="888" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="902.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+fromScore(score: int): PriorityLevel</text>
+<line x1="2101.0" y1="904.9" x2="2282.1" y2="904.9" stroke="#000" stroke-width="0.8"/>
+<rect x="2095" y="926" width="270" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="942.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="956.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">RescueSkill</text>
+<line x1="2095" y1="964" x2="2365" y2="964" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="978.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">AVIAN_HANDLING, REPTILE_HANDLING, ...</text>
+<rect x="2095" y="1010" width="270" height="68" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2230.0" y="1026.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="2230.0" y="1040.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">EquipmentType</text>
+<line x1="2095" y1="1048" x2="2365" y2="1048" stroke="#000" stroke-width="1"/>
+<text x="2101.0" y="1062.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">ANIMAL_CARRIER, LADDER, NET, BOAT, ...</text>
+<rect x="20" y="1735" width="75.4" height="20" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="20" y="1755" width="2360" height="190" fill="none" stroke="#000" stroke-width="1"/>
+<text x="28.0" y="1748.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">exception</text>
+<rect x="1073.05" y="1770" width="253.89999999999998" height="54" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1200.0" y="1786.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">RescueSystemException</text>
+<line x1="1073.05" y1="1794" x2="1326.9499999999998" y2="1794" stroke="#000" stroke-width="1"/>
+<line x1="1073.05" y1="1802" x2="1326.9499999999998" y2="1802" stroke="#000" stroke-width="1"/>
+<text x="1079.0" y="1816.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">+RescueSystemException(message: String)</text>
+<rect x="40" y="1895" width="198.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="139.0" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">InvalidAnimalTypeException</text>
+<line x1="40" y1="1919" x2="238.0" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="266.2" y="1895" width="184.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="358.2" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">InvalidPriorityException</text>
+<line x1="266.2" y1="1919" x2="450.2" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="478.4" y="1895" width="184.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="570.4" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">MissingLocationException</text>
+<line x1="478.4" y1="1919" x2="662.4" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="690.5999999999999" y="1895" width="156.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="768.6" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">InvalidTeamException</text>
+<line x1="690.5999999999999" y1="1919" x2="846.5999999999999" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="874.8" y="1895" width="198.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="973.8" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">DuplicateIncidentException</text>
+<line x1="874.8" y1="1919" x2="1072.8" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="1101.0" y="1895" width="177.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1189.5" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">InvalidCsvDataException</text>
+<line x1="1101.0" y1="1919" x2="1278.0" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="1306.2" y="1895" width="135.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1373.7" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">DataFileException</text>
+<line x1="1306.2" y1="1919" x2="1441.2" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="1469.4" y="1895" width="184.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1561.4" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">TeamUnavailableException</text>
+<line x1="1469.4" y1="1919" x2="1653.4" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="1681.6000000000001" y="1895" width="191.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1777.1" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">MissingEquipmentException</text>
+<line x1="1681.6000000000001" y1="1919" x2="1872.6000000000001" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="1900.8000000000002" y="1895" width="240.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2020.8" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">InvalidStatusTransitionException</text>
+<line x1="1900.8000000000002" y1="1919" x2="2140.8" y2="1919" stroke="#000" stroke-width="1"/>
+<rect x="2169.0" y="1895" width="191.0" height="32" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="2264.5" y="1911.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">IncidentNotFoundException</text>
+<line x1="2169.0" y1="1919" x2="2360.0" y2="1919" stroke="#000" stroke-width="1"/>
+<path d="M 1440,20 L 2048,20 L 2060,32 L 2060,170 L 1440,170 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="2048,20 2048,32 2060,32" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1448.0" y="39.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">Notes</text>
+<text x="1448.0" y="53.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">- Attributes are listed exactly as declared in the Java code; association lines show</text>
+<text x="1448.0" y="67.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">  the same references with their multiplicities.</text>
+<text x="1448.0" y="81.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">- ConsoleUI.registry, CoordinatorMenu.coordinator and TeamMenu.team are drawn as</text>
+<text x="1448.0" y="95.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">  attributes only, to avoid long crossing lines. Enumerations are attribute types.</text>
+<text x="1448.0" y="109.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">- RescueSystemException extends java.lang.Exception (checked).</text>
+<text x="1448.0" y="123.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">- Left out for readability: CsvUtil, EnumText, AppLogger, InputClosedException.</text>
+<text x="1448.0" y="137.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">- {synchronized} marks operations that are safe to call from worker threads.</text>
+<polyline points="139.0,1895.0 139.0,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="358.2,1895.0 358.2,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="570.4,1895.0 570.4,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="768.6,1895.0 768.6,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="973.8,1895.0 973.8,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1189.5,1895.0 1189.5,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1373.7,1895.0 1373.7,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1561.4,1895.0 1561.4,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1777.1,1895.0 1777.1,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="2020.8,1895.0 2020.8,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="2264.5,1895.0 2264.5,1862.0 1200.0,1862.0 1200.0,1836.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1200.0,1824.0 L 1206.6,1836.0 L 1193.4,1836.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1180.0,47.0 1100.0,47.0 1100.0,230.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="1095.0,220.0 1100.0,230.0 1105.0,220.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="1087.0" y="39.5" width="54.4" height="15.0" fill="#fff"/><text x="1114.2" y="50.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">«create»</text>
+<polyline points="824.0,300.0 591.2,300.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 840.0,300.0 L 832.0,305.0 L 824.0,300.0 L 832.0,295.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="834.0" y="293.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<text x="597.2" y="293.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">3</text>
+<polyline points="960.0,214.0 960.0,172.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="964.0,180.0 960.0,172.0 956.0,180.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 960.0,230.0 L 955.0,222.0 L 960.0,214.0 L 965.0,222.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="955.0" y="211.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<text x="965.0" y="197.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<polyline points="870.0,214.0 870.0,200.0 620.0,200.0 620.0,144.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="624.0,152.0 620.0,144.0 616.0,152.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 870.0,230.0 L 865.0,222.0 L 870.0,214.0 L 875.0,222.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="875.0" y="211.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="625.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<polyline points="450.0,190.0 450.0,144.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="454.0,152.0 450.0,144.0 446.0,152.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="455.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">0..*</text>
+<text x="445.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="380.0,250.0 355.0,250.0 355.0,8.0 870.0,8.0 870.0,20.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="866.0,12.0 870.0,20.0 874.0,12.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="374.0" y="243.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">0..*</text>
+<text x="875.0" y="1.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<polyline points="186.9,390.0 186.9,366.0 485.6,366.0 485.6,354.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 485.6,342.0 L 492.2,354.0 L 479.0,354.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="450.9,390.0 450.9,366.0 485.6,366.0 485.6,354.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 485.6,342.0 L 492.2,354.0 L 479.0,354.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="701.7,390.0 701.7,366.0 485.6,366.0 485.6,354.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 485.6,342.0 L 492.2,354.0 L 479.0,354.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1154.9,330.0 1230.0,330.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1222.0,334.0 1230.0,330.0 1222.0,326.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1160.9" y="343.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="1224.0" y="343.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="1563.2,320.0 1630.0,320.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="1620.0,325.0 1630.0,320.0 1620.0,315.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="1569.4" y="312.5" width="54.4" height="15.0" fill="#fff"/><text x="1596.6" y="323.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">«create»</text>
+<polyline points="860.0,480.0 860.0,660.0 200.0,660.0 200.0,680.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="196.0,672.0 200.0,680.0 204.0,672.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="855.0" y="505.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<text x="195.0" y="661.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="885.0,480.0 885.0,680.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="881.0,672.0 885.0,680.0 889.0,672.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="890.0" y="505.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="880.0" y="661.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="1260.0,430.0 1260.0,650.0 920.0,650.0 920.0,680.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="916.0,672.0 920.0,680.0 924.0,672.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="455.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">0..1</text>
+<text x="925.0" y="661.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<polyline points="100.0,874.0 100.0,940.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="95.0,930.0 100.0,940.0 105.0,930.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="72.8" y="899.5" width="54.4" height="15.0" fill="#fff"/><text x="100.0" y="910.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">«create»</text>
+<polyline points="330.0,874.0 330.0,940.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="325.0,930.0 330.0,940.0 335.0,930.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="302.8" y="899.5" width="54.4" height="15.0" fill="#fff"/><text x="330.0" y="910.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">«create»</text>
+<polyline points="940.0,740.0 1010.0,740.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1002.0,744.0 1010.0,740.0 1002.0,736.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="946.0" y="753.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="1004.0" y="753.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="940.0,870.0 1010.0,870.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1002.0,874.0 1010.0,870.0 1002.0,866.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="946.0" y="883.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="1004.0" y="883.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="940.0,1000.0 1010.0,1000.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1002.0,1004.0 1010.0,1000.0 1002.0,996.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="946.0" y="1013.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="1004.0" y="1013.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="1318.8,730.0 1390.0,730.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1382.0,734.0 1390.0,730.0 1382.0,726.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1324.8" y="743.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">0..*</text>
+<text x="1384.0" y="743.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="1750.0,730.0 1698.6,730.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 1686.6,730.0 L 1698.6,723.4 L 1698.6,736.6 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1312.7,870.0 1390.0,870.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="1380.0,875.0 1390.0,870.0 1380.0,865.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="1324.1" y="862.5" width="54.4" height="15.0" fill="#fff"/><text x="1351.3" y="873.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">«create»</text>
+<polyline points="1460.0,926.0 1460.0,1150.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1456.0,1142.0 1460.0,1150.0 1464.0,1142.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1455.0" y="951.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">0..*</text>
+<text x="1455.0" y="1131.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="640.0,1100.0 640.0,1150.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="636.0,1142.0 640.0,1150.0 644.0,1142.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 640.0,1084.0 L 645.0,1092.0 L 640.0,1100.0 L 635.0,1092.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="635.0" y="1109.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<text x="645.0" y="1131.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">0..*</text>
+<polyline points="1220.0,1100.0 1220.0,1150.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1216.0,1142.0 1220.0,1150.0 1224.0,1142.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1220.0,1084.0 L 1225.0,1092.0 L 1220.0,1100.0 L 1215.0,1092.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1215.0" y="1109.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<text x="1225.0" y="1131.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">0..*</text>
+<polyline points="909.1,1200.0 1200.0,1200.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="915.1" y="1193.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">0..*  activeIncidents</text>
+<text x="1194.0" y="1193.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">assignedTeam  0..1</text>
+<polyline points="460.0,1190.0 249.5,1190.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="257.5,1186.0 249.5,1190.0 257.5,1194.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="454.0" y="1183.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">0..*</text>
+<text x="255.5" y="1183.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<polyline points="444.0,1400.0 341.0,1400.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="349.0,1396.0 341.0,1400.0 349.0,1404.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 460.0,1400.0 L 452.0,1405.0 L 444.0,1400.0 L 452.0,1395.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="454.0" y="1393.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<text x="347.0" y="1393.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<polyline points="870.0,1526.0 870.0,1715.0 1856.0,1715.0 1856.0,1690.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1860.0,1698.0 1856.0,1690.0 1852.0,1698.0" fill="none" stroke="#000" stroke-width="1"/>
+<text x="865.0" y="1551.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">0..*</text>
+<text x="1851.0" y="1715.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<polyline points="125.6,1600.0 125.6,1560.0 180.5,1560.0 180.5,1494.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 180.5,1482.0 L 187.1,1494.0 L 173.9,1494.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="350.6,1600.0 350.6,1560.0 180.5,1560.0 180.5,1494.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 180.5,1482.0 L 187.1,1494.0 L 173.9,1494.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="575.6,1600.0 575.6,1560.0 180.5,1560.0 180.5,1494.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 180.5,1482.0 L 187.1,1494.0 L 173.9,1494.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="909.1,1334.0 986.0,1334.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 998.0,1334.0 L 986.0,1340.6 L 986.0,1327.4 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1200.0,1334.0 1123.6,1334.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 1111.6,1334.0 L 1123.6,1327.4 L 1123.6,1340.6 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="909.1,1434.0 977.0,1434.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 989.0,1434.0 L 977.0,1440.6 L 977.0,1427.4 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1200.0,1434.0 1132.9,1434.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M 1120.9,1434.0 L 1132.9,1427.4 L 1132.9,1440.6 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1598.0,1200.0 1680.0,1200.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1672.0,1204.0 1680.0,1200.0 1672.0,1196.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1582.0,1200.0 L 1590.0,1195.0 L 1598.0,1200.0 L 1590.0,1205.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1588.0" y="1213.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="1674.0" y="1213.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">0..*</text>
+<polyline points="1520.0,1598.0 1520.0,1625.0 1610.0,1625.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="1602.0,1629.0 1610.0,1625.0 1602.0,1621.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1520.0,1582.0 L 1525.0,1590.0 L 1520.0,1598.0 L 1515.0,1590.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="1515.0" y="1607.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
+<text x="1604.0" y="1618.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1..*</text>
+<polyline points="1672.9,1580.0 1672.9,1535.0 1807.8,1535.0 1807.8,1492.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1807.8,1480.0 L 1814.4,1492.0 L 1801.2,1492.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="1856.5,1580.0 1856.5,1535.0 1807.8,1535.0 1807.8,1492.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1807.8,1480.0 L 1814.4,1492.0 L 1801.2,1492.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<polyline points="2110.0,1580.0 2110.0,1535.0 1807.8,1535.0 1807.8,1492.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 1807.8,1480.0 L 1814.4,1492.0 L 1801.2,1492.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+</svg>
