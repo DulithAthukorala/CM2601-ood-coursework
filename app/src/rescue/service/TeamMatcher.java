@@ -8,12 +8,14 @@ package rescue.service;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
+import java.util.EnumSet;
 import java.util.List;
 import java.util.Set;
 
 import rescue.exception.InvalidTeamException;
 import rescue.exception.MissingEquipmentException;
 import rescue.exception.TeamUnavailableException;
+import rescue.model.EnumText;
 import rescue.model.EquipmentType;
 import rescue.model.RescueIncident;
 import rescue.model.RescueSkill;
@@ -41,20 +43,9 @@ public class TeamMatcher {
      */
     public List<TeamMatch> findSuitableTeams(RescueIncident incident, Collection<RescueTeam> teams) {
         List<TeamMatch> matches = new ArrayList<>();
-        Set<RescueSkill> skills = incident.getRequiredSkills();
-        Set<EquipmentType> equipment = incident.getSpecialRequirements();
         for (RescueTeam team : teams) {
-            if (!team.canHandle(incident.getAnimal().getCategory())) {
-                continue; // a) animal type
-            }
-            if (!team.hasAllSkills(skills)) {
-                continue; // b) skills
-            }
-            if (!team.hasAllEquipment(equipment)) {
-                continue; // c) equipment
-            }
-            if (!team.isAvailableForWork()) {
-                continue; // d) availability and e) workload
+            if (getUnsuitableReason(incident, team) != null) {
+                continue; // the team failed one of the filters
             }
             int score = BASE_SCORE + POINTS_PER_FREE_SLOT * team.getSpareCapacity();
             if (team.getCategories().size() == 1) {
@@ -66,6 +57,40 @@ public class TeamMatcher {
                 .thenComparingInt(m -> m.getTeam().getWorkload())
                 .thenComparing(m -> m.getTeam().getId()));
         return matches;
+    }
+
+    /**
+     * Applies the matching filters in order: a) animal type, b) skills, c) equipment,
+     * d) availability, e) workload.
+     *
+     * @param incident the incident
+     * @param team     the team to check
+     * @return null if the team is suitable, otherwise the first reason it is not
+     */
+    public String getUnsuitableReason(RescueIncident incident, RescueTeam team) {
+        if (!team.canHandle(incident.getAnimal().getCategory())) {
+            return "does not handle " + incident.getAnimal().getCategory().getLabel() + "s";
+        }
+        Set<RescueSkill> missingSkills = EnumSet.noneOf(RescueSkill.class);
+        for (RescueSkill skill : incident.getRequiredSkills()) {
+            if (!team.hasSkill(skill)) {
+                missingSkills.add(skill);
+            }
+        }
+        if (!missingSkills.isEmpty()) {
+            return "missing skill(s): " + EnumText.labels(missingSkills);
+        }
+        Set<EquipmentType> missingEquipment = team.getMissingEquipment(incident.getSpecialRequirements());
+        if (!missingEquipment.isEmpty()) {
+            return "missing equipment: " + EnumText.labels(missingEquipment);
+        }
+        if (team.getStatus() == TeamStatus.UNAVAILABLE) {
+            return "team is unavailable";
+        }
+        if (!team.hasCapacity()) {
+            return "at maximum workload (" + team.getWorkload() + "/" + team.getMaxIncidents() + ")";
+        }
+        return null;
     }
 
     /**

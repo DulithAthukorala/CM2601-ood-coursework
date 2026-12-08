@@ -12,7 +12,7 @@ package rescue.model.person;
 public abstract class Person {
 
     /** Allowed phone format: digits, spaces, +, -, brackets; 7 to 20 characters. */
-    protected static final String PHONE_PATTERN = "[+0-9 ()-]{7,20}";
+    public static final String PHONE_PATTERN = "[+0-9 ()-]{7,20}";
 
     private String name;
     private String phone;
