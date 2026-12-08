@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="925" viewBox="0 0 710 925">
+<rect x="0" y="0" width="710" height="925" fill="#fff"/>
+<rect x="20" y="20" width="230" height="885" fill="#fff" stroke="#000" stroke-width="1"/>
+<line x1="20" y1="50" x2="250" y2="50" stroke="#000" stroke-width="1"/>
+<text x="135.0" y="39.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">Rescue Coordinator</text>
+<rect x="250" y="20" width="440" height="885" fill="#fff" stroke="#000" stroke-width="1"/>
+<line x1="250" y1="50" x2="690" y2="50" stroke="#000" stroke-width="1"/>
+<text x="470.0" y="39.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#000">System</text>
+<circle cx="135.0" cy="70.0" r="15.0" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="60.0" y="108.0" width="150" height="44" rx="8.8" ry="8.8" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="135.0" y="127.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Select Register</text>
+<text x="135.0" y="141.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Rescue Team</text>
+<rect x="325.0" y="108.0" width="150" height="44" rx="8.8" ry="8.8" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="400.0" y="127.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Display team</text>
+<text x="400.0" y="141.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">registration form</text>
+<polygon points="135.0,175.0 155.0,195.0 135.0,215.0 115.0,195.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="49.10000000000001" y="234.0" width="171.79999999999998" height="72" rx="14.4" ry="14.4" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="135.0" y="253.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Enter team ID, members,</text>
+<text x="135.0" y="267.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">animal categories,</text>
+<text x="135.0" y="281.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">skills, equipment and</text>
+<text x="135.0" y="295.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">maximum incidents</text>
+<rect x="60.0" y="345.0" width="150" height="40" rx="8.0" ry="8.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="135.0" y="369.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Submit form</text>
+<rect x="320.7" y="345.0" width="158.6" height="40" rx="8.0" ry="8.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="400.0" y="369.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Validate team details</text>
+<polygon points="400.0,415.0 420.0,435.0 400.0,455.0 380.0,435.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="515.0" y="413.0" width="150" height="44" rx="8.8" ry="8.8" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="590.0" y="432.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Display duplicate</text>
+<text x="590.0" y="446.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">team ID error</text>
+<polygon points="590.0,345.0 610.0,365.0 590.0,385.0 570.0,365.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<polygon points="400.0,485.0 420.0,505.0 400.0,525.0 380.0,505.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="515.0" y="483.0" width="150" height="44" rx="8.8" ry="8.8" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="590.0" y="502.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Display invalid</text>
+<text x="590.0" y="516.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">team details error</text>
+<rect x="310.8" y="563.0" width="178.39999999999998" height="44" rx="8.8" ry="8.8" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="400.0" y="582.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Create team with status</text>
+<text x="400.0" y="596.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Available and workload 0</text>
+<rect x="320.7" y="635.0" width="158.6" height="40" rx="8.0" ry="8.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="400.0" y="659.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Save team to CSV file</text>
+<polygon points="400.0,705.0 420.0,725.0 400.0,745.0 380.0,725.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="515.0" y="705.0" width="150" height="40" rx="8.0" ry="8.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="590.0" y="729.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Display file error</text>
+<circle cx="590.0" cy="795.0" r="15.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="590.0" cy="795.0" r="10.0" fill="#000" stroke="none"/>
+<rect x="324.0" y="775.0" width="152.0" height="40" rx="8.0" ry="8.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="400.0" y="799.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Display confirmation</text>
+<circle cx="400.0" cy="860.0" r="15.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="400.0" cy="860.0" r="10.0" fill="#000" stroke="none"/>
+<polyline points="135.0,85.0 135.0,108.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="131.0,100.0 135.0,108.0 139.0,100.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="210.0,130.0 325.0,130.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="317.0,134.0 325.0,130.0 317.0,126.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="400.0,152.0 400.0,163.5 135.0,163.5 135.0,175.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="131.0,167.0 135.0,175.0 139.0,167.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="135.0,215.0 135.0,234.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="131.0,226.0 135.0,234.0 139.0,226.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="135.0,306.0 135.0,345.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="131.0,337.0 135.0,345.0 139.0,337.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="210.0,365.0 320.7,365.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="312.7,369.0 320.7,365.0 312.7,361.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="400.0,385.0 400.0,415.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="396.0,407.0 400.0,415.0 404.0,407.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="420.0,435.0 515.0,435.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="507.0,439.0 515.0,435.0 507.0,431.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="407.5" y="417.5" width="120.0" height="15.0" fill="#fff"/>
+<text x="467.5" y="428.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[ID already exists]</text>
+<polyline points="590.0,413.0 590.0,385.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="594.0,393.0 590.0,385.0 586.0,393.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="400.0,455.0 400.0,485.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="396.0,477.0 400.0,485.0 404.0,477.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="364.0" y="461.0" width="72.0" height="15.0" fill="#fff"/>
+<text x="400.0" y="472.4" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[unique ID]</text>
+<polyline points="420.0,505.0 515.0,505.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="507.0,509.0 515.0,505.0 507.0,501.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="413.5" y="487.5" width="108.0" height="15.0" fill="#fff"/>
+<text x="467.5" y="498.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[invalid details]</text>
+<polyline points="665.0,505.0 675.0,505.0 675.0,365.0 610.0,365.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="618.0,361.0 610.0,365.0 618.0,369.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="590.0,345.0 590.0,195.0 155.0,195.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="163.0,191.0 155.0,195.0 163.0,199.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="400.0,525.0 400.0,563.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="396.0,555.0 400.0,563.0 404.0,555.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="376.0" y="532.7" width="48.0" height="15.0" fill="#fff"/>
+<text x="400.0" y="544.1" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[valid]</text>
+<polyline points="400.0,607.0 400.0,635.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="396.0,627.0 400.0,635.0 404.0,627.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="400.0,675.0 400.0,705.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="396.0,697.0 400.0,705.0 404.0,697.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="420.0,725.0 515.0,725.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="507.0,729.0 515.0,725.0 507.0,721.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="422.5" y="707.5" width="90.0" height="15.0" fill="#fff"/>
+<text x="467.5" y="718.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[write failed]</text>
+<polyline points="590.0,745.0 590.0,780.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="586.0,772.0 590.0,780.0 594.0,772.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="400.0,745.0 400.0,775.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="396.0,767.0 400.0,775.0 404.0,767.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="376.0" y="749.5" width="48.0" height="15.0" fill="#fff"/>
+<text x="400.0" y="760.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[saved]</text>
+<polyline points="400.0,815.0 400.0,845.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="396.0,837.0 400.0,845.0 404.0,837.0" fill="none" stroke="#000" stroke-width="1"/>
+</svg>

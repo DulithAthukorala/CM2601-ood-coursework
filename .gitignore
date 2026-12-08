@@ -1,0 +1,29 @@
+# Course material and peer work (not part of the submission)
+samples (what other ppl in my batch done)/
+lec notes/
+Assessment Brief*.pdf
+plan/
+.github/
+.vscode/
+.claude/
+
+# Build output, logs and generated runtime files
+out/
+out-test/
+app/out/
+app/out-test/
+app/logs/
+app/data/reports/
+app/data/assignments_log.csv
+app/data/*.tmp
+dist/
+*.class
+
+# Generated documents (rebuilt from scripts)
+interim/*.pdf
+report/*.pdf
+~$*.docx
+__pycache__/
+
+# AI assistant configuration (AI use is declared in the report, Appendix D)
+CLAUDE.md

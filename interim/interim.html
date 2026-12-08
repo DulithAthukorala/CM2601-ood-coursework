@@ -1,0 +1,193 @@
+<!doctype html><html><head><meta charset='utf-8'><title>2522834</title><style>
+@page { size: A4; margin: 18mm 16mm; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; color: #000; }
+h1 { font-size: 17pt; text-align: center; margin: 0 0 4px; }
+h2 { font-size: 13.5pt; border-bottom: 1px solid #000; padding-bottom: 3px; margin-top: 0; }
+h3 { font-size: 11.5pt; margin: 0 0 6px; }
+.meta { text-align: center; margin-bottom: 18px; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 6px; }
+th, td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; text-align: left; }
+table.kv th { width: 24%; font-weight: bold; }
+table.tc th { width: 50%; }
+ul { margin: 0; padding-left: 18px; }
+ul.alt li { margin-bottom: 3px; }
+.sub { font-weight: bold; margin: 8px 0 4px; }
+.uc { page-break-inside: avoid; margin-bottom: 18px; }
+.fig { text-align: center; page-break-inside: avoid; }
+.fig img { max-width: 100%; max-height: 228mm; }
+.cap { font-style: italic; margin-top: 4px; }
+.pb { page-break-before: always; }
+</style></head><body>
+<h1>Urban Wildlife Rescue Coordination System</h1>
+<div class='meta'>CM2601 Object Oriented Development &ndash; Interim Submission<br>Name: Dulith Athukorala &nbsp;|&nbsp; RGU ID: 2522834</div>
+<h2>1. Use Case Diagram</h2>
+<div class='fig'><img src='diagrams/use_case_diagram.svg'><div class='cap'>Figure 1: Use case diagram</div></div>
+<h2 class='pb'>2. Use Case Descriptions</h2>
+<div class="uc"><h3>1. Report Incident</h3><table class="kv">
+<tr><th>Section</th><td>Main</td></tr>
+<tr><th>Use case</th><td>Report Incident</td></tr>
+<tr><th>Actor(s)</th><td>Reporter (Member of Public or Staff Member)</td></tr>
+<tr><th>Purpose</th><td>To record an animal that is injured, trapped, displaced or abandoned so that a rescue can be organised.</td></tr>
+<tr><th>Overview</th><td>This use case begins when the Reporter wants to report an animal in need. The system captures the incident details, gives the incident a unique ID and assesses its priority. This use case concludes when the incident is stored as Pending Assignment and the Reporter has been given the incident ID.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>The system is running.</li><li>Existing incident records have been loaded.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>A new incident with a unique incident ID has been recorded.</li><li>The incident has a priority score and category (Critical, High, Medium or Low).</li><li>The incident has the status Pending Assignment and is saved to the incident file.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td>1. Reporter chooses to report an incident.</td><td>2. System asks for the incident details.</td></tr>
+<tr><td>3. Reporter enters the animal type, condition, approximate location, number of animals, immediate danger (Yes/No), special requirements and contact details, then submits the report.</td><td>4. System validates the details.</td></tr>
+<tr><td></td><td>5. System generates a unique incident ID.</td></tr>
+<tr><td></td><td>6. &lt;include: Assess Incident Priority&gt;</td></tr>
+<tr><td></td><td>7. System saves the incident with the status Pending Assignment.</td></tr>
+<tr><td></td><td>8. System displays the incident ID and priority category.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 4: If the animal type is not recognised (e.g. not a bird, reptile or mammal), the system displays an error and asks the Reporter to enter a valid animal type.</li><li>Line 4: If the location is missing, the system displays an error and asks the Reporter to enter the location.</li><li>Line 4: If the number of animals is not a positive whole number, the system displays an error and asks for it again.</li><li>Line 5: If the generated incident ID already exists, the system generates a new ID.</li><li>Line 7: If the incident cannot be written to the file, the system displays an error and keeps the incident in memory so the save can be retried.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>Assess Incident Priority</td></tr><tr><th>Extends</th><td>None</td></tr></table></div>
+<div class="uc"><h3>2. Assess Incident Priority</h3><table class="kv">
+<tr><th>Section</th><td>Included</td></tr>
+<tr><th>Use case</th><td>Assess Incident Priority</td></tr>
+<tr><th>Actor(s)</th><td>None (carried out by the system as part of Report Incident)</td></tr>
+<tr><th>Purpose</th><td>To decide how urgently an incident needs a rescue team.</td></tr>
+<tr><th>Overview</th><td>This use case begins when Report Incident has a validated incident. The system scores the incident and places it in a priority category. This use case concludes when the category is recorded against the incident.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>The incident details have been validated.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>The incident has a priority score and category.</li><li>Critical incidents are placed ahead of lower-priority incidents.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td></td><td>1. System reads the animal condition, immediate danger, number of animals and location risk.</td></tr>
+<tr><td></td><td>2. System gives points for each factor.</td></tr>
+<tr><td></td><td>3. System adds the points to give the priority score.</td></tr>
+<tr><td></td><td>4. System maps the score to Critical, High, Medium or Low.</td></tr>
+<tr><td></td><td>5. System records the score and category and returns to Report Incident.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 1: If a factor is missing or invalid, the system reports invalid priority information and flags the incident for the Rescue Coordinator to review.</li><li>Line 2: If several incidents are waiting, the system calculates their priorities at the same time.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>None</td></tr><tr><th>Extends</th><td>None</td></tr><tr><th>Included in</th><td>Report Incident</td></tr></table></div>
+<div class="uc"><h3>3. View Incident</h3><table class="kv">
+<tr><th>Section</th><td>Main</td></tr>
+<tr><th>Use case</th><td>View Incident</td></tr>
+<tr><th>Actor(s)</th><td>Rescue Coordinator, Rescue Team</td></tr>
+<tr><th>Purpose</th><td>To let staff see the details and progress of reported incidents.</td></tr>
+<tr><th>Overview</th><td>This use case begins when the actor wants to check incidents. The system lists the incidents and shows the details of the one selected. This use case concludes when the actor has seen the incident details.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>Incident records have been loaded.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>The selected incident details are displayed. No data is changed.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td>1. Actor chooses to view incidents.</td><td>2. System displays the incidents with Critical incidents first (a Rescue Team only sees incidents assigned to it).</td></tr>
+<tr><td>3. Actor selects an incident or enters an incident ID.</td><td>4. System displays the animal details, location, priority, status and assigned team.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 2: If there are no incidents, the system displays a message saying no incidents were found.</li><li>Line 4: If the incident ID does not exist, the system displays an error and asks the actor to select again.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>None</td></tr><tr><th>Extends</th><td>None</td></tr></table></div>
+<div class="uc"><h3>4. Register Rescue Team</h3><table class="kv">
+<tr><th>Section</th><td>Main</td></tr>
+<tr><th>Use case</th><td>Register Rescue Team</td></tr>
+<tr><th>Actor(s)</th><td>Rescue Coordinator</td></tr>
+<tr><th>Purpose</th><td>To add a rescue team so it can be matched to incidents.</td></tr>
+<tr><th>Overview</th><td>This use case begins when the Rescue Coordinator wants to add a new rescue team. The system validates the team details and stores the team. This use case concludes when the team is saved and available for matching.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>Existing team records have been loaded.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>The team is saved to the team file with the status Available and a workload of zero.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td>1. Rescue Coordinator chooses to register a rescue team.</td><td>2. System asks for the team details.</td></tr>
+<tr><td>3. Rescue Coordinator enters the team ID, team members, animal categories, rescue skills, available equipment and maximum number of simultaneous incidents, then submits the form.</td><td>4. System checks that the team ID is not already in use.</td></tr>
+<tr><td></td><td>5. System validates the remaining details.</td></tr>
+<tr><td></td><td>6. System creates the team with the status Available and saves it.</td></tr>
+<tr><td></td><td>7. System confirms that the team has been registered.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 4: If the team ID already exists, the system displays a duplicate ID error and asks for a different ID.</li><li>Line 5: If no members are entered, an animal category is invalid or the maximum number of incidents is less than 1, the system reports invalid team information and highlights the field.</li><li>Line 6: If the team cannot be written to the file, the system displays an error and the team is not registered.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>None</td></tr><tr><th>Extends</th><td>None</td></tr></table></div>
+<div class="uc"><h3>5. Search Available Teams</h3><table class="kv">
+<tr><th>Section</th><td>Main</td></tr>
+<tr><th>Use case</th><td>Search Available Teams</td></tr>
+<tr><th>Actor(s)</th><td>Rescue Coordinator</td></tr>
+<tr><th>Purpose</th><td>To find the rescue teams that are most suitable for an incident.</td></tr>
+<tr><th>Overview</th><td>This use case begins when the Rescue Coordinator needs teams for a pending incident, either directly or as part of Assign Rescue Team. The system filters and ranks the teams. This use case concludes when the ranked list is displayed.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>A pending incident exists.</li><li>Team records have been loaded.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>A ranked list of suitable teams is displayed (the list may be empty). No data is changed.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td>1. Rescue Coordinator selects a pending incident and requests a team search.</td><td>2. System reads the animal type, required skills and required equipment of the incident.</td></tr>
+<tr><td></td><td>3. System keeps the teams that can handle the animal type.</td></tr>
+<tr><td></td><td>4. System keeps the teams that have the required skills and equipment.</td></tr>
+<tr><td></td><td>5. System removes teams that are Unavailable or already at their maximum workload.</td></tr>
+<tr><td></td><td>6. System ranks the remaining teams by closest match and then lowest workload.</td></tr>
+<tr><td></td><td>7. System displays the ranked list.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 1: If several incidents are pending, the system searches for each of them at the same time, starting with the highest priority.</li><li>Lines 3-5: If a team record is invalid, the system skips that team and shows a warning.</li><li>Line 7: If no team remains, the system displays &quot;No suitable team available&quot;.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>None</td></tr><tr><th>Extends</th><td>None</td></tr><tr><th>Included in</th><td>Assign Rescue Team</td></tr></table></div>
+<div class="uc"><h3>6. Assign Rescue Team</h3><table class="kv">
+<tr><th>Section</th><td>Main</td></tr>
+<tr><th>Use case</th><td>Assign Rescue Team</td></tr>
+<tr><th>Actor(s)</th><td>Rescue Coordinator</td></tr>
+<tr><th>Purpose</th><td>To give a pending incident to a suitable rescue team.</td></tr>
+<tr><th>Overview</th><td>This use case begins when the Rescue Coordinator wants to assign a team to an incident. The system finds suitable teams, checks the chosen team and records the assignment. This use case concludes when the incident is Assigned and the team&#x27;s workload has been updated.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>The incident has the status Pending Assignment.</li><li>At least one rescue team is registered.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>The incident has the status Assigned and is linked to the team.</li><li>The team&#x27;s workload is increased (status Assigned if it has reached its maximum).</li><li>The changes are saved to the files.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td>1. Rescue Coordinator chooses to assign a rescue team.</td><td>2. System displays the pending incidents with Critical incidents first.</td></tr>
+<tr><td>3. Rescue Coordinator selects an incident.</td><td>4. &lt;include: Search Available Teams&gt;</td></tr>
+<tr><td></td><td>Extension Point: No suitable team &lt;extend: Keep Incident Pending&gt;</td></tr>
+<tr><td>5. Rescue Coordinator selects a team from the list.</td><td>6. System checks that the team is available and below its maximum workload.</td></tr>
+<tr><td></td><td>7. System checks that the team has the required equipment.</td></tr>
+<tr><td></td><td>8. System assigns the team, sets the incident to Assigned and increases the team&#x27;s workload.</td></tr>
+<tr><td></td><td>9. System saves the assignment and displays a confirmation.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 4: If no suitable team is found, Keep Incident Pending is performed and this use case ends.</li><li>Line 6: If the team is Unavailable or at its maximum workload, the system displays a team unavailable error and returns to Line 5.</li><li>Line 7: If the team does not have the required equipment, the system displays a missing equipment error and returns to Line 5.</li><li>Line 9: If the assignment cannot be saved, the system displays an error and the assignment is not confirmed.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>Search Available Teams</td></tr><tr><th>Extends</th><td>None</td></tr><tr><th>Extended by</th><td>Keep Incident Pending</td></tr></table></div>
+<div class="uc"><h3>7. Keep Incident Pending</h3><table class="kv">
+<tr><th>Section</th><td>Extension</td></tr>
+<tr><th>Use case</th><td>Keep Incident Pending</td></tr>
+<tr><th>Actor(s)</th><td>Rescue Coordinator (through Assign Rescue Team)</td></tr>
+<tr><th>Purpose</th><td>To make sure an incident is not lost when no suitable team is available.</td></tr>
+<tr><th>Overview</th><td>This use case begins when Assign Rescue Team reaches its extension point because no suitable team was found. The system keeps the incident waiting in priority order. This use case concludes when the Rescue Coordinator has been informed.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>Search Available Teams returned no suitable team for the incident.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>The incident has the status Pending Assignment and stays in the pending list in priority order.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td></td><td>1. System keeps the incident status as Pending Assignment.</td></tr>
+<tr><td></td><td>2. System keeps the incident in the pending list in priority order.</td></tr>
+<tr><td></td><td>3. System saves the status.</td></tr>
+<tr><td></td><td>4. System informs the Rescue Coordinator that no suitable team is available.</td></tr>
+<tr><td>5. Rescue Coordinator acknowledges the message.</td><td>6. System returns to the list of pending incidents.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 3: If the status cannot be saved, the system displays an error and keeps the status in memory.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>None</td></tr><tr><th>Extends</th><td>Assign Rescue Team (condition: no suitable team)</td></tr></table></div>
+<div class="uc"><h3>8. Update Incident Status</h3><table class="kv">
+<tr><th>Section</th><td>Main</td></tr>
+<tr><th>Use case</th><td>Update Incident Status</td></tr>
+<tr><th>Actor(s)</th><td>Rescue Team, Rescue Coordinator</td></tr>
+<tr><th>Purpose</th><td>To keep the progress of each rescue up to date.</td></tr>
+<tr><th>Overview</th><td>This use case begins when the actor needs to record a change in an incident&#x27;s progress. The system checks the change and records it. This use case concludes when the new status is saved.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>The incident has the status Assigned or In Progress.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>The new status is saved.</li><li>If the incident is Completed, the team&#x27;s workload is reduced and the team is set to Available.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td>1. Actor chooses to update an incident status.</td><td>2. System displays the incidents the actor can update.</td></tr>
+<tr><td>3. Actor selects an incident.</td><td>4. System displays the current status and the allowed next statuses.</td></tr>
+<tr><td>5. Actor selects the new status.</td><td>6. System checks that the change is allowed (Assigned to In Progress, In Progress to Completed).</td></tr>
+<tr><td></td><td>7. System updates the status and, if the incident is Completed, reduces the team&#x27;s workload and sets the team to Available.</td></tr>
+<tr><td></td><td>8. System saves the change and displays a confirmation.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 2: If there are no incidents to update, the system displays a message and the use case ends.</li><li>Line 3: If a Rescue Team selects an incident that is not assigned to it, the system refuses the change.</li><li>Line 6: If the change is not allowed (e.g. Pending Assignment to Completed), the system displays an error and the status stays the same.</li><li>Line 8: If the change cannot be saved, the system displays an error and the change is not confirmed.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>None</td></tr><tr><th>Extends</th><td>None</td></tr></table></div>
+<div class="uc"><h3>9. Generate Rescue Report</h3><table class="kv">
+<tr><th>Section</th><td>Main</td></tr>
+<tr><th>Use case</th><td>Generate Rescue Report</td></tr>
+<tr><th>Actor(s)</th><td>Rescue Coordinator</td></tr>
+<tr><th>Purpose</th><td>To summarise completed and pending rescue incidents.</td></tr>
+<tr><th>Overview</th><td>This use case begins when the Rescue Coordinator wants a report of rescue work. The system gathers and summarises the incidents. This use case concludes when the report is displayed and saved.</td></tr>
+<tr><th>Preconditions</th><td><ul><li>Incident records have been loaded.</li></ul></td></tr>
+<tr><th>Postconditions</th><td><ul><li>A report of completed and pending incidents is displayed and saved to a file. No incident data is changed.</li></ul></td></tr>
+</table>
+<p class="sub">Typical Course of Events</p><table class="tc"><tr><th>Actor Action</th><th>System Response</th></tr>
+<tr><td>1. Rescue Coordinator chooses to generate a rescue report.</td><td>2. System separates the incidents into Completed and Pending Assignment.</td></tr>
+<tr><td></td><td>3. System sorts the pending incidents by priority.</td></tr>
+<tr><td></td><td>4. System totals the incidents by priority category and status.</td></tr>
+<tr><td></td><td>5. System displays the report.</td></tr>
+<tr><td></td><td>6. System saves the report to a text file and shows the file name.</td></tr>
+</table>
+<p class="sub">Alternative Courses</p><ul class="alt"><li>Line 2: If there are no incidents, the report states that no incidents were found.</li><li>Line 6: If the report cannot be saved, the system displays an error; the report stays on screen.</li></ul>
+<p class="sub">Related Use Cases</p><table class="kv"><tr><th>Includes</th><td>None</td></tr><tr><th>Extends</th><td>None</td></tr></table></div>
+<div class='pb'><h2>3. Activity Diagrams</h2><div class='fig'><img src='diagrams/activity_report_incident.svg'><div class='cap'>Figure 2: Activity diagram &ndash; Report Incident</div></div></div>
+<div class='pb'><div class='fig'><img src='diagrams/activity_assign_rescue_team.svg'><div class='cap'>Figure 3: Activity diagram &ndash; Assign Rescue Team</div></div></div>
+<div class='pb'><div class='fig'><img src='diagrams/activity_update_incident_status.svg'><div class='cap'>Figure 4: Activity diagram &ndash; Update Incident Status</div></div></div>
+<div class='pb'><div class='fig'><img src='diagrams/activity_register_rescue_team.svg'><div class='cap'>Figure 5: Activity diagram &ndash; Register Rescue Team</div></div></div>
+</body></html>
