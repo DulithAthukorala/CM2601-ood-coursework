@@ -1,0 +1,11 @@
+incidentId,animalType,species,condition,location,environment,numberOfAnimals,immediateDanger,specialRequirements,reporterName,reporterPhone,reporterEmail,reportedAt,status,priorityScore,priorityLevel,assignedTeamId
+INC-0001,MAMMAL,Fox,INJURED,A90 near Bridge of Dee roundabout,ROAD,1,YES,ANIMAL_CARRIER;TRAFFIC_CONES,Tom Baxter,07700 900202,,2026-11-20T08:15,COMPLETED,88,CRITICAL,T05
+INC-0002,BIRD,Herring gull,TRAPPED,"Union Street shop roof, netting",ROOFTOP,1,NO,CLIMBING_GEAR;NET,Grace Milne,07700 900201,grace.milne@example.com,2026-11-21T13:40,COMPLETED,52,MEDIUM,T02
+INC-0003,REPTILE,Corn snake,ABANDONED,"Garden shed, Rosemount Place",RESIDENTIAL,1,NO,SNAKE_HOOK,Olivia Chen,,olivia.chen@example.com,2026-11-23T10:05,COMPLETED,30,LOW,T03
+INC-0004,BIRD,Mute swan,INJURED,River Don by Seaton Park bridge,WATER,2,YES,NET;BOAT,Aberdeen City Council (Staff: K. Ross),01224 900300,wardens@example.org,2026-11-26T16:30,IN_PROGRESS,98,CRITICAL,T04
+INC-0005,MAMMAL,Hedgehog,DISPLACED,Duthie Park flower beds,PARK,4,NO,,Harris Paterson,07700 900205,,2026-12-01T09:10,ASSIGNED,28,LOW,T05
+INC-0006,MAMMAL,Grey squirrel,TRAPPED,"Oak tree, Hazlehead Park",TREE,1,NO,LADDER,Nadia Rahman,07700 900206,nadia.r@example.com,2026-12-03T19:45,CANCELLED,48,MEDIUM,
+INC-0007,BIRD,Pigeon,INJURED,Marischal College courtyard,RESIDENTIAL,1,NO,ANIMAL_CARRIER,Grace Milne,07700 900201,grace.milne@example.com,2026-12-05T07:55,PENDING_ASSIGNMENT,50,MEDIUM,
+INC-0008,REPTILE,Bearded dragon,ABANDONED,Box left outside Bon Accord Centre,RESIDENTIAL,1,NO,ANIMAL_CARRIER,Tom Baxter,07700 900202,,2026-12-06T11:20,PENDING_ASSIGNMENT,30,LOW,
+INC-0009,BIRD,Mallard ducklings,DISPLACED,"Storm drain, King Street",ROAD,7,YES,NET;TRAFFIC_CONES,Aberdeen City Council (Staff: K. Ross),01224 900300,wardens@example.org,2026-12-07T15:00,PENDING_ASSIGNMENT,80,CRITICAL,
+INC-0010,MAMMAL,Roe deer,TRAPPED,Fence beside Westburn Park,PARK,1,YES,PROTECTIVE_GLOVES,Nadia Rahman,07700 900206,nadia.r@example.com,2026-12-07T21:25,PENDING_ASSIGNMENT,70,HIGH,
