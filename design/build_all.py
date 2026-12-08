@@ -29,7 +29,7 @@ def build_diagrams():
         build()
 
 
-def render_png(dpi=200):
+def render_png(dpi=150):
     import fitz  # PyMuPDF
     out = os.path.join(DIAG, "png")
     os.makedirs(out, exist_ok=True)
