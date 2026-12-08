@@ -349,6 +349,10 @@ public class IncidentManager {
         return this.teamRegistry;
     }
 
+    public TeamMatcher getTeamMatcher() {
+        return this.teamMatcher;
+    }
+
     public PriorityCalculator getPriorityCalculator() {
         return this.priorityCalculator;
     }

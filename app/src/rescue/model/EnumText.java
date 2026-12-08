@@ -64,4 +64,21 @@ public final class EnumText {
         }
         return sb.toString();
     }
+
+    /**
+     * Converts several constants into readable labels, e.g. "Net, Ladder".
+     *
+     * @param values the enum constants
+     * @return the labels separated by commas
+     */
+    public static String labels(Iterable<? extends Enum<?>> values) {
+        StringBuilder sb = new StringBuilder();
+        for (Enum<?> value : values) {
+            if (sb.length() > 0) {
+                sb.append(", ");
+            }
+            sb.append(label(value));
+        }
+        return sb.toString();
+    }
 }
