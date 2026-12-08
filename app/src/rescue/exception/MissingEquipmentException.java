@@ -9,6 +9,7 @@ import java.util.Collections;
 import java.util.EnumSet;
 import java.util.Set;
 
+import rescue.model.EnumText;
 import rescue.model.EquipmentType;
 
 /**
@@ -25,7 +26,7 @@ public class MissingEquipmentException extends RescueSystemException {
      * @param missingEquipment the equipment types the team does not have
      */
     public MissingEquipmentException(String teamId, Set<EquipmentType> missingEquipment) {
-        super("Team " + teamId + " is missing required equipment: " + missingEquipment);
+        super("Team " + teamId + " is missing required equipment: " + EnumText.labels(missingEquipment));
         this.missingEquipment = missingEquipment.isEmpty()
                 ? EnumSet.noneOf(EquipmentType.class) : EnumSet.copyOf(missingEquipment);
     }

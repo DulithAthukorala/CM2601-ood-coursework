@@ -1,0 +1,331 @@
+
+========================================================================================================
+  URBAN WILDLIFE RESCUE COORDINATION SYSTEM   (CM2601 - Dulith Athukorala, 2522834)
+========================================================================================================
+  Choose your role from the menu. Type the number of an option and press Enter.
+  Loading data from C:\Users\user\AppData\Local\Temp\tmp.fbUh9t1gHN\data1
+  [OK] Teams: 6 loaded, 0 invalid row(s) skipped.
+  [OK] Incidents: 10 loaded, 0 invalid row(s) skipped.
+
+========================================================================================================
+  MAIN MENU   |   incidents: 10 (4 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]: 
+========================================================================================================
+  REPORTER - report an injured, trapped, displaced or abandoned animal
+========================================================================================================
+   1. Report a new incident
+   0. Back to main menu
+Choose an option [0-1]:   Answer each question. Type the number or the name of an option.
+Are you (1) a member of the public or (2) a staff member? [1-2]:   ! 'x' is not a whole number.
+Are you (1) a member of the public or (2) a staff member? [1-2]:    1) Bird   2) Reptile   3) Mammal   
+Animal type:   ! Invalid choice 'dragon'. Enter a number 1-3 or a name such as BIRD.
+Animal type: Species, e.g. pigeon, fox, corn snake (optional, press Enter to skip):    1) Injured   2) Trapped   3) Abandoned   4) Displaced   
+Condition of the animal:   ! Invalid choice 'sleepy'. Enter a number 1-4 or a name such as INJURED.
+Condition of the animal: Approximate location (street, landmark):   ! This value is required.
+Approximate location (street, landmark):    1) Road   2) Water   3) Rooftop   4) Tree   5) Residential   
+   6) Park   
+Type of place: Number of animals involved [1-500]:   ! 'abc' is not a whole number.
+Number of animals involved [1-500]: Is the animal in immediate danger? (y/n):   ! Please answer y or n.
+Is the animal in immediate danger? (y/n):    1) Animal Carrier   2) Climbing Gear   3) Ladder   4) Net   5) Boat   
+   6) Snake Hook   7) Protective Gloves   8) First Aid Kit   9) Traffic Cones   
+Special requirements (comma separated, Enter for none):   ! Invalid choice 'rocket'.
+Special requirements (comma separated, Enter for none):   Contact details (a phone number or an email address is required).
+Your name: Phone number (optional, press Enter to skip):   ! Invalid phone number 'abc'. Use 7-20 digits, spaces, +, - or brackets.
+Phone number (optional, press Enter to skip): Email address (optional, press Enter to skip):   [OK] Incident reported. Your incident ID is INC-0011.
+  Priority: Critical (score 95). A coordinator will assign a rescue team.
+  ------------------------------------------------------------------------------------------------------
+  Incident ID:           INC-0011
+  Status:                Pending Assignment
+  Priority:              Critical (score 95 of 100)
+  Animal:                Bird (Gull) x2
+  Condition:             Injured
+  Immediate danger:      YES
+  Location:              Castlegate roof (Rooftop)
+  Special requirements:  Ladder, Net
+  Required skills:       Avian Handling, Rope Access, First Aid
+  Handling advice:       Place in a dark, ventilated box and keep handling to a minimum.
+  Reported by:           Jo, 07700 900999
+  Reported at:           2026-12-08 10:57
+  Assigned team:         none
+  ------------------------------------------------------------------------------------------------------
+
+Press Enter to continue: 
+========================================================================================================
+  REPORTER - report an injured, trapped, displaced or abandoned animal
+========================================================================================================
+   1. Report a new incident
+   0. Back to main menu
+Choose an option [0-1]: 
+========================================================================================================
+  MAIN MENU   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]: 
+========================================================================================================
+  RESCUE COORDINATOR - sign in
+========================================================================================================
+Your name: Staff ID (e.g. S001):   ! Staff ID must look like S001.
+Your name: Staff ID (e.g. S001):   [OK] Signed in as Sam Campbell [S001].
+
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]:   Incidents pending assignment:
+  ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0011  Critical    95  Bird (Gull)          Injured    Castlegate roof          YES    Pending Assignment -   
+  INC-0009  Critical    80  Bird (Mallard duc... Displaced  Storm drain, King Street YES    Pending Assignment -   
+  INC-0010  High        70  Mammal (Roe deer)    Trapped    Fence beside Westburn... YES    Pending Assignment -   
+  INC-0007  Medium      50  Bird (Pigeon)        Injured    Marischal College cou... no     Pending Assignment -   
+  INC-0008  Low         30  Reptile (Bearded ... Abandoned  Box left outside Bon ... no     Pending Assignment -   
+  5 incident(s).
+Incident ID:   INC-0011 Bird (Gull) Injured at Castlegate roof (Rooftop) [Critical, Pending Assignment]
+  Needs skills: Avian Handling, Rope Access, First Aid   Equipment: Ladder, Net
+  Rank ID   Name                       Match  Load  Animals
+  ----------------------------------------------------------------------
+  1    T02  Rooftop and Tree Rescue    70     0/2   Bird, Mammal
+Team ID to assign (press Enter for the best match T02):   [ERROR] Team T06 is unavailable.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]:   Incidents pending assignment:
+  ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0011  Critical    95  Bird (Gull)          Injured    Castlegate roof          YES    Pending Assignment -   
+  INC-0009  Critical    80  Bird (Mallard duc... Displaced  Storm drain, King Street YES    Pending Assignment -   
+  INC-0010  High        70  Mammal (Roe deer)    Trapped    Fence beside Westburn... YES    Pending Assignment -   
+  INC-0007  Medium      50  Bird (Pigeon)        Injured    Marischal College cou... no     Pending Assignment -   
+  INC-0008  Low         30  Reptile (Bearded ... Abandoned  Box left outside Bon ... no     Pending Assignment -   
+  5 incident(s).
+Incident ID:   INC-0011 Bird (Gull) Injured at Castlegate roof (Rooftop) [Critical, Pending Assignment]
+  Needs skills: Avian Handling, Rope Access, First Aid   Equipment: Ladder, Net
+  Rank ID   Name                       Match  Load  Animals
+  ----------------------------------------------------------------------
+  1    T02  Rooftop and Tree Rescue    70     0/2   Bird, Mammal
+Team ID to assign (press Enter for the best match T02):   [ERROR] Team T01 is missing required equipment: Ladder
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]:   Incidents pending assignment:
+  ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0011  Critical    95  Bird (Gull)          Injured    Castlegate roof          YES    Pending Assignment -   
+  INC-0009  Critical    80  Bird (Mallard duc... Displaced  Storm drain, King Street YES    Pending Assignment -   
+  INC-0010  High        70  Mammal (Roe deer)    Trapped    Fence beside Westburn... YES    Pending Assignment -   
+  INC-0007  Medium      50  Bird (Pigeon)        Injured    Marischal College cou... no     Pending Assignment -   
+  INC-0008  Low         30  Reptile (Bearded ... Abandoned  Box left outside Bon ... no     Pending Assignment -   
+  5 incident(s).
+Incident ID:   INC-0011 Bird (Gull) Injured at Castlegate roof (Rooftop) [Critical, Pending Assignment]
+  Needs skills: Avian Handling, Rope Access, First Aid   Equipment: Ladder, Net
+  Rank ID   Name                       Match  Load  Animals
+  ----------------------------------------------------------------------
+  1    T02  Rooftop and Tree Rescue    70     0/2   Bird, Mammal
+Team ID to assign (press Enter for the best match T02):   [OK] Team T02 assigned to INC-0011. Team workload is now 1/2.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (4 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: 
+========================================================================================================
+  MAIN MENU   |   incidents: 11 (4 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]: 
+========================================================================================================
+  RESCUE TEAM - sign in
+========================================================================================================
+  ID   Name                       Status       Load  Animals                  Skills
+  ------------------------------------------------------------------------------------------------------
+  T01  Feathered Response Unit    Available    0/3   Bird                     Avian Handling, First Aid
+       Equipment: Animal Carrier x4, Net x2, Protective Gloves x4, First Aid Kit x1
+       Members:   3 (Amira Shah - Team Leader, Callum Reid - Bird Handler, Isla Murray - Volunteer)
+  T02  Rooftop and Tree Rescue    Available    1/2   Bird, Mammal             Avian Handling, Mammal Handling, Rope Access, First Aid
+       Equipment: Climbing Gear x2, Ladder x2, Net x1, Animal Carrier x2, Protective Gloves x2
+       Members:   2 (Ewan Fraser - Team Leader, Priya Nair - Rope Technician)
+  T03  Reptile Response Unit      Available    0/2   Reptile                  Reptile Handling, First Aid
+       Equipment: Snake Hook x2, Protective Gloves x4, Animal Carrier x2, First Aid Kit x1
+       Members:   2 (Lewis Grant - Team Leader, Hannah Kerr - Reptile Specialist)
+  T04  Water and Road Response    Available    1/2   Bird, Reptile, Mammal    Avian Handling, Mammal Handling, Water Rescue, First Aid, Traffic Management
+       Equipment: Boat x1, Net x2, Traffic Cones x6, Animal Carrier x2, First Aid Kit x1
+       Members:   3 (Ross Mackay - Team Leader, Sofia Costa - Water Rescuer, Jamie Watt - Driver)
+  T05  Urban Mammal Team          Available    1/3   Mammal                   Mammal Handling, First Aid, Traffic Management
+       Equipment: Animal Carrier x3, Protective Gloves x6, Traffic Cones x4, First Aid Kit x2
+       Members:   2 (Fiona Bruce - Team Leader, Daniel Okafor - Mammal Handler)
+  T06  Night Shift Generalists    Unavailable  0/2   Bird, Reptile, Mammal    Avian Handling, Reptile Handling, Mammal Handling
+       Equipment: Animal Carrier x2, Protective Gloves x2
+       Members:   1 (Megan Duncan - Team Leader)
+  6 team(s).
+Your team ID (e.g. T01): 
+========================================================================================================
+  RESCUE TEAM - T02 Rooftop and Tree Rescue [Available, 1/2]
+========================================================================================================
+   1. View our incidents
+   2. View incident details
+   3. Update incident status (start / complete)
+   0. Back to main menu
+Choose an option [0-3]:   ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0011  Critical    95  Bird (Gull)          Injured    Castlegate roof          YES    Assigned           T02 
+  1 incident(s).
+Incident ID:    1) In Progress   2) Completed   
+New status:   [ERROR] Cannot change incident INC-0011 from Assigned to Completed.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE TEAM - T02 Rooftop and Tree Rescue [Available, 1/2]
+========================================================================================================
+   1. View our incidents
+   2. View incident details
+   3. Update incident status (start / complete)
+   0. Back to main menu
+Choose an option [0-3]:   ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0011  Critical    95  Bird (Gull)          Injured    Castlegate roof          YES    Assigned           T02 
+  1 incident(s).
+Incident ID:    1) In Progress   2) Completed   
+New status:   [OK] INC-0011 is now In Progress. Team workload: 1/2.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE TEAM - T02 Rooftop and Tree Rescue [Available, 1/2]
+========================================================================================================
+   1. View our incidents
+   2. View incident details
+   3. Update incident status (start / complete)
+   0. Back to main menu
+Choose an option [0-3]:   ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0011  Critical    95  Bird (Gull)          Injured    Castlegate roof          YES    In Progress        T02 
+  1 incident(s).
+Incident ID:    1) In Progress   2) Completed   
+New status:   [OK] INC-0011 is now Completed. Team workload: 0/2.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE TEAM - T02 Rooftop and Tree Rescue [Available, 0/2]
+========================================================================================================
+   1. View our incidents
+   2. View incident details
+   3. Update incident status (start / complete)
+   0. Back to main menu
+Choose an option [0-3]: 
+========================================================================================================
+  MAIN MENU   |   incidents: 11 (4 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (4 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]:   [OK] Report saved to C:\Users\user\AppData\Local\Temp\tmp.fbUh9t1gHN\data1\reports\rescue_report_20261208_105754.txt
+Show the report here as well? (y/n): 
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (4 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: 
+========================================================================================================
+  MAIN MENU   |   incidents: 11 (4 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]:   Data saved. Goodbye.
