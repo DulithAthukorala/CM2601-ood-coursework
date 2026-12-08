@@ -108,7 +108,7 @@ public class RescueIncident implements Identifiable, CsvSerializable, Comparable
         if (reporter == null) {
             throw new IllegalArgumentException("Reporter contact details are required.");
         }
-        this.incidentId = incidentId.trim();
+        this.incidentId = incidentId.trim().toUpperCase();
         this.animal = Animal.create(category, species); // composition: the incident creates its animal
         this.condition = condition;
         this.location = location;
@@ -254,10 +254,10 @@ public class RescueIncident implements Identifiable, CsvSerializable, Comparable
      * @param team the team saved for this incident
      */
     public synchronized void restoreTeam(RescueTeam team) {
-        this.assignedTeam = team;
         if (this.status.isActive()) {
-            team.addIncident(this);
+            team.addIncident(this); // may throw if the team is full, before anything is changed here
         }
+        this.assignedTeam = team;
     }
 
     /**
