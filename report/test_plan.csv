@@ -1,0 +1,77 @@
+ID,Type,Area,Test case / expected result,Method,Actual result,Result
+UT-01,Unit,F1 Reporting - animal types,Factory creates the correct Animal subclass for each category,AnimalTest.factoryCreatesSubclasses(),As expected - all assertions passed,Pass
+UT-02,Unit,F1 Reporting - animal types,Overridden methods give each animal its own skill and vulnerability,AnimalTest.polymorphicBehaviour(),As expected - all assertions passed,Pass
+UT-03,Unit,F1 Reporting - animal types,Blank species is stored as Unknown and toString shows category and species,AnimalTest.blankSpeciesBecomesUnknown(),As expected - all assertions passed,Pass
+UT-04,Unit,F1 Reporting - animal types,Missing animal type throws InvalidAnimalTypeException,AnimalTest.missingCategoryRejected(),As expected - all assertions passed,Pass
+UT-05,Unit,F1/F3 Input conversion,"Enum conversion ignores case, spaces and surrounding blanks",EnumConversionTest.lenientConversion(),As expected - all assertions passed,Pass
+UT-06,Unit,F1/F3 Input conversion,Invalid animal type throws InvalidAnimalTypeException (brief 6a),EnumConversionTest.invalidAnimalType(),As expected - all assertions passed,Pass
+UT-07,Unit,F1/F3 Input conversion,"Invalid condition, environment or level throws InvalidPriorityException (brief 6b)",EnumConversionTest.invalidPriorityInformation(),As expected - all assertions passed,Pass
+UT-08,Unit,F1/F3 Input conversion,Invalid team status throws InvalidTeamException (brief 6d),EnumConversionTest.invalidTeamStatus(),As expected - all assertions passed,Pass
+UT-09,Unit,F1/F3 Input conversion,"Priority score bands map to Critical, High, Medium and Low at the boundaries",EnumConversionTest.priorityBands(),As expected - all assertions passed,Pass
+UT-10,Unit,F1/F3 Input conversion,Incident status allows only the defined life-cycle transitions,EnumConversionTest.statusTransitions(),As expected - all assertions passed,Pass
+UT-11,Unit,F1 Reporter details,Reporter must give a phone number or an email address,PersonTest.reporterNeedsContact(),As expected - all assertions passed,Pass
+UT-12,Unit,F1 Reporter details,"Invalid phone number, email and blank name are rejected",PersonTest.invalidContactDetails(),As expected - all assertions passed,Pass
+UT-13,Unit,F1 Reporter details,getRole is overridden by every Person subclass,PersonTest.rolesArePolymorphic(),As expected - all assertions passed,Pass
+UT-14,Unit,F2 Team profiles,"Invalid team ID, blank name or capacity outside 1-10 throw InvalidTeamException (brief 6d)",RescueTeamTest.invalidTeamInformation(),As expected - all assertions passed,Pass
+UT-15,Unit,F2 Team profiles,A team without members or animal categories fails validation,RescueTeamTest.incompleteProfileRejected(),As expected - all assertions passed,Pass
+UT-16,Unit,F2 Team profiles,Equipment of the same type is merged and missing equipment is reported,RescueTeamTest.equipmentAggregation(),As expected - all assertions passed,Pass
+UT-17,Unit,F2 Team profiles,Team becomes Assigned at maximum workload and Available again when released,RescueTeamTest.workloadChangesStatus(),As expected - all assertions passed,Pass
+UT-18,Unit,F2 Team profiles,A team with active incidents cannot be made unavailable,RescueTeamTest.cannotBecomeUnavailableWhileBusy(),As expected - all assertions passed,Pass
+UT-19,Unit,F2 Team profiles,"Team CSV row lists categories, skills, equipment and members",RescueTeamTest.csvRow(),As expected - all assertions passed,Pass
+UT-20,Unit,F1 Incident life-cycle,Missing location throws MissingLocationException (brief 6c),RescueIncidentTest.missingLocation(),As expected - all assertions passed,Pass
+UT-21,Unit,F1 Incident life-cycle,Zero animals or missing condition throws InvalidPriorityException (brief 6b),RescueIncidentTest.invalidPriorityData(),As expected - all assertions passed,Pass
+UT-22,Unit,F1 Incident life-cycle,"Required skills combine animal, environment and first aid for injured animals",RescueIncidentTest.requiredSkills(),As expected - all assertions passed,Pass
+UT-23,Unit,F1 Incident life-cycle,Assigning a team updates both ends of the association,RescueIncidentTest.assignTeamIsBidirectional(),As expected - all assertions passed,Pass
+UT-24,Unit,F1 Incident life-cycle,Completing an incident releases the team; illegal transitions are rejected,RescueIncidentTest.lifeCycle(),As expected - all assertions passed,Pass
+UT-25,Unit,F1 Incident life-cycle,"Incidents sort by priority score, then by report time",RescueIncidentTest.comparableOrdering(),As expected - all assertions passed,Pass
+UT-26,Unit,F3 Priority,Injured bird in danger on a road scores 40+30+8+15+5 = 98 (Critical),PriorityCalculatorTest.criticalScore(),As expected - all assertions passed,Pass
+UT-27,Unit,F3 Priority,Displaced reptile in a park scores 15+0+0+2+0 = 17 (Low),PriorityCalculatorTest.lowScore(),As expected - all assertions passed,Pass
+UT-28,Unit,F3 Priority,Trapped mammal group of six in a tree scores 35+0+15+10+3 = 63 (High),PriorityCalculatorTest.highScoreWithLargeGroup(),As expected - all assertions passed,Pass
+UT-29,Unit,F3 Priority,A custom strategy (overloaded constructor) is used and its score is limited to 100,PriorityCalculatorTest.customStrategyIsClamped(),As expected - all assertions passed,Pass
+UT-30,Unit,F3 Priority,Missing incident data throws InvalidPriorityException,PriorityCalculatorTest.missingDataRejected(),As expected - all assertions passed,Pass
+UT-31,Unit,F4 Team matching,Suitable teams are ranked by match score (spare capacity + specialist bonus),TeamMatcherTest.rankingOrder(),As expected - all assertions passed,Pass
+UT-32,Unit,F4 Team matching,"Teams are filtered out for wrong animal type, missing skill or missing equipment",TeamMatcherTest.filters(),As expected - all assertions passed,Pass
+UT-33,Unit,F4 Team matching,Unavailable or full teams are not suggested,TeamMatcherTest.availabilityAndWorkload(),As expected - all assertions passed,Pass
+UT-34,Unit,F4 Team matching,Assigning an unavailable or full team throws TeamUnavailableException (brief 6h),TeamMatcherTest.unavailableTeamRejected(),As expected - all assertions passed,Pass
+UT-35,Unit,F4 Team matching,Assigning a team without required equipment throws MissingEquipmentException (brief 6i),TeamMatcherTest.missingEquipmentRejected(),As expected - all assertions passed,Pass
+UT-36,Unit,F4 Team matching,Assigning a team that cannot handle the animal throws InvalidTeamException,TeamMatcherTest.wrongCategoryRejected(),As expected - all assertions passed,Pass
+UT-37,Unit,F2 Team register,Registering a duplicate or incomplete team throws InvalidTeamException,TeamRegistryTest.duplicateAndIncompleteTeams(),As expected - all assertions passed,Pass
+UT-38,Unit,F2 Team register,"Teams are found case-insensitively, unknown IDs are rejected and the next ID is suggested",TeamRegistryTest.lookup(),As expected - all assertions passed,Pass
+UT-39,Unit,F1/F4 Incident manager,Reporting generates sequential unique IDs and assesses the priority,IncidentManagerTest.reportIncident(),As expected - all assertions passed,Pass
+UT-40,Unit,F1/F4 Incident manager,Duplicate incident ID throws DuplicateIncidentException (brief 6e),IncidentManagerTest.duplicateIncident(),As expected - all assertions passed,Pass
+UT-41,Unit,F1/F4 Incident manager,Pending incidents come out of the priority queue most urgent first,IncidentManagerTest.pendingByPriority(),As expected - all assertions passed,Pass
+UT-42,Unit,F1/F4 Incident manager,"Assign, start and complete an incident; the team is released at the end",IncidentManagerTest.assignAndComplete(),As expected - all assertions passed,Pass
+UT-43,Unit,F1/F4 Incident manager,A team cannot update an incident assigned to another team; unknown IDs are rejected,IncidentManagerTest.wrongTeamAndUnknownIds(),As expected - all assertions passed,Pass
+UT-44,Unit,F1/F4 Incident manager,With no suitable team the incident stays Pending Assignment,IncidentManagerTest.keepPending(),As expected - all assertions passed,Pass
+CT-01,Concurrency,F7 Concurrency,200 reports from 8 threads at once all get unique IDs and are all stored,ConcurrencyTest.concurrentReportsGetUniqueIds(),As expected - all assertions passed,Pass
+CT-02,Concurrency,F7 Concurrency,50 threads competing for a team with capacity 2: exactly 2 assignments succeed,ConcurrencyTest.assignmentNeverExceedsCapacity(),As expected - all assertions passed,Pass
+CT-03,Concurrency,F7 Concurrency,"Batch of incoming reports: valid rows are created, bad rows fail without stopping the rest",ConcurrencyTest.batchWithBadRows(),As expected - all assertions passed,Pass
+CT-04,Concurrency,F7 Concurrency,Auto-assignment gives a contested team slot to the higher-priority incident,ConcurrencyTest.higherPriorityWinsContestedSlot(),As expected - all assertions passed,Pass
+CT-05,Concurrency,F7 Concurrency,Priorities and team searches for many incidents run in parallel with correct results,ConcurrencyTest.parallelPrioritiesAndSearch(),As expected - all assertions passed,Pass
+FT-01,File integrity,F5 File handling,Fields with commas and quotes survive a write/read round trip,CsvUtilTest.roundTrip(),As expected - all assertions passed,Pass
+FT-02,File integrity,F5 File handling,A line with an unclosed quote is rejected,CsvUtilTest.unclosedQuote(),As expected - all assertions passed,Pass
+FT-03,File integrity,F5 File handling,Teams and incidents load and the saved assignment restores the team workload,FileManagerTest.loadValidData(),As expected - all assertions passed,Pass
+FT-04,File integrity,F5 File handling,Save then reload produces byte-identical files,FileManagerTest.saveReloadRoundTrip(),As expected - all assertions passed,Pass
+FT-05,File integrity,F5 File handling,Invalid CSV rows are skipped and reported with their line numbers (brief 6f),FileManagerTest.invalidRowsRejected(),As expected - all assertions passed,Pass
+FT-06,File integrity,F5 File handling,A missing data file throws DataFileException (brief 6g),FileManagerTest.missingFile(),As expected - all assertions passed,Pass
+FT-07,File integrity,F5 File handling,A failed save throws DataFileException and leaves no temporary file (brief 6g),FileManagerTest.failedWrite(),As expected - all assertions passed,Pass
+FT-08,File integrity,F5 File handling,Rescue report lists pending and completed incidents and is written to reports/,FileManagerTest.rescueReport(),As expected - all assertions passed,Pass
+FT-09,File integrity,F5 File handling,Activity log records assignments and status changes with one header row,FileManagerTest.activityLog(),As expected - all assertions passed,Pass
+UAT-01,User acceptance,"F1, F6","Reporter enters invalid values (letter for a number, 'dragon', 'sleepy', blank location, 'abc' animals, 'maybe', 'rocket', bad phone) -> Each invalid value is rejected with a message and asked again","Console, report/uat/session1_output.txt","Every value re-prompted; incident INC-0011 created, Critical (95)",Pass
+UAT-02,User acceptance,"F1, F3","Reporter completes a valid report of 2 injured gulls on a roof in danger -> Unique ID generated, priority assessed and shown, data saved","Console, report/uat/session1_output.txt","INC-0011 created, Critical score 95, shown with required skills and advice",Pass
+UAT-03,User acceptance,Access,"Coordinator signs in with staff ID 'X1', then 'S001' -> Invalid staff ID rejected","Console, report/uat/session1_output.txt",'Staff ID must look like S001'; signed in as Sam Campbell [S001],Pass
+UAT-04,User acceptance,F6h,Coordinator assigns unavailable team T06 to INC-0011 -> Assignment refused,"Console, report/uat/session1_output.txt",[ERROR] Team T06 is unavailable,Pass
+UAT-05,User acceptance,F6i,"Coordinator assigns team T01 (no ladder) to INC-0011 -> Assignment refused, missing item named","Console, report/uat/session1_output.txt",[ERROR] Team T01 is missing required equipment: Ladder,Pass
+UAT-06,User acceptance,F4,"Coordinator accepts best match for INC-0011 -> Best team assigned, workload updated","Console, report/uat/session1_output.txt","T02 assigned, workload 1/2, saved and logged",Pass
+UAT-07,User acceptance,"F1, F5d","Team T02 tries Assigned -> Completed, then In Progress -> Completed -> Illegal step refused; valid steps accepted; team released","Console, report/uat/session1_output.txt",Illegal change refused; INC-0011 completed; T02 workload 0/2,Pass
+UAT-08,User acceptance,F5e,Coordinator generates the rescue report -> Report file with completed and pending incidents,"Console, report/uat/session1_output.txt",Report saved to data/reports/rescue_report_<time>.txt,Pass
+UAT-09,User acceptance,F6d,"Rescue team signs in with unknown ID T99 -> Error shown, back to main menu","Console, report/uat/session2_output.txt",[ERROR] No team found with ID 'T99',Pass
+UAT-10,User acceptance,View,"Coordinator views details of INC-9999 -> Not-found error, program continues","Console, report/uat/session2_output.txt",[ERROR] No incident found with ID 'INC-9999',Pass
+UAT-11,User acceptance,F4,"Assign a team to a trapped turtle in water (needs reptile handling + water rescue) -> No suitable team: reasons listed, incident kept pending","Console, report/uat/session2_output.txt",Reason shown for each of the 6 teams; INC-0011 stays Pending Assignment,Pass
+UAT-12,User acceptance,"F2, F6d","Register team with existing ID T01, invalid ID 'X', invalid phone -> Each invalid value re-prompted; team registered","Console, report/uat/session2_output.txt",T07 Otter Patrol registered with status Available,Pass
+UAT-13,User acceptance,F7c,Search teams for ALL pending incidents -> Searches run on several threads,"Console, report/uat/session2_output.txt",4 worker threads; matches listed; INC-0011 kept pending,Pass
+UAT-14,User acceptance,"F7a, F6a, F6c","Process incoming_reports.csv (9 rows, 3 invalid) -> Valid rows become incidents; invalid rows rejected with line numbers","Console, report/uat/session2_output.txt","6 created on 4 threads; lines 6 (DRAGON), 7 (no location), 10 ('two') rejected",Pass
+UAT-15,User acceptance,"F7, F3",Auto-assign all pending incidents -> Most urgent first; contested team goes to higher priority,"Console, report/uat/session2_output.txt",9 assigned; INC-0009 (Critical 80) kept pending because T04 was filled by INC-0012 (90),Pass
+UAT-16,User acceptance,F1,Change completed INC-0001 to Cancelled; cancel assigned INC-0008 -> First refused; second accepted and team released,"Console, report/uat/session2_output.txt","Refused; INC-0008 cancelled, T03 released",Pass
+UAT-17,User acceptance,F5a-d,Restart the program on the saved data -> All saved data reloads without errors,"Console, report/uat/session3_restart_output.txt","7 teams and 17 incidents loaded, 0 rows skipped",Pass
+UAT-18,User acceptance,"F6e, F6f","Start with incidents.csv containing a duplicate ID, 'FISH' and unknown team T99 -> Bad rows skipped with line numbers; valid rows load","Console, report/uat/session4_corrupt_csv_output.txt","10 loaded, 3 skipped: line 12 duplicate, line 13 FISH, line 14 T99",Pass

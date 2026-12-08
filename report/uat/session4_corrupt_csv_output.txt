@@ -1,0 +1,20 @@
+
+========================================================================================================
+  URBAN WILDLIFE RESCUE COORDINATION SYSTEM   (CM2601 - Dulith Athukorala, 2522834)
+========================================================================================================
+  Choose your role from the menu. Type the number of an option and press Enter.
+  Loading data from C:\Users\user\AppData\Local\Temp\tmp.fbUh9t1gHN\bad
+  [OK] Teams: 6 loaded, 0 invalid row(s) skipped.
+  [OK] Incidents: 10 loaded, 3 invalid row(s) skipped.
+  [WARNING] incidents.csv line 12: Incident ID INC-0003 already exists.
+  [WARNING] incidents.csv line 13: Invalid animal type 'FISH'. Expected one of: BIRD, REPTILE, MAMMAL
+  [WARNING] incidents.csv line 14: assigned team T99 does not exist
+
+========================================================================================================
+  MAIN MENU   |   incidents: 10 (4 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]:   Data saved. Goodbye.

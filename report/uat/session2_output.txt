@@ -1,0 +1,418 @@
+
+========================================================================================================
+  URBAN WILDLIFE RESCUE COORDINATION SYSTEM   (CM2601 - Dulith Athukorala, 2522834)
+========================================================================================================
+  Choose your role from the menu. Type the number of an option and press Enter.
+  Loading data from C:\Users\user\AppData\Local\Temp\tmp.fbUh9t1gHN\data2
+  [OK] Teams: 6 loaded, 0 invalid row(s) skipped.
+  [OK] Incidents: 10 loaded, 0 invalid row(s) skipped.
+
+========================================================================================================
+  MAIN MENU   |   incidents: 10 (4 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]: 
+========================================================================================================
+  RESCUE TEAM - sign in
+========================================================================================================
+  ID   Name                       Status       Load  Animals                  Skills
+  ------------------------------------------------------------------------------------------------------
+  T01  Feathered Response Unit    Available    0/3   Bird                     Avian Handling, First Aid
+       Equipment: Animal Carrier x4, Net x2, Protective Gloves x4, First Aid Kit x1
+       Members:   3 (Amira Shah - Team Leader, Callum Reid - Bird Handler, Isla Murray - Volunteer)
+  T02  Rooftop and Tree Rescue    Available    0/2   Bird, Mammal             Avian Handling, Mammal Handling, Rope Access, First Aid
+       Equipment: Climbing Gear x2, Ladder x2, Net x1, Animal Carrier x2, Protective Gloves x2
+       Members:   2 (Ewan Fraser - Team Leader, Priya Nair - Rope Technician)
+  T03  Reptile Response Unit      Available    0/2   Reptile                  Reptile Handling, First Aid
+       Equipment: Snake Hook x2, Protective Gloves x4, Animal Carrier x2, First Aid Kit x1
+       Members:   2 (Lewis Grant - Team Leader, Hannah Kerr - Reptile Specialist)
+  T04  Water and Road Response    Available    1/2   Bird, Reptile, Mammal    Avian Handling, Mammal Handling, Water Rescue, First Aid, Traffic Management
+       Equipment: Boat x1, Net x2, Traffic Cones x6, Animal Carrier x2, First Aid Kit x1
+       Members:   3 (Ross Mackay - Team Leader, Sofia Costa - Water Rescuer, Jamie Watt - Driver)
+  T05  Urban Mammal Team          Available    1/3   Mammal                   Mammal Handling, First Aid, Traffic Management
+       Equipment: Animal Carrier x3, Protective Gloves x6, Traffic Cones x4, First Aid Kit x2
+       Members:   2 (Fiona Bruce - Team Leader, Daniel Okafor - Mammal Handler)
+  T06  Night Shift Generalists    Unavailable  0/2   Bird, Reptile, Mammal    Avian Handling, Reptile Handling, Mammal Handling
+       Equipment: Animal Carrier x2, Protective Gloves x2
+       Members:   1 (Megan Duncan - Team Leader)
+  6 team(s).
+Your team ID (e.g. T01):   [ERROR] No team found with ID 'T99'.
+
+========================================================================================================
+  MAIN MENU   |   incidents: 10 (4 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]: 
+========================================================================================================
+  REPORTER - report an injured, trapped, displaced or abandoned animal
+========================================================================================================
+   1. Report a new incident
+   0. Back to main menu
+Choose an option [0-1]:   Answer each question. Type the number or the name of an option.
+Are you (1) a member of the public or (2) a staff member? [1-2]:    1) Bird   2) Reptile   3) Mammal   
+Animal type: Species, e.g. pigeon, fox, corn snake (optional, press Enter to skip):    1) Injured   2) Trapped   3) Abandoned   4) Displaced   
+Condition of the animal: Approximate location (street, landmark):    1) Road   2) Water   3) Rooftop   4) Tree   5) Residential   
+   6) Park   
+Type of place: Number of animals involved [1-500]: Is the animal in immediate danger? (y/n):    1) Animal Carrier   2) Climbing Gear   3) Ladder   4) Net   5) Boat   
+   6) Snake Hook   7) Protective Gloves   8) First Aid Kit   9) Traffic Cones   
+Special requirements (comma separated, Enter for none):   Contact details (a phone number or an email address is required).
+Your name: Phone number (optional, press Enter to skip): Email address (optional, press Enter to skip):   [OK] Incident reported. Your incident ID is INC-0011.
+  Priority: Medium (score 50). A coordinator will assign a rescue team.
+  ------------------------------------------------------------------------------------------------------
+  Incident ID:           INC-0011
+  Status:                Pending Assignment
+  Priority:              Medium (score 50 of 100)
+  Animal:                Reptile (Turtle) x1
+  Condition:             Trapped
+  Immediate danger:      No
+  Location:              Duthie Park pond (Water)
+  Special requirements:  none
+  Required skills:       Reptile Handling, Water Rescue
+  Handling advice:       Use a snake hook and gloves; treat as venomous until identified.
+  Reported by:           Kim, kim@example.com
+  Reported at:           2026-12-08 10:57
+  Assigned team:         none
+  ------------------------------------------------------------------------------------------------------
+
+Press Enter to continue: 
+========================================================================================================
+  REPORTER - report an injured, trapped, displaced or abandoned animal
+========================================================================================================
+   1. Report a new incident
+   0. Back to main menu
+Choose an option [0-1]: 
+========================================================================================================
+  MAIN MENU   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]: 
+========================================================================================================
+  RESCUE COORDINATOR - sign in
+========================================================================================================
+Your name: Staff ID (e.g. S001):   [OK] Signed in as Sam Campbell [S001].
+
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: Incident ID (e.g. INC-0007):   [ERROR] No incident found with ID 'INC-9999'.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]:   Incidents pending assignment:
+  ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0009  Critical    80  Bird (Mallard duc... Displaced  Storm drain, King Street YES    Pending Assignment -   
+  INC-0010  High        70  Mammal (Roe deer)    Trapped    Fence beside Westburn... YES    Pending Assignment -   
+  INC-0007  Medium      50  Bird (Pigeon)        Injured    Marischal College cou... no     Pending Assignment -   
+  INC-0011  Medium      50  Reptile (Turtle)     Trapped    Duthie Park pond         no     Pending Assignment -   
+  INC-0008  Low         30  Reptile (Bearded ... Abandoned  Box left outside Bon ... no     Pending Assignment -   
+  5 incident(s).
+Incident ID:   INC-0011 Reptile (Turtle) Trapped at Duthie Park pond (Water) [Medium, Pending Assignment]
+  Needs skills: Reptile Handling, Water Rescue   Equipment: none
+  [WARNING] No suitable team is available. Reasons:
+    T01 Feathered Response Unit: does not handle Reptiles
+    T02 Rooftop and Tree Rescue: does not handle Reptiles
+    T03 Reptile Response Unit: missing skill(s): Water Rescue
+    T04 Water and Road Response: missing skill(s): Reptile Handling
+    T05 Urban Mammal Team: does not handle Reptiles
+    T06 Night Shift Generalists: missing skill(s): Water Rescue
+  [WARNING] Incident INC-0011 stays Pending Assignment.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 6
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]:   Enter the new team's profile. Every value is checked as you type it.
+Team ID (press Enter for T07):   ! Team T01 already exists.
+Team ID (press Enter for T07):   ! Invalid team ID 'X'. Use T followed by digits, e.g. T07.
+Team ID (press Enter for T07): Team name: Maximum simultaneous incidents [1-10]:    1) Bird   2) Reptile   3) Mammal   
+Animal categories the team can handle (comma separated):    1) Avian Handling   2) Reptile Handling   3) Mammal Handling   4) Rope Access   5) Water Rescue   
+   6) First Aid   7) Traffic Management   
+Rescue skills (comma separated, Enter for none):    1) Animal Carrier   2) Climbing Gear   3) Ladder   4) Net   5) Boat   
+   6) Snake Hook   7) Protective Gloves   8) First Aid Kit   9) Traffic Cones   
+Available equipment (comma separated, Enter for none): Quantity of Net [1-50]: Quantity of Boat [1-50]: Member name: Member phone:   ! Invalid phone number 'phone'. Use 7-20 digits, spaces, +, - or brackets.
+Member phone: Member role, e.g. Team Leader (optional, press Enter to skip): Add another member? (y/n):   [OK] Team T07 registered with status Available.
+  ID   Name                       Status       Load  Animals                  Skills
+  ------------------------------------------------------------------------------------------------------
+  T07  Otter Patrol               Available    0/3   Reptile, Mammal          Mammal Handling, Water Rescue, First Aid
+       Equipment: Net x1, Boat x2
+       Members:   1 (Lee Ward - Leader)
+  1 team(s).
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: Incident ID, or ALL to search for every pending incident (concurrent):   INC-0011 Reptile (Turtle) Trapped at Duthie Park pond (Water) [Medium, Pending Assignment]
+  Needs skills: Reptile Handling, Water Rescue   Equipment: none
+  [WARNING] No suitable team is available. Reasons:
+    T01 Feathered Response Unit: does not handle Reptiles
+    T02 Rooftop and Tree Rescue: does not handle Reptiles
+    T03 Reptile Response Unit: missing skill(s): Water Rescue
+    T04 Water and Road Response: missing skill(s): Reptile Handling
+    T05 Urban Mammal Team: does not handle Reptiles
+    T06 Night Shift Generalists: missing skill(s): Water Rescue
+    T07 Otter Patrol: missing skill(s): Reptile Handling
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: Incident ID, or ALL to search for every pending incident (concurrent): 
+  Search teams for pending incidents - finished in 12 ms
+  Worker threads used: [worker-1-1, worker-1-2, worker-1-3, worker-1-4]
+  [OK] INC-0009 (Critical): [T04 Water and Road Response (match 60)]
+  [OK] INC-0010 (High): [T05 Urban Mammal Team (match 80), T02 Rooftop and Tree Rescue (match 70)]
+  [OK] INC-0007 (Medium): [T01 Feathered Response Unit (match 90), T02 Rooftop and Tree Rescue (match 70), T04 Water and Road Response (match 60)]
+  [OK] INC-0008 (Low): [T03 Reptile Response Unit (match 80)]
+  [FAILED] INC-0011 (Medium): no suitable team - kept pending
+  4 succeeded, 1 failed.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 11 (5 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: Reports file (press Enter for data2\incoming_reports.csv):   9 report(s) found. Every report creates a new incident.
+Process them now using 4 worker threads? (y/n): 
+  Process incoming reports - finished in 15 ms
+  Worker threads used: [worker-2-1, worker-2-2, worker-2-3, worker-2-4]
+  [OK] incoming_reports.csv line 2: created INC-0012 Bird (Kittiwake) - Critical (90)
+  [OK] incoming_reports.csv line 3: created INC-0014 Mammal (Badger) - Critical (83)
+  [OK] incoming_reports.csv line 4: created INC-0015 Reptile (Royal python) - Low (30)
+  [OK] incoming_reports.csv line 5: created INC-0013 Bird (Starling) - Medium (40)
+  [OK] incoming_reports.csv line 8: created INC-0016 Mammal (Fox cubs) - Low (31)
+  [OK] incoming_reports.csv line 9: created INC-0017 Bird (Tawny owl) - Medium (47)
+  [FAILED] incoming_reports.csv line 6: Invalid animal type 'DRAGON'. Expected one of: BIRD, REPTILE, MAMMAL
+  [FAILED] incoming_reports.csv line 7: The location of the incident is missing.
+  [FAILED] incoming_reports.csv line 10: numberOfAnimals must be a whole number, found 'two'
+  6 succeeded, 3 failed.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 17 (11 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: 
+  Automatic team assignment - finished in 0 ms
+  Worker threads used: [worker-3-1, worker-3-2, worker-3-3, worker-3-4]
+  [OK] INC-0012 (Critical) assigned to T04 Water and Road Response
+  [OK] INC-0014 (Critical) assigned to T05 Urban Mammal Team
+  [OK] INC-0010 (High) assigned to T05 Urban Mammal Team
+  [OK] INC-0007 (Medium) assigned to T01 Feathered Response Unit
+  [OK] INC-0017 (Medium) assigned to T01 Feathered Response Unit
+  [OK] INC-0013 (Medium) assigned to T02 Rooftop and Tree Rescue
+  [OK] INC-0016 (Low) assigned to T02 Rooftop and Tree Rescue
+  [OK] INC-0008 (Low) assigned to T03 Reptile Response Unit
+  [OK] INC-0015 (Low) assigned to T03 Reptile Response Unit
+  [FAILED] INC-0009 (Critical): no suitable team available - kept pending
+  [FAILED] INC-0011 (Medium): no suitable team available - kept pending
+  9 succeeded, 2 failed.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 17 (2 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: Incident ID:   INC-0001 Mammal (Fox) Injured at A90 near Bridge of Dee roundabout (Road) [Critical, Completed]
+   1) In Progress   2) Completed   3) Cancelled   
+New status:   [ERROR] Cannot change incident INC-0001 from Completed to Cancelled.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 17 (2 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: Incident ID:   INC-0008 Reptile (Bearded dragon) Abandoned at Box left outside Bon Accord Centre (Residential) [Low, Assigned]
+   1) In Progress   2) Completed   3) Cancelled   
+New status:   [OK] INC-0008 is now Cancelled.
+  Team T03 Reptile Response Unit [Available, 1/2] has been released.
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 17 (2 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: Show (1) all, (2) pending, (3) active or (4) closed incidents [1-4]:   ID        Priority Score  Animal               Condition  Location                 Danger Status             Team
+  ------------------------------------------------------------------------------------------------------
+  INC-0004  Critical    98  Bird (Mute swan)     Injured    River Don by Seaton P... YES    In Progress        T04 
+  INC-0012  Critical    90  Bird (Kittiwake)     Injured    Footdee harbour wall     YES    Assigned           T04 
+  INC-0001  Critical    88  Mammal (Fox)         Injured    A90 near Bridge of De... YES    Completed          T05 
+  INC-0014  Critical    83  Mammal (Badger)      Trapped    Cattle grid on Counte... YES    Assigned           T05 
+  INC-0009  Critical    80  Bird (Mallard duc... Displaced  Storm drain, King Street YES    Pending Assignment -   
+  INC-0010  High        70  Mammal (Roe deer)    Trapped    Fence beside Westburn... YES    Assigned           T05 
+  INC-0002  Medium      52  Bird (Herring gull)  Trapped    Union Street shop roo... no     Completed          T02 
+  INC-0007  Medium      50  Bird (Pigeon)        Injured    Marischal College cou... no     Assigned           T01 
+  INC-0011  Medium      50  Reptile (Turtle)     Trapped    Duthie Park pond         no     Pending Assignment -   
+  INC-0006  Medium      48  Mammal (Grey squi... Trapped    Oak tree, Hazlehead Park no     Cancelled          -   
+  INC-0017  Medium      47  Bird (Tawny owl)     Injured    Hazlehead woods footpath no     Assigned           T01 
+  INC-0013  Medium      40  Bird (Starling)      Displaced  Chimney of house on Q... no     Assigned           T02 
+  INC-0016  Low         31  Mammal (Fox cubs)    Displaced  Building site at Gart... no     Assigned           T02 
+  INC-0003  Low         30  Reptile (Corn snake) Abandoned  Garden shed, Rosemoun... no     Completed          T03 
+  INC-0008  Low         30  Reptile (Bearded ... Abandoned  Box left outside Bon ... no     Cancelled          T03 
+  INC-0015  Low         30  Reptile (Royal py... Abandoned  Stairwell of Seaton t... no     Assigned           T03 
+  INC-0005  Low         28  Mammal (Hedgehog)    Displaced  Duthie Park flower beds  no     Assigned           T05 
+  17 incident(s).
+
+Press Enter to continue: 
+========================================================================================================
+  RESCUE COORDINATOR - Sam Campbell [S001]   |   incidents: 17 (2 pending)   teams: 7
+========================================================================================================
+   1. View incidents (highest priority first)
+   2. View incident details
+   3. Re-assess priorities of open incidents (concurrent)
+   4. Register a rescue team
+   5. View rescue teams
+   6. Search available teams for an incident
+   7. Assign a rescue team to an incident
+   8. Auto-assign teams to all pending incidents (concurrent)
+   9. Process incoming reports file (concurrent)
+  10. Update incident status
+  11. Generate rescue report (completed and pending)
+  12. Reload data from CSV files
+   0. Back to main menu
+Choose an option [0-12]: 
+========================================================================================================
+  MAIN MENU   |   incidents: 17 (2 pending)   teams: 7
+========================================================================================================
+   1. Reporter            - report an animal in need of rescue
+   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports
+   3. Rescue Team         - view your incidents and update their status
+   0. Save and exit
+Choose an option [0-3]:   Data saved. Goodbye.
