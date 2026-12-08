@@ -1,0 +1,10 @@
+animalType,species,condition,location,environment,numberOfAnimals,immediateDanger,specialRequirements,reporterName,reporterPhone,reporterEmail
+BIRD,Kittiwake,INJURED,Footdee harbour wall,WATER,1,YES,NET;BOAT,Ellie Morrison,07700 900301,
+MAMMAL,Badger,TRAPPED,Cattle grid on Countesswells Road,ROAD,1,YES,ANIMAL_CARRIER;TRAFFIC_CONES,Graham Low,07700 900302,graham.low@example.com
+REPTILE,Royal python,ABANDONED,Stairwell of Seaton tower block,RESIDENTIAL,1,NO,SNAKE_HOOK,Aberdeen City Council (Staff: M. Innes),01224 900310,housing@example.org
+BIRD,Starling,DISPLACED,Chimney of house on Queens Road,ROOFTOP,3,NO,LADDER;CLIMBING_GEAR,Ruth Simpson,07700 900304,
+DRAGON,Unknown,INJURED,Castlegate,RESIDENTIAL,1,NO,,Prank Caller,07700 900305,
+MAMMAL,Otter cub,ABANDONED,,WATER,1,YES,BOAT,Kirsty Bell,07700 900306,kirsty.bell@example.com
+MAMMAL,Fox cubs,DISPLACED,Building site at Garthdee,RESIDENTIAL,4,NO,ANIMAL_CARRIER,Ahmed Hussain,07700 900307,
+BIRD,Tawny owl,INJURED,Hazlehead woods footpath,PARK,1,NO,ANIMAL_CARRIER,Lucy Thomson,07700 900308,lucy.t@example.com
+REPTILE,Tortoise,DISPLACED,Pittodrie Street pavement,ROAD,two,NO,,Ben Arnott,07700 900309,
