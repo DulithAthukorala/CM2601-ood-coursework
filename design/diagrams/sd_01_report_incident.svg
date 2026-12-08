@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1399" height="1159" viewBox="0 0 1399 1159">
+<rect x="0" y="0" width="1399" height="1159" fill="#fff"/>
+<circle cx="78.0" cy="35" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+<line x1="78.0" y1="40" x2="78.0" y2="50" stroke="#000" stroke-width="1"/>
+<line x1="70.0" y1="43" x2="86.0" y2="43" stroke="#000" stroke-width="1"/>
+<line x1="78.0" y1="50" x2="71.0" y2="58" stroke="#000" stroke-width="1"/>
+<line x1="78.0" y1="50" x2="85.0" y2="58" stroke="#000" stroke-width="1"/>
+<text x="78.0" y="71.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">Reporter</text>
+<line x1="78.0" y1="76" x2="78.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="173.5" y="30" width="109" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="228.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:ReporterMenu</text>
+<line x1="228.0" y1="64" x2="228.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="347.0" y="30" width="102" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="398.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:InputHelper</text>
+<line x1="398.0" y1="64" x2="398.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="543.0" y="30" width="130" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="608.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:IncidentManager</text>
+<line x1="608.0" y1="64" x2="608.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="716.5" y="433.0" width="123" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="778.0" y="454.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:RescueIncident</text>
+<line x1="778.0" y1="467.0" x2="778.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="872.5" y="30" width="151" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="948.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:PriorityCalculator</text>
+<line x1="948.0" y1="64" x2="948.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="1070.0" y="30" width="96" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1118.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:ConsoleUI</text>
+<line x1="1118.0" y1="64" x2="1118.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="1267.0" y="30" width="102" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1318.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:FileManager</text>
+<line x1="1318.0" y1="64" x2="1318.0" y2="1144" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="165.5" y="166" width="291.5" height="190" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="345.0" y="238" width="106.0" height="66" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="708.5" y="515.0" width="323.0" height="28.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="22.0" y="643.0" width="1355.0" height="452.0" fill="none" stroke="#000" stroke-width="1"/>
+<line x1="22.0" y1="741.0" x2="1377.0" y2="741.0" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="1068.0" y="871.0" width="303.0" height="100.0" fill="none" stroke="#000" stroke-width="1"/>
+<line x1="1068.0" y1="939.0" x2="1371.0" y2="939.0" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="223.0" y="94" width="10" height="1020.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="229.0" y="134" width="10" height="979.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="393.0" y="202" width="10" height="130" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="399.0" y="284" width="10" height="16" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="603.0" y="384" width="10" height="391.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="609.0" y="424" width="10" height="16" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="943.0" y="479.0" width="10" height="92.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="609.0" y="611.0" width="10" height="16.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="1113.0" y="805.0" width="10" height="183.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="1313.0" y="835.0" width="10" height="127.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="1113.0" y="1003.0" width="10" height="53.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="1313.0" y="1033.0" width="10" height="19.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M 165.5,166 L 209.5,166 L 209.5,176 L 202.5,183 L 165.5,183 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="170.5" y="178.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">loop</text>
+<rect x="209.2" y="169.5" width="163.3" height="15.0" fill="#fff"/><text x="290.9" y="180.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[for each incident detail]</text>
+<path d="M 345.0,238 L 389.0,238 L 389.0,248 L 382.0,255 L 345.0,255 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="350.0" y="250.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">loop</text>
+<rect x="390.1" y="241.5" width="96.8" height="15.0" fill="#fff"/><text x="438.5" y="252.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[input invalid]</text>
+<path d="M 708.5,515.0 L 745.5,515.0 L 745.5,525.0 L 738.5,532.0 L 708.5,532.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="713.5" y="527.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">ref</text>
+<rect x="744.9" y="525.0" width="250.2" height="16.0" fill="#fff"/><text x="870.0" y="537.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">Assess Incident Priority  («include»)</text>
+<path d="M 22.0,643.0 L 59.0,643.0 L 59.0,653.0 L 52.0,660.0 L 22.0,660.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="27.0" y="655.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">alt</text>
+<rect x="58.5" y="646.5" width="175.4" height="15.0" fill="#fff"/><text x="146.2" y="657.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[incident ID already exists]</text>
+<rect x="25.2" y="744.5" width="90.7" height="15.0" fill="#fff"/><text x="70.6" y="755.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[ID is unique]</text>
+<path d="M 1068.0,871.0 L 1105.0,871.0 L 1105.0,881.0 L 1098.0,888.0 L 1068.0,888.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1073.0" y="883.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">alt</text>
+<rect x="1106.2" y="874.5" width="90.7" height="15.0" fill="#fff"/><text x="1151.6" y="885.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[write failed]</text>
+<rect x="1072.1" y="942.5" width="48.4" height="15.0" fill="#fff"/><text x="1096.3" y="953.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[saved]</text>
+<line x1="78.0" y1="94" x2="223.0" y2="94" stroke="#000" stroke-width="1"/>
+<path d="M 214.0,98.0 L 223.0,94.0 L 214.0,90.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="102.1" y="76.5" width="96.8" height="15.0" fill="#fff"/><text x="150.5" y="87.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">handleChoice(1)</text>
+<polyline points="233.0,124.0 267.0,124.0 267.0,140.0 239.0,140.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 248.0,135.9 L 239.0,140.0 L 248.0,144.1 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="273.0" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">reportIncident()</text>
+<line x1="239.0" y1="202" x2="393.0" y2="202" stroke="#000" stroke-width="1"/>
+<path d="M 384.0,206.1 L 393.0,202.0 L 384.0,197.9 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="195.0" y="184.5" width="242.0" height="15.0" fill="#fff"/><text x="316.0" y="195.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">readEnum() / readNonBlank() / readInt()</text>
+<polyline points="403.0,274.0 437.0,274.0 437.0,290.0 409.0,290.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 418.0,285.9 L 409.0,290.0 L 418.0,294.1 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="443.0" y="279.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">readLine(prompt)</text>
+<line x1="393.0" y1="332" x2="239.0" y2="332" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="247.0,328.0 239.0,332.0 247.0,336.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="279.7" y="314.5" width="72.6" height="15.0" fill="#fff"/><text x="316.0" y="325.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">valid value</text>
+<line x1="239.0" y1="384" x2="603.0" y2="384" stroke="#000" stroke-width="1"/>
+<path d="M 594.0,388.1 L 603.0,384.0 L 594.0,379.9 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="300.0" y="366.5" width="242.0" height="15.0" fill="#fff"/><text x="421.0" y="377.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">reportIncident(category, ..., reporter)</text>
+<polyline points="613.0,414.0 647.0,414.0 647.0,430.0 619.0,430.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 628.0,425.9 L 619.0,430.0 L 628.0,434.1 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="653.0" y="419.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">generateIncidentId()</text>
+<line x1="613.0" y1="450" x2="716.5" y2="450" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="708.5,454.0 716.5,450.0 708.5,446.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="637.5" y="432.5" width="54.4" height="15.0" fill="#fff"/><text x="664.8" y="443.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">«create»</text>
+<line x1="613.0" y1="479.0" x2="943.0" y2="479.0" stroke="#000" stroke-width="1"/>
+<path d="M 934.0,483.1 L 943.0,479.0 L 934.0,474.9 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="726.6" y="461.5" width="102.8" height="15.0" fill="#fff"/><text x="778.0" y="472.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">assess(incident)</text>
+<line x1="943.0" y1="571.0" x2="613.0" y2="571.0" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="621.0,567.0 613.0,571.0 621.0,575.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="759.9" y="553.5" width="36.2" height="15.0" fill="#fff"/><text x="778.0" y="564.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">level</text>
+<polyline points="613.0,601.0 647.0,601.0 647.0,617.0 619.0,617.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 628.0,613.0 L 619.0,617.0 L 628.0,621.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="653.0" y="606.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">addIncident(incident)</text>
+<line x1="603.0" y1="679.0" x2="239.0" y2="679.0" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="247.0,675.0 239.0,679.0 247.0,683.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="339.4" y="661.5" width="163.3" height="15.0" fill="#fff"/><text x="421.0" y="672.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">DuplicateIncidentException</text>
+<line x1="229.0" y1="709.0" x2="78.0" y2="709.0" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="86.0,705.0 78.0,709.0 86.0,713.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="111.2" y="691.5" width="84.7" height="15.0" fill="#fff"/><text x="153.5" y="702.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">error message</text>
+<line x1="603.0" y1="775.0" x2="239.0" y2="775.0" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="247.0,771.0 239.0,775.0 247.0,779.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="393.8" y="757.5" width="54.4" height="15.0" fill="#fff"/><text x="421.0" y="768.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">incident</text>
+<line x1="239.0" y1="805.0" x2="1113.0" y2="805.0" stroke="#000" stroke-width="1"/>
+<path d="M 1104.0,809.0 L 1113.0,805.0 L 1104.0,801.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="627.6" y="787.5" width="96.8" height="15.0" fill="#fff"/><text x="676.0" y="798.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">saveIncidents()</text>
+<line x1="1123.0" y1="835.0" x2="1313.0" y2="835.0" stroke="#000" stroke-width="1"/>
+<path d="M 1304.0,839.0 L 1313.0,835.0 L 1304.0,831.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="1142.4" y="817.5" width="151.2" height="15.0" fill="#fff"/><text x="1218.0" y="828.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">saveIncidents(incidents)</text>
+<line x1="1313.0" y1="907.0" x2="1123.0" y2="907.0" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="1131.0,903.0 1123.0,907.0 1131.0,911.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="1097.0" y="889.5" width="242.0" height="15.0" fill="#fff"/><text x="1218.0" y="900.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">DataFileException (data kept in memory)</text>
+<line x1="239.0" y1="1003.0" x2="1113.0" y2="1003.0" stroke="#000" stroke-width="1"/>
+<path d="M 1104.0,1007.0 L 1113.0,1003.0 L 1104.0,999.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="555.0" y="985.5" width="242.0" height="15.0" fill="#fff"/><text x="676.0" y="996.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">logActivity(incident, "REPORTED", name)</text>
+<line x1="1123.0" y1="1033.0" x2="1313.0" y2="1033.0" stroke="#000" stroke-width="1"/>
+<path d="M 1304.0,1037.0 L 1313.0,1033.0 L 1304.0,1029.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="1097.0" y="1015.5" width="242.0" height="15.0" fill="#fff"/><text x="1218.0" y="1026.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">appendActivityLog(incident, action, by)</text>
+<line x1="229.0" y1="1071.0" x2="78.0" y2="1071.0" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="86.0,1067.0 78.0,1071.0 86.0,1075.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="77.9" y="1053.5" width="151.2" height="15.0" fill="#fff"/><text x="153.5" y="1064.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">incident ID and priority</text>
+</svg>
