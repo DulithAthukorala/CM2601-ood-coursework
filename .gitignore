@@ -14,7 +14,7 @@ app/out/
 app/out-test/
 app/logs/
 app/data/reports/
-app/data/assignments_log.csv
+app/data/activity_log.csv
 app/data/*.tmp
 dist/
 *.class

@@ -40,7 +40,6 @@ public class RescueIncident implements Identifiable, CsvSerializable, Comparable
     private final Set<EquipmentType> specialRequirements;
     private final Reporter reporter;
     private final LocalDateTime reportedAt;
-    private LocalDateTime lastUpdated;
     private IncidentStatus status;
     private int priorityScore;
     private PriorityLevel priorityLevel;
@@ -120,7 +119,6 @@ public class RescueIncident implements Identifiable, CsvSerializable, Comparable
         }
         this.reporter = reporter;
         this.reportedAt = (reportedAt == null) ? LocalDateTime.now() : reportedAt.truncatedTo(ChronoUnit.SECONDS);
-        this.lastUpdated = this.reportedAt;
         this.status = (status == null) ? IncidentStatus.PENDING_ASSIGNMENT : status;
         this.priorityScore = 0;
         this.priorityLevel = PriorityLevel.LOW;
@@ -164,10 +162,6 @@ public class RescueIncident implements Identifiable, CsvSerializable, Comparable
 
     public LocalDateTime getReportedAt() {
         return this.reportedAt;
-    }
-
-    public LocalDateTime getLastUpdated() {
-        return this.lastUpdated;
     }
 
     public synchronized IncidentStatus getStatus() {
@@ -244,7 +238,6 @@ public class RescueIncident implements Identifiable, CsvSerializable, Comparable
         team.addIncident(this);
         this.assignedTeam = team;
         this.status = IncidentStatus.ASSIGNED;
-        this.lastUpdated = LocalDateTime.now().truncatedTo(ChronoUnit.SECONDS);
     }
 
     /**
@@ -277,7 +270,6 @@ public class RescueIncident implements Identifiable, CsvSerializable, Comparable
                     + this.incidentId + ".");
         }
         this.status = next;
-        this.lastUpdated = LocalDateTime.now().truncatedTo(ChronoUnit.SECONDS);
         if (next.isClosed() && this.assignedTeam != null) {
             this.assignedTeam.removeIncident(this);
         }
