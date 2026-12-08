@@ -27,3 +27,6 @@ __pycache__/
 
 # AI assistant configuration (AI use is declared in the report, Appendix D)
 CLAUDE.md
+
+# rendered diagram images (rebuilt by design/build_all.py)
+design/diagrams/png/

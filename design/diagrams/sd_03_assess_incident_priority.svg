@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1346" height="714" viewBox="0 0 1346 714">
+<rect x="0" y="0" width="1346" height="714" fill="#fff"/>
+<rect x="20.0" y="30" width="130" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="85.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:IncidentManager</text>
+<line x1="85.0" y1="64" x2="85.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="189.5" y="30" width="151" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="265.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:PriorityCalculator</text>
+<line x1="265.0" y1="64" x2="265.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="368.5" y="30" width="193" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="465.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:WeightedPriorityStrategy</text>
+<line x1="465.0" y1="64" x2="465.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="590.0" y="30" width="130" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="655.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:AnimalCondition</text>
+<line x1="655.0" y1="64" x2="655.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="740.0" y="30" width="130" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="805.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:EnvironmentType</text>
+<line x1="805.0" y1="64" x2="805.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="907.0" y="30" width="96" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="955.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:Animal</text>
+<line x1="955.0" y1="64" x2="955.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="1050.5" y="30" width="109" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1105.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">PriorityLevel</text>
+<line x1="1105.0" y1="64" x2="1105.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="1193.5" y="30" width="123" height="34" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="1255.0" y="51.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#000">:RescueIncident</text>
+<line x1="1255.0" y1="64" x2="1255.0" y2="699" stroke="#000" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="12.0" y="160" width="1312.5" height="496" fill="none" stroke="#000" stroke-width="1"/>
+<line x1="12.0" y1="258" x2="1324.5" y2="258" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<rect x="260.0" y="94" width="10" height="538" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="460.0" y="124" width="10" height="384" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="650.0" y="292" width="10" height="30" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="466.0" y="362" width="10" height="16" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="800.0" y="388" width="10" height="30" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="950.0" y="448" width="10" height="30" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="1100.0" y="538" width="10" height="30" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="1250.0" y="598" width="10" height="19.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M 12.0,160 L 49.0,160 L 49.0,170 L 42.0,177 L 12.0,177 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="17.0" y="172.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#000">alt</text>
+<rect x="44.9" y="163.5" width="350.9" height="15.0" fill="#fff"/><text x="220.3" y="174.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[condition or location missing, or number of animals &lt; 1]</text>
+<rect x="13.5" y="261.5" width="175.4" height="15.0" fill="#fff"/><text x="101.2" y="272.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">[priority information valid]</text>
+<line x1="85.0" y1="94" x2="260.0" y2="94" stroke="#000" stroke-width="1"/>
+<path d="M 251.0,98.0 L 260.0,94.0 L 251.0,90.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="121.1" y="76.5" width="102.8" height="15.0" fill="#fff"/><text x="172.5" y="87.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">assess(incident)</text>
+<line x1="270.0" y1="124" x2="460.0" y2="124" stroke="#000" stroke-width="1"/>
+<path d="M 451.0,128.1 L 460.0,124.0 L 451.0,120.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="289.4" y="106.5" width="151.2" height="15.0" fill="#fff"/><text x="365.0" y="117.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">calculateScore(incident)</text>
+<line x1="460.0" y1="196" x2="270.0" y2="196" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="278.0,192.0 270.0,196.0 278.0,200.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="289.4" y="178.5" width="151.2" height="15.0" fill="#fff"/><text x="365.0" y="189.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">InvalidPriorityException</text>
+<line x1="260.0" y1="226" x2="85.0" y2="226" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="93.0,222.0 85.0,226.0 93.0,230.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="42.4" y="208.5" width="260.1" height="15.0" fill="#fff"/><text x="172.5" y="219.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">InvalidPriorityException (flag for review)</text>
+<line x1="470.0" y1="292" x2="650.0" y2="292" stroke="#000" stroke-width="1"/>
+<path d="M 641.0,296.1 L 650.0,292.0 L 641.0,287.9 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="499.5" y="274.5" width="121.0" height="15.0" fill="#fff"/><text x="560.0" y="285.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">getSeverityPoints()</text>
+<line x1="650.0" y1="322" x2="470.0" y2="322" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="478.0,318.0 470.0,322.0 478.0,326.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="532.8" y="304.5" width="54.4" height="15.0" fill="#fff"/><text x="560.0" y="315.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">15 to 40</text>
+<polyline points="470.0,352.0 504.0,352.0 504.0,368.0 476.0,368.0" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M 485.0,363.9 L 476.0,368.0 L 485.0,372.1 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="510.0" y="357.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">countPoints(numberOfAnimals)</text>
+<line x1="470.0" y1="388" x2="800.0" y2="388" stroke="#000" stroke-width="1"/>
+<path d="M 791.0,392.1 L 800.0,388.0 L 791.0,383.9 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="586.6" y="370.5" width="96.8" height="15.0" fill="#fff"/><text x="635.0" y="381.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">getRiskPoints()</text>
+<line x1="800.0" y1="418" x2="470.0" y2="418" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="478.0,414.0 470.0,418.0 478.0,422.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="610.8" y="400.5" width="48.4" height="15.0" fill="#fff"/><text x="635.0" y="411.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">0 to 15</text>
+<line x1="470.0" y1="448" x2="950.0" y2="448" stroke="#000" stroke-width="1"/>
+<path d="M 941.0,452.1 L 950.0,448.0 L 941.0,443.9 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="628.4" y="430.5" width="163.3" height="15.0" fill="#fff"/><text x="710.0" y="441.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">getVulnerabilityModifier()</text>
+<line x1="950.0" y1="478" x2="470.0" y2="478" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="478.0,474.0 470.0,478.0 478.0,482.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="619.3" y="460.5" width="181.5" height="15.0" fill="#fff"/><text x="710.0" y="471.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">Bird 5 / Mammal 3 / Reptile 0</text>
+<line x1="460.0" y1="508" x2="270.0" y2="508" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="278.0,504.0 270.0,508.0 278.0,512.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="253.1" y="490.5" width="223.8" height="15.0" fill="#fff"/><text x="365.0" y="501.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">score (+ DANGER_POINTS if in danger)</text>
+<line x1="270.0" y1="538" x2="1100.0" y2="538" stroke="#000" stroke-width="1"/>
+<path d="M 1091.0,542.0 L 1100.0,538.0 L 1091.0,534.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="612.4" y="520.5" width="145.2" height="15.0" fill="#fff"/><text x="685.0" y="531.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">fromScore(score 0..100)</text>
+<line x1="1100.0" y1="568" x2="270.0" y2="568" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="278.0,564.0 270.0,568.0 278.0,572.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="666.9" y="550.5" width="36.2" height="15.0" fill="#fff"/><text x="685.0" y="561.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">level</text>
+<line x1="270.0" y1="598" x2="1250.0" y2="598" stroke="#000" stroke-width="1"/>
+<path d="M 1241.0,602.0 L 1250.0,598.0 L 1241.0,594.0 Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="681.4" y="580.5" width="157.2" height="15.0" fill="#fff"/><text x="760.0" y="591.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">setPriority(score, level)</text>
+<line x1="260.0" y1="632" x2="85.0" y2="632" stroke="#000" stroke-width="1" stroke-dasharray="5 3"/>
+<polyline points="93.0,628.0 85.0,632.0 93.0,636.0" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="154.4" y="614.5" width="36.2" height="15.0" fill="#fff"/><text x="172.5" y="625.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#000">level</text>
+</svg>

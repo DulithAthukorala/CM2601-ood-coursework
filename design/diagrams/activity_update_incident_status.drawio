@@ -1,0 +1,163 @@
+<mxfile host="Electron">
+  <diagram name="Activity - Update Incident Status" id="Activity_-_Update_Incident_Status">
+    <mxGraphModel dx="710" dy="1065" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="710" pageHeight="1065" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane0" value="Rescue Team" style="swimlane;html=1;startSize=30;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="230" height="1025" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" value="System" style="swimlane;html=1;startSize=30;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="20" width="440" height="1025" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="120" y="55" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="Select Update&lt;br&gt;Incident Status" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="60" y="108" width="150" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="Display incidents assigned&lt;br&gt;to the team" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="304" y="108" width="192" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="Select an incident" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="60" y="190" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="Display current status&lt;br&gt;and allowed statuses" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="317" y="268" width="165" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="m0" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="115" y="350" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" value="Select new status" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="60" y="415" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="Validate status change" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="317" y="495" width="165" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="565" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="Display invalid&lt;br&gt;status error" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="515" y="563" width="150" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="Update incident status" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="317" y="635" width="165" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="705" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="Reduce team workload&lt;br&gt;and set team Available" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="507" y="703" width="165" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="785" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" value="Save change to CSV file" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="314" y="855" width="172" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" value="Display confirmation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" vertex="1" parent="1">
+          <mxGeometry x="324" y="915" width="152" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="385" y="985" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="start" target="t1">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="t1" target="s1">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="s1" target="t2">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="171" />
+              <mxPoint x="135" y="171" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="t2" target="s2">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="135" y="249" />
+              <mxPoint x="400" y="249" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="s2" target="m0">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="331" />
+              <mxPoint x="135" y="331" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="m0" target="t3">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="t3" target="s3">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="135" y="475" />
+              <mxPoint x="400" y="475" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="s3" target="d1">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="[invalid change]" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="d1" target="e1">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="e1" target="m0">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="[valid]" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="d1" target="s4">
+          <mxGeometry x="-0.10" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="s4" target="d2">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="[Completed]" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="d2" target="s5">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <mxPoint x="0" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="s5" target="m1">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="805" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="[In Progress]" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="d2" target="m1">
+          <mxGeometry x="-0.10" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="m1" target="s6">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="s6" target="s7">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="" style="endArrow=open;endSize=8;html=1;rounded=0;" edge="1" parent="1" source="s7" target="end">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

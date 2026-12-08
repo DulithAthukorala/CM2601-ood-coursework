@@ -1,0 +1,628 @@
+<mxfile host="Electron">
+  <diagram name="Class Diagram" id="Class_Diagram">
+    <mxGraphModel dx="2400" dy="1960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1960" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TablePrinter" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TablePrinter&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-out: PrintStream&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+printIncidents(incidents: List): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+printIncidentDetails(i): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+printTeams(teams: List): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+printMatches(matches: List): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+printBatchResult(result: BatchResult): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="20" width="284" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="InputHelper" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;InputHelper&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-scanner: Scanner&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readLine(prompt): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readNonBlank(prompt): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readInt(prompt, min: int, max: int): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readYesNo(prompt): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readPhone(prompt, required: boolean): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readEnum(prompt, options: E[]): E&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readEnumSet(prompt, options, required): Set&amp;lt;E&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="720" y="20" width="303" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="Main" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Main&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;+WORKER_THREADS: int = 4 {readOnly}&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;+main(args: String[]): void&lt;/u&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="20" width="230" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="Menu" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;Menu&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#ui: ConsoleUI&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#input: InputHelper&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#printer: TablePrinter&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;#getTitle(): String&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;#getOptions(): String[]&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;#handleChoice(choice: int): void&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#onEnter(): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+run(): void {final}&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="190" width="211" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="ConsoleUI" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ConsoleUI&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-manager: IncidentManager&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-registry: TeamRegistry&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-fileManager: FileManager&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-processor: ConcurrentProcessor&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-input: InputHelper&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-printer: TablePrinter&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-reporterMenu: ReporterMenu&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-coordinatorMenu: CoordinatorMenu&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-teamMenu: TeamMenu&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+start(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+loadData(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+saveIncidents(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+saveTeams(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+saveAll(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+logActivity(incident, action, performedBy): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="840" y="230" width="315" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ReporterMenu" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ReporterMenu&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#handleChoice(choice: int): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-reportIncident(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-readReporter(staff: boolean): Reporter&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="390" width="254" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="CoordinatorMenu" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;CoordinatorMenu&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-coordinator: RescueCoordinator&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#onEnter(): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#handleChoice(choice: int): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-viewIncidents(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-viewIncidentDetails(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-reassessPriorities(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-registerTeam(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-searchTeams(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-assignTeam(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-autoAssign(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-processIncomingReports(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-updateStatus(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-generateReport(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-showMatches(incident, matches): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="330" y="390" width="242" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="TeamMenu" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TeamMenu&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-team: RescueTeam&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#onEnter(): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#handleChoice(choice: int): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-readOwnIncident(): RescueIncident&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-updateStatus(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="590" y="390" width="223" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ConcurrentProcessor" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ConcurrentProcessor&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-manager: IncidentManager&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-threadCount: int&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+processIncomingReports(rows: List&amp;lt;CsvRow&amp;gt;)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : BatchResult&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+processReport(row: CsvRow): RescueIncident&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+recalculatePriorities(incidents: List): BatchResult&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+searchTeamsForPending(): BatchResult&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+findMatchesInParallel(incidents, result): Map&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+autoAssignPending(by: RescueCoordinator)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : BatchResult&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="250" width="333" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="BatchResult" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;BatchResult&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-title: String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-succeeded: List&amp;lt;String&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-failed: List&amp;lt;String&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-threadNames: Set&amp;lt;String&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-elapsedMillis: long&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addSuccess(message): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addFailure(message): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+recordCurrentThread(): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1630" y="250" width="187" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="FileManager" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FileManager&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-dataDir: Path&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+loadTeams(registry: TeamRegistry): LoadResult&amp;lt;RescueTeam&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+loadIncidents(manager: IncidentManager)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : LoadResult&amp;lt;RescueIncident&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+saveTeams(teams: Collection): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+saveIncidents(incidents: Collection): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+appendActivityLog(incident, action, performedBy): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+readIncomingReports(file: Path): List&amp;lt;CsvRow&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+buildReportText(incidents: List): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+writeRescueReport(incidents: List): Path&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-writeAtomically(target, header, lines): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="680" width="370" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="LoadResult&lt;T&gt;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;LoadResult&amp;lt;T&amp;gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-items: List&amp;lt;T&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-errors: List&amp;lt;String&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addItem(item: T): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addError(message): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getLoadedCount(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRejectedCount(): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="940" width="162" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="CsvRow" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;CsvRow&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-fileName: String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-lineNumber: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-line: String&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getFields(expectedColumns: int): String[]&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+error(detail): InvalidCsvDataException&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="215" y="940" width="272" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="IncidentManager" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;IncidentManager&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-incidents: Map&amp;lt;String, RescueIncident&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-idCounter: AtomicInteger&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-priorityCalculator: PriorityCalculator&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-teamMatcher: TeamMatcher&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-teamRegistry: TeamRegistry&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+IncidentManager(registry: TeamRegistry)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+IncidentManager(registry, calculator, matcher)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+generateIncidentId(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+reportIncident(category, species, condition, location,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      count, danger, needs, reporter): RescueIncident&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+reportIncident(category, species, condition, location,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      reporter): RescueIncident&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addIncident(incident: RescueIncident): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getIncident(id: String): RescueIncident&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getAllIncidents(): List&amp;lt;RescueIncident&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getAllByPriority(): List&amp;lt;RescueIncident&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getPendingByPriority(): List&amp;lt;RescueIncident&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getIncidentsForTeam(teamId: String): List&amp;lt;RescueIncident&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+assessPriority(incidentId: String): PriorityLevel&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+findSuitableTeams(incidentId: String): List&amp;lt;TeamMatch&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+assignTeam(incidentId, teamId, by: RescueCoordinator)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : void {synchronized}&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+updateStatus(incidentId, next: IncidentStatus, teamId)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : void {synchronized}&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+restoreAssignment(incident, teamId): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+countByStatus(): Map&amp;lt;IncidentStatus, Integer&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="680" width="440" height="404" as="geometry" />
+        </mxCell>
+        <mxCell id="PriorityCalculator" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;PriorityCalculator&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;+MAX_SCORE: int = 100 {readOnly}&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-strategy: PriorityStrategy&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+PriorityCalculator()&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+PriorityCalculator(strategy: PriorityStrategy)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+assess(incident: RescueIncident): PriorityLevel&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+setStrategy(strategy: PriorityStrategy): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="690" width="309" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="TeamMatcher" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TeamMatcher&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+findSuitableTeams(incident, teams: Collection)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : List&amp;lt;TeamMatch&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getUnsuitableReason(incident, team): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+checkAssignable(incident, team): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="830" width="303" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="TeamRegistry" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TeamRegistry&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-teams: Map&amp;lt;String, RescueTeam&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+registerTeam(team: RescueTeam): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getTeam(teamId: String): RescueTeam&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+contains(teamId: String): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getAllTeams(): List&amp;lt;RescueTeam&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+suggestNextId(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="960" width="242" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="PriorityStrategy" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«interface»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;PriorityStrategy&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+calculateScore(incident: RescueIncident): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getName(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="690" width="297" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="WeightedPriorityStrategy" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;WeightedPriorityStrategy&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;+DANGER_POINTS: int = 30 {readOnly}&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+calculateScore(incident: RescueIncident): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getName(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-countPoints(numberOfAnimals: int): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="690" width="297" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="TeamMatch" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TeamMatch&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-team: RescueTeam&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-matchScore: int&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getTeam(): RescueTeam&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getMatchScore(): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="830" width="150" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="Location" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Location&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-description: String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-environment: EnvironmentType&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+Location(description: String,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      environment: EnvironmentType)&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1150" width="230" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="Animal" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;Animal&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-species: String&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#Animal(species: String)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;+create(category: AnimalCategory, species: String)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;      : Animal&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;+getCategory(): AnimalCategory&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;+getRequiredSkill(): RescueSkill&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;+getVulnerabilityModifier(): int&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;+getHandlingAdvice(): String&lt;/i&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1330" width="321" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="Bird" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Bird&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRequiredSkill(): RescueSkill&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getVulnerabilityModifier(): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1600" width="211" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="Reptile" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Reptile&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRequiredSkill(): RescueSkill&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getVulnerabilityModifier(): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="245" y="1600" width="211" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="Mammal" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Mammal&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRequiredSkill(): RescueSkill&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getVulnerabilityModifier(): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="1600" width="211" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="RescueIncident" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RescueIncident&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-incidentId: String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-animal: Animal&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-condition: AnimalCondition&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-location: Location&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-numberOfAnimals: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-immediateDanger: boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-specialRequirements: Set&amp;lt;EquipmentType&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-reporter: Reporter&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-reportedAt: LocalDateTime&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-status: IncidentStatus&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-priorityScore: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-priorityLevel: PriorityLevel&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-assignedTeam: RescueTeam&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+RescueIncident(id, category, species, condition, location,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      count, danger, needs, reporter)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+RescueIncident(..., reportedAt: LocalDateTime, status: IncidentStatus)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getId(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRequiredSkills(): Set&amp;lt;RescueSkill&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+setPriority(score: int, level: PriorityLevel): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+assignTeam(team: RescueTeam): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+restoreTeam(team: RescueTeam): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+changeStatus(next: IncidentStatus): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+toCsvRow(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+compareTo(other: RescueIncident): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1150" width="449" height="376" as="geometry" />
+        </mxCell>
+        <mxCell id="Identifiable" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«interface»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Identifiable&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getId(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="998" y="1300" width="114" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="CsvSerializable" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«interface»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;CsvSerializable&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+toCsvRow(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="989" y="1400" width="132" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="RescueTeam" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RescueTeam&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-teamId: String {readOnly}&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-name: String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-maxIncidents: int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-status: TeamStatus&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-members: List&amp;lt;TeamMember&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-categories: Set&amp;lt;AnimalCategory&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-skills: Set&amp;lt;RescueSkill&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-equipment: List&amp;lt;Equipment&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-activeIncidents: List&amp;lt;RescueIncident&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+RescueTeam(teamId: String, name: String, maxIncidents: int)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addMember(name, phone, role): TeamMember&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+removeMember(memberName: String): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addCategory(category: AnimalCategory): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addSkill(skill: RescueSkill): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addEquipment(item: Equipment): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+removeEquipment(type: EquipmentType): Equipment&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+canHandle(category: AnimalCategory): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+hasAllSkills(required: Set): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getMissingEquipment(required: Set)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : Set&amp;lt;EquipmentType&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+isAvailableForWork(): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addIncident(incident: RescueIncident)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : void {synchronized}&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+removeIncident(incident: RescueIncident)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;      : void {synchronized}&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+setStatus(newStatus: TeamStatus): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+validate(): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+toCsvRow(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="1150" width="382" height="432" as="geometry" />
+        </mxCell>
+        <mxCell id="Equipment" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Equipment&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-type: EquipmentType&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-quantity: int&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+Equipment(type: EquipmentType, quantity: int)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+Equipment(type: EquipmentType)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+toCsv(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;+parse(text: String): Equipment&lt;/u&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1680" y="1150" width="297" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="Person" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;Person&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-name: String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-phone: String&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;#Person(name: String, phone: String)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+setPhone(phone: String): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;i&gt;+getRole(): String&lt;/i&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1690" y="1370" width="236" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="TeamMember" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TeamMember&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-role: String&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRole(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+toCsv(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1610" y="1580" width="126" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="Reporter" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Reporter&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-email: String&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+Reporter(name, phone, email)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+Reporter(name, phone)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getContactDetails(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRole(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="1580" width="193" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="RescueCoordinator" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RescueCoordinator&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-staffId: String&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+RescueCoordinator(name, phone, staffId)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+RescueCoordinator(name, staffId)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRole(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1980" y="1580" width="260" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_enums" value="enumerations" style="shape=folder;fontStyle=1;tabWidth=200;tabHeight=20;tabPosition=left;html=1;whiteSpace=wrap;fillColor=none;verticalAlign=top;align=left;spacingLeft=6;spacingTop=-2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2080" y="230" width="300" height="864" as="geometry" />
+        </mxCell>
+        <mxCell id="AnimalCategory" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;AnimalCategory&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;BIRD, REPTILE, MAMMAL&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="268" width="270" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="AnimalCondition" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;AnimalCondition&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;INJURED(40), TRAPPED(35),&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;ABANDONED(25), DISPLACED(15)&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getSeverityPoints(): int&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="352" width="270" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="EnvironmentType" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;EnvironmentType&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;ROAD, WATER, ROOFTOP,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;TREE, RESIDENTIAL, PARK&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRiskPoints(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getRequiredSkill(): RescueSkill&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="464" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="IncidentStatus" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;IncidentStatus&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;PENDING_ASSIGNMENT, ASSIGNED,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;IN_PROGRESS, COMPLETED, CANCELLED&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+canMoveTo(next: IncidentStatus): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+isActive(): boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+isClosed(): boolean&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="590" width="270" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="TeamStatus" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TeamStatus&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;AVAILABLE, ASSIGNED, UNAVAILABLE&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="730" width="270" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="PriorityLevel" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;PriorityLevel&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;CRITICAL(75), HIGH(55),&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;MEDIUM(35), LOW(0)&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;+fromScore(score: int): PriorityLevel&lt;/u&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="814" width="270" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="RescueSkill" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RescueSkill&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;AVIAN_HANDLING, REPTILE_HANDLING, ...&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="926" width="270" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EquipmentType" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;«enumeration»&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;EquipmentType&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;ANIMAL_CARRIER, LADDER, NET, BOAT, ...&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2095" y="1010" width="270" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg_exc" value="exception" style="shape=folder;fontStyle=1;tabWidth=200;tabHeight=20;tabPosition=left;html=1;whiteSpace=wrap;fillColor=none;verticalAlign=top;align=left;spacingLeft=6;spacingTop=-2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1735" width="2360" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="RescueSystemException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;RescueSystemException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+RescueSystemException(message: String)&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1073" y="1770" width="254" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="InvalidAnimalTypeException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;InvalidAnimalTypeException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1895" width="198" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="InvalidPriorityException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;InvalidPriorityException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="266" y="1895" width="184" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="MissingLocationException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;MissingLocationException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="478" y="1895" width="184" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="InvalidTeamException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;InvalidTeamException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="691" y="1895" width="156" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="DuplicateIncidentException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DuplicateIncidentException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="875" y="1895" width="198" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="InvalidCsvDataException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;InvalidCsvDataException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1101" y="1895" width="177" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="DataFileException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DataFileException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1306" y="1895" width="135" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="TeamUnavailableException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TeamUnavailableException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1469" y="1895" width="184" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="MissingEquipmentException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;MissingEquipmentException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1682" y="1895" width="191" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="InvalidStatusTransitionException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;InvalidStatusTransitionException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1901" y="1895" width="240" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="IncidentNotFoundException" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;IncidentNotFoundException&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2169" y="1895" width="191" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="Notes&lt;br&gt;- Attributes are listed exactly as declared in the Java code; association lines show&lt;br&gt;  the same references with their multiplicities.&lt;br&gt;- ConsoleUI.registry, CoordinatorMenu.coordinator and TeamMenu.team are drawn as&lt;br&gt;  attributes only, to avoid long crossing lines. Enumerations are attribute types.&lt;br&gt;- RescueSystemException extends java.lang.Exception (checked).&lt;br&gt;- Left out for readability: CsvUtil, EnumText, AppLogger, InputClosedException.&lt;br&gt;- {synchronized} marks operations that are safe to call from worker threads." style="shape=note;whiteSpace=wrap;html=1;size=12;align=left;verticalAlign=top;spacingLeft=6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1440" y="20" width="620" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="InvalidAnimalTypeException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="139" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="InvalidPriorityException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="358" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="MissingLocationException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="InvalidTeamException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="769" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="DuplicateIncidentException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="974" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="InvalidCsvDataException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1190" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="DataFileException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1374" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="TeamUnavailableException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1561" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="MissingEquipmentException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1777" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="InvalidStatusTransitionException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2021" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000002;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="IncidentNotFoundException" target="RescueSystemException">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2264" y="1862" />
+              <mxPoint x="1200" y="1862" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="«create»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;exitX=0;exitY=0.39705882352941174;exitDx=0;exitDy=0;entryX=0.8256589393458241;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Main" target="ConsoleUI">
+          <mxGeometry x="-0.50" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="47" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;html=1;rounded=0;exitX=0;exitY=0.28;exitDx=0;exitDy=0;entryX=1;entryY=0.7236842105263158;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConsoleUI" target="Menu">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e12">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e12tm" value="3" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e12">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=8;html=1;rounded=0;exitX=0.3810733566211496;exitY=0;exitDx=0;exitDy=0;entryX=0.7928642220019821;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConsoleUI" target="InputHelper">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e13">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e13tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e13">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=8;html=1;rounded=0;exitX=0.0952683391552874;exitY=0;exitDx=0;exitDy=0;entryX=0.8438818565400844;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConsoleUI" target="TablePrinter">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="200" />
+              <mxPoint x="620" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e14">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e14tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e14">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0.331439393939394;exitY=0;exitDx=0;exitDy=0;entryX=0.24613220815752462;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Menu" target="TablePrinter">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15sm" value="0..*" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e15">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e15tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e15">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0;exitY=0.39473684210526316;exitDx=0;exitDy=0;entryX=0.49554013875123887;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Menu" target="InputHelper">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="250" />
+              <mxPoint x="355" y="8" />
+              <mxPoint x="870" y="8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16sm" value="0..*" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e16">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e16tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e16">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000001;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ReporterMenu" target="Menu">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="187" y="366" />
+              <mxPoint x="486" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5000000000000001;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000001;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="CoordinatorMenu" target="Menu">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="451" y="366" />
+              <mxPoint x="486" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5000000000000002;exitY=0;exitDx=0;exitDy=0;entryX=0.5000000000000001;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="TeamMenu" target="Menu">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="702" y="366" />
+              <mxPoint x="486" y="366" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=1;exitY=0.4;exitDx=0;exitDy=0;entryX=0;entryY=0.4444444444444444;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConsoleUI" target="ConcurrentProcessor">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e20">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e20tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e20">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e21" value="«create»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;exitX=1;exitY=0.3888888888888889;exitDx=0;exitDy=0;entryX=0;entryY=0.4605263157894737;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConcurrentProcessor" target="BatchResult">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0.06351222610352493;exitY=1;exitDx=0;exitDy=0;entryX=0.4867495943753381;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConsoleUI" target="FileManager">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="660" />
+              <mxPoint x="200" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e22">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e22tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e22">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e23" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0.1429025087329311;exitY=1;exitDx=0;exitDy=0;entryX=0.875;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConsoleUI" target="IncidentManager">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e23">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e23tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e23">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0.09003601440576231;exitY=1;exitDx=0;exitDy=0;entryX=0.9545454545454546;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ConcurrentProcessor" target="IncidentManager">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="650" />
+              <mxPoint x="920" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24sm" value="0..1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e24">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e24tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e24">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e25" value="«create»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;exitX=0.2163331530557058;exitY=1;exitDx=0;exitDy=0;entryX=0.4926108374384237;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="FileManager" target="LoadResult&lt;T&gt;">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e26" value="«create»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;exitX=0.83829096809086;exitY=1;exitDx=0;exitDy=0;entryX=0.42248346803820724;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="FileManager" target="CsvRow">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e27" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=1;exitY=0.1485148514851485;exitDx=0;exitDy=0;entryX=0;entryY=0.4032258064516129;entryDx=0;entryDy=0;" edge="1" parent="1" source="IncidentManager" target="PriorityCalculator">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e27sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e27">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e27tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e27">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e28" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=1;exitY=0.47029702970297027;exitDx=0;exitDy=0;entryX=0;entryY=0.4166666666666667;entryDx=0;entryDy=0;" edge="1" parent="1" source="IncidentManager" target="TeamMatcher">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e28sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e28">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e28tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e28">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e29" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=1;exitY=0.7920792079207921;exitDx=0;exitDy=0;entryX=0;entryY=0.3225806451612903;entryDx=0;entryDy=0;" edge="1" parent="1" source="IncidentManager" target="TeamRegistry">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e29sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e29">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e29tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e29">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e30" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=1;exitY=0.3225806451612903;exitDx=0;exitDy=0;entryX=0;entryY=0.4878048780487805;entryDx=0;entryDy=0;" edge="1" parent="1" source="PriorityCalculator" target="PriorityStrategy">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e30sm" value="0..*" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e30">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e30tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e30">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e31" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;exitX=0;exitY=0.4166666666666667;exitDx=0;exitDy=0;entryX=1;entryY=0.4878048780487805;entryDx=0;entryDy=0;" edge="1" parent="1" source="WeightedPriorityStrategy" target="PriorityStrategy">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e32" value="«create»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;exitX=1;exitY=0.4166666666666667;exitDx=0;exitDy=0;entryX=0;entryY=0.4166666666666667;entryDx=0;entryDy=0;" edge="1" parent="1" source="TeamMatcher" target="TeamMatch">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e33" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0.4660452729693742;exitY=1;exitDx=0;exitDy=0;entryX=0.680628272251309;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="TeamMatch" target="RescueTeam">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e33sm" value="0..*" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e33">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e33tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e33">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e34" value="" style="startArrow=diamondThin;startFill=0;startSize=16;endArrow=open;endSize=8;html=1;rounded=0;exitX=0.3181818181818182;exitY=1;exitDx=0;exitDy=0;entryX=0.40080160320641284;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="IncidentManager" target="RescueIncident">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e34">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e34tm" value="0..*" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e34">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e35" value="" style="startArrow=diamondThin;startFill=0;startSize=16;endArrow=open;endSize=8;html=1;rounded=0;exitX=0.8688456764584196;exitY=1;exitDx=0;exitDy=0;entryX=0.05235602094240838;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="TeamRegistry" target="RescueTeam">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e35sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e35">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e35tm" value="0..*" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e35">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e36" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.13297872340425532;exitDx=0;exitDy=0;entryX=0;entryY=0.11574074074074074;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueIncident" target="RescueTeam">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e36sm" value="0..*  activeIncidents" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e36">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e36tm" value="assignedTeam  0..1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e36">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e37" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0;exitY=0.10638297872340426;exitDx=0;exitDy=0;entryX=1;entryY=0.4166666666666667;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueIncident" target="Location">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e37sm" value="0..*" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e37">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e37tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e37">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e38" value="" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=8;html=1;rounded=0;exitX=0;exitY=0.6648936170212766;exitDx=0;exitDy=0;entryX=1;entryY=0.4605263157894737;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueIncident" target="Animal">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e38sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e38">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e38tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e38">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e39" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0.9129369850812737;exitY=1;exitDx=0;exitDy=0;entryX=0.49766718506998453;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueIncident" target="Reporter">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="1715" />
+              <mxPoint x="1856" y="1715" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e39sm" value="0..*" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e39">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e39tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e39">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e40" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Bird" target="Animal">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="126" y="1560" />
+              <mxPoint x="180" y="1560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e41" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5000000000000001;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Reptile" target="Animal">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="351" y="1560" />
+              <mxPoint x="180" y="1560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e42" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5000000000000001;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Mammal" target="Animal">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="576" y="1560" />
+              <mxPoint x="180" y="1560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e43" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.48936170212765956;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueIncident" target="Identifiable">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e44" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;exitX=0;exitY=0.42592592592592593;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueTeam" target="Identifiable">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e45" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;exitX=1;exitY=0.7553191489361702;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueIncident" target="CsvSerializable">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e46" value="" style="endArrow=block;endFill=0;endSize=12;dashed=1;html=1;rounded=0;exitX=0;exitY=0.6574074074074074;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueTeam" target="CsvSerializable">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e47" value="" style="startArrow=diamondThin;startFill=0;startSize=16;endArrow=open;endSize=8;html=1;rounded=0;exitX=1;exitY=0.11574074074074074;exitDx=0;exitDy=0;entryX=0;entryY=0.4032258064516129;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueTeam" target="Equipment">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e47sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e47">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e47tm" value="0..*" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e47">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e48" value="" style="startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=8;html=1;rounded=0;exitX=0.837696335078534;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5487804878048781;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueTeam" target="TeamMember">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1520" y="1625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e48sm" value="1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e48">
+          <mxGeometry x="-0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e48tm" value="1..*" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e48">
+          <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e49" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5000000000000008;exitY=0;exitDx=0;exitDy=0;entryX=0.49999999999999983;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="TeamMember" target="Person">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1673" y="1535" />
+              <mxPoint x="1808" y="1535" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e50" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5000000000000003;exitY=0;exitDx=0;exitDy=0;entryX=0.49999999999999983;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Reporter" target="Person">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1856" y="1535" />
+              <mxPoint x="1808" y="1535" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e51" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.49999999999999983;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="RescueCoordinator" target="Person">
+          <mxGeometry x="0.00" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2110" y="1535" />
+              <mxPoint x="1808" y="1535" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
