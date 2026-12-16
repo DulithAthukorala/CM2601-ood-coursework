@@ -25,7 +25,7 @@ def use_case_diagram():
     d.node("public", "actor", 45, 200, 30, 60, "Member of Public")
     d.node("staff", "actor", 155, 200, 30, 60, "Staff Member")
     d.node("team", "actor", 100, 410, 30, 60, "Rescue Team")
-    d.node("coord", "actor", 860, 410, 30, 60, "Rescue Coordinator")
+    d.node("coord", "actor", 890, 410, 30, 60, "Rescue Coordinator")
 
     d.edge("public", "reporter", "generalization", pts=[(60, 175), (115, 175)], tspace=20)
     d.edge("staff", "reporter", "generalization", pts=[(170, 175), (115, 175)], tspace=20)
@@ -34,10 +34,10 @@ def use_case_diagram():
     d.edge("team", "update", "assoc")
     for k in ("view", "register", "search", "assign", "update", "report_gen"):
         d.edge("coord", k, "assoc")
-    d.edge("report", "assess", "include", "«include»")
+    d.edge("report", "assess", "include", "«include»", loff=(0, -12))
     d.edge("assign", "search", "include", "«include»")
     d.edge("pending", "assign", "extend", "«extend»\n[no suitable team]")
-    save(d, 950, 870, "use_case_diagram")
+    save(d, 980, 870, "use_case_diagram")
 
 
 def ad_report_incident():

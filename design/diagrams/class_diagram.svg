@@ -547,10 +547,10 @@
 <polyline points="454.0,152.0 450.0,144.0 446.0,152.0" fill="none" stroke="#000" stroke-width="1"/>
 <text x="455.0" y="171.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">0..*</text>
 <text x="445.0" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
-<polyline points="380.0,250.0 355.0,250.0 355.0,8.0 870.0,8.0 870.0,20.0" fill="none" stroke="#000" stroke-width="1"/>
-<polyline points="866.0,12.0 870.0,20.0 874.0,12.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="380.0,250.0 355.0,250.0 355.0,8.0 692.0,8.0 692.0,60.0 720.0,60.0" fill="none" stroke="#000" stroke-width="1"/>
+<polyline points="712.0,64.0 720.0,60.0 712.0,56.0" fill="none" stroke="#000" stroke-width="1"/>
 <text x="374.0" y="243.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">0..*</text>
-<text x="875.0" y="1.8" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#000">1</text>
+<text x="714.0" y="53.9" font-family="Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#000">1</text>
 <polyline points="186.9,390.0 186.9,366.0 485.6,366.0 485.6,354.0" fill="none" stroke="#000" stroke-width="1"/>
 <path d="M 485.6,342.0 L 492.2,354.0 L 479.0,354.0 Z" fill="#fff" stroke="#000" stroke-width="1"/>
 <polyline points="450.9,390.0 450.9,366.0 485.6,366.0 485.6,354.0" fill="none" stroke="#000" stroke-width="1"/>

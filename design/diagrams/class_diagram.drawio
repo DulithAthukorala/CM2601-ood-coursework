@@ -314,12 +314,13 @@
         <mxCell id="e15tm" value="1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=11;" connectable="0" vertex="1" parent="e15">
           <mxGeometry x="0.85" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0;exitY=0.39473684210526316;exitDx=0;exitDy=0;entryX=0.49554013875123887;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Menu" target="InputHelper">
+        <mxCell id="e16" value="" style="endArrow=open;endSize=8;html=1;rounded=0;exitX=0;exitY=0.39473684210526316;exitDx=0;exitDy=0;entryX=0;entryY=0.2631578947368421;entryDx=0;entryDy=0;" edge="1" parent="1" source="Menu" target="InputHelper">
           <mxGeometry x="0.00" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="355" y="250" />
               <mxPoint x="355" y="8" />
-              <mxPoint x="870" y="8" />
+              <mxPoint x="692" y="8" />
+              <mxPoint x="692" y="60" />
             </Array>
           </mxGeometry>
         </mxCell>
