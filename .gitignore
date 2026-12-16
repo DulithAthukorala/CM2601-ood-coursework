@@ -5,7 +5,6 @@ Assessment Brief*.pdf
 plan/
 .github/
 .vscode/
-.claude/
 
 # Build output, logs and generated runtime files
 out/
@@ -24,9 +23,6 @@ interim/*.pdf
 report/*.pdf
 ~$*.docx
 __pycache__/
-
-# AI assistant configuration (AI use is declared in the report, Appendix D)
-CLAUDE.md
 
 # rendered diagram images (rebuilt by design/build_all.py)
 design/diagrams/png/
