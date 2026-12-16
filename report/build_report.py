@@ -340,7 +340,7 @@ def chapter_introduction():
       "priorities and searches for teams concurrently.")
     H2("1.3 Timeline")
     P("The project followed the seven-to-eight-week plan suggested in the brief (Table 1). The final deadline was "
-      "extended to 15 December 2026.")
+      "extended to 16 December 2026.")
     caption("Table", "Project timeline")
     table(["Phase", "Planned (brief)", "Completed", "Main outputs"], [
         ("Requirements and use cases", "Weeks 1-2", "Weeks 1-2", "Stakeholders, use case diagram and descriptions"),
