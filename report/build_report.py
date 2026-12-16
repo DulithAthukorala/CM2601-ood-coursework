@@ -530,16 +530,15 @@ def appendix_version_control():
       "(for example feature/domain-model, feature/concurrency and feature/design-docs) that were merged into main "
       "with merge commits, and conventional commit messages describe each change. The screenshots below show the "
       "log from the first to the last commit with timestamps.")
-    for label in ["Screenshot 1 - first commits (git log --graph --date=iso, oldest entries)",
-                  "Screenshot 2 - feature branches and merges",
-                  "Screenshot 3 - latest commits and the v1.0 release tag"]:
-        t = doc.add_table(rows=1, cols=1)
-        t.style = "Table Grid"
-        c = t.rows[0].cells[0]
-        cell_text(c, f"[Insert {label}]\n\nCommand: git log --graph --all --date=format:\"%Y-%m-%d %H:%M\" "
-                     f"--pretty=format:\"%h %ad %d %s\"", italic=True, size=10)
-        t.rows[0].height = Cm(5)
-        doc.add_paragraph()
+    P('Command: git log --graph --all --date=format:"%Y-%m-%d %H:%M" --pretty=format:"%h %ad%d %s"', italic=True,
+      size=10)
+    for n, label in enumerate(["first commits", "feature branches and merges",
+                               "latest commits and the v1.0 release tag"], 1):
+        p = P(f"Screenshot {n} - {label}", bold=True, size=10)
+        p.paragraph_format.keep_with_next = True
+        p = doc.add_paragraph()
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.add_run().add_picture(os.path.join(ROOT, "report", "git_log", f"gitlog_{n}.png"), width=Cm(16.5))
     P("Text copy of the commit log at the time this report was generated:", bold=True)
     try:
         log = subprocess.run(["git", "log", "--reverse", "--date=format:%Y-%m-%d %H:%M",
@@ -615,17 +614,28 @@ def appendix_test_plan(rows):
 def appendix_genai():
     new_section()
     H1("Appendix D - Generative AI acknowledgement")
-    P("[Complete this section with RGU's official GenAI acknowledgement template and check every statement before "
-      "submission.]", italic=True)
-    P("The module coordinator confirmed that generative AI may be used provided that I can fully explain the work "
-      "in the viva. I used Claude (Anthropic), an AI assistant, during this coursework in the following ways:")
-    BUL(["planning the work into phases and checking the brief's requirements against my design;",
-         "drafting and reviewing Java code, JUnit tests and the scripts that draw the UML diagrams;",
-         "drafting and proofreading parts of this report.",
-         ])
-    P("I reviewed, ran and tested all generated material, changed it where needed, and I am able to explain every "
-      "class, method, diagram and design decision. The final design decisions and the submitted work are my own "
-      "responsibility.")
+    P("This statement follows the acknowledgement template in the assessment brief. My lecturer told me that "
+      "generative AI may be used in this coursework provided that I can explain the work in the viva.")
+    P("I acknowledge use of Claude (Anthropic, used through Claude Code) from https://claude.ai to help me complete "
+      "my assessment in the following ways:")
+    BUL(["To help me create a structured outline for my assessment.",
+         "To help me proofread my assessment.",
+         "To help me improve the wording and/or phrasing in my assessment.",
+         "To help me edit the length of my assessment.",
+         "To help in the following ways not covered by the above: generating the Java code, the JUnit tests and test "
+         "plan, the UML diagrams (through Python scripts), the sample data and the draft text of this report, "
+         "suggesting references, running the tests and managing the Git commits."])
+    P("I entered the following prompts (main prompts, summarised):")
+    BUL([("13 November 2026: ", "read and understand the assessment brief; create the use case diagram, use case "
+          "descriptions and activity diagrams in a plain style; check them against the brief. The output was used "
+          "for the interim submission and for chapters 2 and 3."),
+         ("8 December 2026: ", "plan the rest of the coursework as step-by-step documents and complete them, using "
+          "the lecture notes; keep everything simple. The output was used for the Java application, the tests, the "
+          "class and sequence diagrams and this report."),
+         ("16 December 2026: ", "check that the diagrams use correct UML notation; add the coversheet, the Git "
+          "screenshots and this acknowledgement. The output was used to correct the diagrams and finish this "
+          "report.")])
+    P("I am responsible for the submitted work and for explaining it in the viva.")
 
 
 def appendix_running():
