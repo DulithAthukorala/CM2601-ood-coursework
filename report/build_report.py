@@ -6,7 +6,9 @@ Then open the .docx in Word, check it, and export it to PDF (report/export_pdf.p
 Chapters follow the order required by the brief: a) Introduction  b) Requirement analysis  c) Activity diagrams
 d) Class diagram  e) Sequence diagrams  f) Testing and evaluation  g) References  h) Appendices.
 """
+import copy
 import csv
+import io
 import os
 import subprocess
 import sys
@@ -14,7 +16,7 @@ import sys
 from docx import Document
 from docx.enum.section import WD_ORIENT, WD_SECTION
 from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_BREAK
+from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
@@ -25,7 +27,7 @@ from usecase_descriptions import UCS  # noqa: E402
 
 PNG = os.path.join(ROOT, "design", "diagrams", "png")
 OUT = os.path.join(ROOT, "report", "2522834.docx")
-NAME, RGU_ID = "Dulith Athukorala", "2522834"
+NAME, RGU_ID, IIT_ID = "Dulith Athukorala", "2522834", "20241109"
 
 doc = Document()
 figure_no = [0]
@@ -199,8 +201,8 @@ def figure(name, text, max_w, max_h):
 
 
 def footer():
-    s = doc.sections[0]
-    s.different_first_page_header_footer = True   # no header or footer on the cover page
+    s = doc.sections[1]                           # section 0 is the coversheet: no header or footer
+    s.header.is_linked_to_previous = s.footer.is_linked_to_previous = False
     p = s.footer.paragraphs[0]
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     r = p.add_run(f"{NAME} | RGU ID {RGU_ID} | CM2601 Object Oriented Development | Page ")
@@ -227,38 +229,93 @@ USE_CASE_FIGS = [  # (use case, activity png, sequence png)
 ]
 
 
-def cover(word_count_text):
-    page_size(doc.sections[0])
-    for _ in range(5):
-        doc.add_paragraph()
-    P("Urban Wildlife Rescue Coordination System", bold=True, size=26, align=WD_ALIGN_PARAGRAPH.CENTER)
-    P("Design, implementation and testing of an object-oriented Java application", size=14,
-      align=WD_ALIGN_PARAGRAPH.CENTER)
-    doc.add_paragraph()
-    P("CM2601 Object Oriented Development - Individual Coursework Report", size=13, align=WD_ALIGN_PARAGRAPH.CENTER)
-    P("Robert Gordon University - 2026/2027, Semester 1", size=12, align=WD_ALIGN_PARAGRAPH.CENTER)
-    for _ in range(4):
-        doc.add_paragraph()
-    rows = [("Student name", NAME), ("RGU ID", RGU_ID), ("Module coordinator", "Malsha Fernando"),
-            ("Submission", "December 2026"), ("Word count (main text)", word_count_text)]
-    t = doc.add_table(rows=0, cols=2)
-    t.style = "Table Grid"
-    t.alignment = WD_TABLE_ALIGNMENT.CENTER
-    for k, v in rows:
-        cells = t.add_row().cells
-        cell_text(cells[0], k, bold=True, size=11)
-        cell_text(cells[1], v, size=11)
-        cells[0].width, cells[1].width = Cm(5.5), Cm(7.5)
-    doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+def cover():
+    """Copies the official RGU/IIT coversheet (report/coversheet.docx) in as page 1 and fills in the details."""
+    template = Document(os.path.join(ROOT, "report", "coversheet.docx"))
+    cover_styles(template)
+    section = doc.sections[0]
+    page_size(section)
+    # the coversheet was drawn for US Letter; these shifts centre its frame on A4
+    shift_x, shift_y = 126365, 347980
+    old = template.sections[0]
+    section.left_margin = old.left_margin + shift_x
+    section.right_margin = section.page_width - section.left_margin - (
+        old.page_width - old.left_margin - old.right_margin)
+    section.top_margin, section.bottom_margin = old.top_margin + shift_y, old.bottom_margin
+
+    module = fill_in(template, "Module: ", "CM2601 Object Oriented Development").paragraph_format
+    module.left_indent -= Cm(1.5)                 # same centre, but wide enough to keep the name on one line
+    module.right_indent -= Cm(1.5)
+    fill_in(template, "Module Leader: ", "Ms. Malsha Fernando")
+    fill_in(template, "RGU Student ID  :    ", RGU_ID)
+    fill_in(template, "IIT Student ID     :", "    " + IIT_ID)
+    fill_in(template, "Student Name   :", "    " + NAME)
+
+    end = doc.element.body.sectPr
+    for p in template.paragraphs[:24]:            # the paragraphs after "Student Name" are empty
+        new = copy.deepcopy(p._p)
+        for pict in new.iter(qn("a:blip")):       # bring the two logos across
+            image = template.part.related_parts[pict.get(qn("r:embed"))]
+            pict.set(qn("r:embed"), doc.part.get_or_add_image(io.BytesIO(image.blob))[0])
+        for fonts in new.iter(qn("w:rFonts")):    # theme fonts differ between the two documents
+            fonts.attrib.clear()
+            for kind in ("ascii", "hAnsi", "cs"):
+                fonts.set(qn("w:" + kind), "Calibri")
+        for frame in new.iter(qn("wp:anchor")):
+            for axis, shift in (("H", shift_x), ("V", shift_y)):
+                position = frame.find(qn("wp:position" + axis))
+                if position.get("relativeFrom") == "page":
+                    position[0].text = str(int(position[0].text) + shift)
+            label = frame.find(qn("wp:docPr"))
+            label.set("id", str(9000 + int(label.get("id"))))
+            label.set("descr", {"image1.png": "Robert Gordon University logo",
+                                "image1.jpeg": "Informatics Institute of Technology logo"}.get(label.get("name"), "Frame"))
+        style = new.pPr.find(qn("w:pStyle"))
+        if style is None:
+            style = new.pPr._add_pStyle()
+        style.set(qn("w:val"), "Cover" + (style.get(qn("w:val")) or "Normal"))
+        end.addprevious(new)
+    new_section()
 
 
-def contents():
+def cover_styles(template):
+    """Copies the coversheet's own paragraph styles, so the report's styles do not change its layout."""
+    for name in ("Normal", "BodyText", "Title"):
+        style = copy.deepcopy(template.styles.element.xpath(f'w:style[@w:styleId="{name}"]')[0])
+        style.set(qn("w:styleId"), "Cover" + name)
+        style.attrib.pop(qn("w:default"), None)
+        style.find(qn("w:name")).set(qn("w:val"), "Cover " + name)
+        for tag in ("w:link", "w:next"):
+            for e in style.findall(qn(tag)):
+                style.remove(e)
+        based_on = style.find(qn("w:basedOn"))
+        if based_on is not None:
+            based_on.set(qn("w:val"), "CoverNormal")
+        for fonts in style.iter(qn("w:rFonts")):
+            fonts.attrib.clear()
+            for kind in ("ascii", "hAnsi", "cs"):
+                fonts.set(qn("w:" + kind), "Calibri")
+        doc.styles.element.append(style)
+
+
+def fill_in(template, label, value):
+    """Writes value after label in the coversheet, keeping the formatting of the line's last text run."""
+    p = next(p for p in template.paragraphs if p.text.strip("\t").startswith(label))
+    runs = [r for r in p.runs if r.text != "\t"]
+    for r in runs[:-1]:
+        r.text = ""
+    runs[-1].text = label + value
+    return p
+
+
+def contents(word_count_text):
     P("Contents", bold=True, size=16)
     add_field(doc.add_paragraph(), 'TOC \\o "1-2" \\h \\z \\u', "Right-click and choose Update Field to build the table of contents.")
     P("List of Figures", bold=True, size=14)
     add_field(doc.add_paragraph(), 'TOC \\h \\z \\c "Figure"', "Update field to build the list of figures.")
     P("List of Tables", bold=True, size=14)
     add_field(doc.add_paragraph(), 'TOC \\h \\z \\c "Table"', "Update field to build the list of tables.")
+    P("Word count (main text): " + word_count_text)
 
 
 def chapter_introduction():
@@ -283,7 +340,7 @@ def chapter_introduction():
       "priorities and searches for teams concurrently.")
     H2("1.3 Timeline")
     P("The project followed the seven-to-eight-week plan suggested in the brief (Table 1). The final deadline was "
-      "extended to 15 December 2026.")
+      "extended to 16 December 2026.")
     caption("Table", "Project timeline")
     table(["Phase", "Planned (brief)", "Completed", "Main outputs"], [
         ("Requirements and use cases", "Weeks 1-2", "Weeks 1-2", "Stakeholders, use case diagram and descriptions"),
@@ -585,8 +642,8 @@ def build(word_count_text="see word_count.py"):
     doc = Document()
     figure_no[0] = table_no[0] = 0
     setup_styles()
-    cover(word_count_text)
-    contents()
+    cover()
+    contents(word_count_text)
     doc.add_page_break()
     chapter_introduction()
     chapter_requirements()
@@ -616,5 +673,5 @@ if __name__ == "__main__":
     from word_count import count_words
     build()
     words = count_words(OUT)
-    build(f"{words} words")       # second pass writes the real count on the cover page
+    build(f"{words} words")       # second pass writes the real count under the contents lists
     print(f"saved {OUT}  (main text: {words} words, {figure_no[0]} figures, {table_no[0]} tables)")

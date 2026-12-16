@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Use Case Diagram" id="Use_Case_Diagram">
-    <mxGraphModel dx="950" dy="870" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="950" pageHeight="870" math="0" shadow="0">
+    <mxGraphModel dx="980" dy="870" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="870" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -47,7 +47,7 @@
           <mxGeometry x="100" y="410" width="30" height="60" as="geometry" />
         </mxCell>
         <mxCell id="coord" value="Rescue Coordinator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
-          <mxGeometry x="860" y="410" width="30" height="60" as="geometry" />
+          <mxGeometry x="890" y="410" width="30" height="60" as="geometry" />
         </mxCell>
         <mxCell id="e0" value="" style="endArrow=block;endFill=0;endSize=12;html=1;rounded=0;targetPerimeterSpacing=20;" edge="1" parent="1" source="public" target="reporter">
           <mxGeometry x="0.00" relative="1" as="geometry">
@@ -103,6 +103,7 @@
         </mxCell>
         <mxCell id="e11" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="report" target="assess">
           <mxGeometry x="0.00" relative="1" as="geometry">
+            <mxPoint x="0" y="-12" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e12" value="«include»" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="assign" target="search">

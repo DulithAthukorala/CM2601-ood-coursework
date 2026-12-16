@@ -284,7 +284,7 @@ def build():
     link(d, "ConsoleUI", "TablePrinter", "compose_nav", "t", 870, "b", 620, pts=[(870, 200), (620, 200)],
          sm="1", tm="1")
     link(d, "Menu", "TablePrinter", "nav", "t", 450, "b", 450, sm="0..*", tm="1", tside=1)
-    link(d, "Menu", "InputHelper", "nav", "l", 250, "t", 870, pts=[(355, 250), (355, 8), (870, 8)],
+    link(d, "Menu", "InputHelper", "nav", "l", 250, "l", 60, pts=[(355, 250), (355, 8), (692, 8), (692, 60)],
          sm="0..*", tm="1", sside=1, tside=1)
     generalisation_bus(d, "Menu", ["ReporterMenu", "CoordinatorMenu", "TeamMenu"], 366)
     link(d, "ConsoleUI", "ConcurrentProcessor", "nav", "r", 330, "l", 330, sm="1", tm="1")
