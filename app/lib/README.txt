@@ -1,5 +1,5 @@
 Urban Wildlife Rescue Coordination System - lib folder
-CM2601 Object Oriented Development | Author: Dulith Athukorala | RGU ID: 2522834
+CM2601 Object Oriented Development | Author: Dulith Atukorala | RGU ID: 2522834
 =====================================================================
 
 junit-platform-console-standalone-1.10.2.jar

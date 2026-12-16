@@ -1,6 +1,6 @@
 /*
  * CM2601 Object Oriented Development - Urban Wildlife Rescue Coordination System
- * Author: Dulith Athukorala | RGU ID: 2522834
+ * Author: Dulith Atukorala | RGU ID: 2522834
  * Menu for the rescue coordinator.
  */
 package rescue.ui;
@@ -23,7 +23,6 @@ import rescue.model.RescueIncident;
 import rescue.model.RescueSkill;
 import rescue.model.RescueTeam;
 import rescue.model.person.RescueCoordinator;
-import rescue.service.IncidentManager;
 import rescue.service.TeamMatch;
 
 /**
@@ -63,26 +62,24 @@ public class CoordinatorMenu extends Menu {
 
     @Override
     protected String getTitle() {
-        IncidentManager m = this.ui.getManager();
-        return "RESCUE COORDINATOR - " + this.coordinator + "   |   incidents: " + m.size() + " ("
-                + m.getPendingByPriority().size() + " pending)   teams: " + m.getTeamRegistry().size();
+        return "RESCUE COORDINATOR - " + this.coordinator;
     }
 
     @Override
     protected String[] getOptions() {
         return new String[] {
-            "View incidents (highest priority first)",
+            "View incidents",
             "View incident details",
-            "Re-assess priorities of open incidents (concurrent)",
-            "Register a rescue team",
-            "View rescue teams",
-            "Search available teams for an incident",
-            "Assign a rescue team to an incident",
-            "Auto-assign teams to all pending incidents (concurrent)",
-            "Process incoming reports file (concurrent)",
-            "Update incident status",
-            "Generate rescue report (completed and pending)",
-            "Reload data from CSV files"
+            "Re-assess priorities",
+            "Register team",
+            "View teams",
+            "Search available teams",
+            "Assign team",
+            "Auto-assign all pending",
+            "Process incoming reports",
+            "Update status",
+            "Generate report",
+            "Reload data"
         };
     }
 

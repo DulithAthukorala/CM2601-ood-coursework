@@ -1,6 +1,6 @@
 /*
  * CM2601 Object Oriented Development - Urban Wildlife Rescue Coordination System
- * Author: Dulith Athukorala | RGU ID: 2522834
+ * Author: Dulith Atukorala | RGU ID: 2522834
  * Type of location, with its environmental risk and required skill.
  */
 package rescue.model;

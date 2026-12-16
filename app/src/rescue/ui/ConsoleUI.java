@@ -1,6 +1,6 @@
 /*
  * CM2601 Object Oriented Development - Urban Wildlife Rescue Coordination System
- * Author: Dulith Athukorala | RGU ID: 2522834
+ * Author: Dulith Atukorala | RGU ID: 2522834
  * The console user interface: loads data, shows the main menu and saves data.
  */
 package rescue.ui;
@@ -55,17 +55,15 @@ public class ConsoleUI {
      * Runs the application until the user chooses Save and Exit (or the input ends).
      */
     public void start() {
-        this.printer.title("URBAN WILDLIFE RESCUE COORDINATION SYSTEM   (CM2601 - Dulith Athukorala, 2522834)");
-        this.printer.info("Choose your role from the menu. Type the number of an option and press Enter.");
         loadData();
         try {
             boolean running = true;
             while (running) {
-                this.printer.title("MAIN MENU   |   incidents: " + this.manager.size() + " ("
+                this.printer.title("URBAN WILDLIFE RESCUE   |   incidents: " + this.manager.size() + " ("
                         + this.manager.getPendingByPriority().size() + " pending)   teams: " + this.registry.size());
-                System.out.println("   1. Reporter            - report an animal in need of rescue");
-                System.out.println("   2. Rescue Coordinator  - prioritise incidents, manage and assign teams, reports");
-                System.out.println("   3. Rescue Team         - view your incidents and update their status");
+                System.out.println("   1. Reporter");
+                System.out.println("   2. Rescue Coordinator");
+                System.out.println("   3. Rescue Team");
                 System.out.println("   0. Save and exit");
                 int choice = this.input.readInt("Choose an option", 0, 3);
                 switch (choice) {
@@ -89,7 +87,6 @@ public class ConsoleUI {
     public void loadData() {
         this.manager.clear();
         this.registry.clear();
-        this.printer.info("Loading data from " + this.fileManager.getDataDir().toAbsolutePath());
         try {
             LoadResult<RescueTeam> teams = this.fileManager.loadTeams(this.registry);
             showLoadResult("Teams", teams);
@@ -105,8 +102,8 @@ public class ConsoleUI {
     }
 
     private void showLoadResult(String what, LoadResult<?> result) {
-        this.printer.success(what + ": " + result.getLoadedCount() + " loaded, "
-                + result.getRejectedCount() + " invalid row(s) skipped.");
+        String skipped = result.getRejectedCount() == 0 ? "" : ", " + result.getRejectedCount() + " skipped";
+        this.printer.success(what + ": " + result.getLoadedCount() + " loaded" + skipped);
         for (String error : result.getErrors()) {
             this.printer.warning(error);
         }

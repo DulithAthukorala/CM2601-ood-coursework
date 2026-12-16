@@ -1,6 +1,6 @@
 /*
  * CM2601 Object Oriented Development - Urban Wildlife Rescue Coordination System
- * Author: Dulith Athukorala | RGU ID: 2522834
+ * Author: Dulith Atukorala | RGU ID: 2522834
  * Life-cycle states of a rescue incident and the allowed transitions.
  */
 package rescue.model;

@@ -1,6 +1,6 @@
 /*
  * CM2601 Object Oriented Development - Urban Wildlife Rescue Coordination System
- * Author: Dulith Athukorala | RGU ID: 2522834
+ * Author: Dulith Atukorala | RGU ID: 2522834
  * A bird (e.g. pigeon, gull, swan).
  */
 package rescue.model.animal;

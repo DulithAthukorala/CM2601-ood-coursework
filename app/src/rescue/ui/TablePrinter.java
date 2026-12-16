@@ -1,6 +1,6 @@
 /*
  * CM2601 Object Oriented Development - Urban Wildlife Rescue Coordination System
- * Author: Dulith Athukorala | RGU ID: 2522834
+ * Author: Dulith Atukorala | RGU ID: 2522834
  * Prints incidents, teams and results as formatted console tables.
  */
 package rescue.ui;
@@ -35,13 +35,12 @@ public class TablePrinter {
     }
 
     /**
-     * Prints a boxed screen title.
+     * Prints an underlined screen title.
      */
     public void title(String text) {
         this.out.println();
-        this.out.println("=".repeat(WIDTH));
         this.out.println("  " + text);
-        this.out.println("=".repeat(WIDTH));
+        this.out.println("  " + "-".repeat(text.length()));
     }
 
     public void info(String text) {

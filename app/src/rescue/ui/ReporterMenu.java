@@ -1,6 +1,6 @@
 /*
  * CM2601 Object Oriented Development - Urban Wildlife Rescue Coordination System
- * Author: Dulith Athukorala | RGU ID: 2522834
+ * Author: Dulith Atukorala | RGU ID: 2522834
  * Menu for members of the public and staff who report incidents.
  */
 package rescue.ui;
@@ -27,12 +27,12 @@ public class ReporterMenu extends Menu {
 
     @Override
     protected String getTitle() {
-        return "REPORTER - report an injured, trapped, displaced or abandoned animal";
+        return "REPORTER";
     }
 
     @Override
     protected String[] getOptions() {
-        return new String[] {"Report a new incident"};
+        return new String[] {"Report incident"};
     }
 
     @Override

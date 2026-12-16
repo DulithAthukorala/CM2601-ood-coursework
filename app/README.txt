@@ -1,6 +1,6 @@
 Urban Wildlife Rescue Coordination System
 CM2601 Object Oriented Development - Individual Coursework
-Author: Dulith Athukorala | RGU ID: 2522834
+Author: Dulith Atukorala | RGU ID: 2522834
 =====================================================================
 
 REQUIREMENTS

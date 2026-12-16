@@ -1,5 +1,5 @@
 Urban Wildlife Rescue Coordination System - data folder
-CM2601 Object Oriented Development | Author: Dulith Athukorala | RGU ID: 2522834
+CM2601 Object Oriented Development | Author: Dulith Atukorala | RGU ID: 2522834
 =====================================================================
 
 The application loads these CSV files at start-up and saves them after every change.

@@ -1,5 +1,5 @@
 @echo off
-REM CM2601 Urban Wildlife Rescue Coordination System - Dulith Athukorala (RGU ID 2522834)
+REM CM2601 Urban Wildlife Rescue Coordination System - Dulith Atukorala (RGU ID 2522834)
 REM Compiles the application and the JUnit 5 tests, then runs every test.
 setlocal enabledelayedexpansion
 cd /d "%~dp0"

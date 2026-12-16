@@ -1,5 +1,5 @@
 #!/bin/sh
-# CM2601 Urban Wildlife Rescue Coordination System - Dulith Athukorala (RGU ID 2522834)
+# CM2601 Urban Wildlife Rescue Coordination System - Dulith Atukorala (RGU ID 2522834)
 # Compiles the application and the JUnit 5 tests, then runs every test.
 cd "$(dirname "$0")" || exit 1
 JUNIT=lib/junit-platform-console-standalone-1.10.2.jar

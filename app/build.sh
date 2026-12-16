@@ -1,5 +1,5 @@
 #!/bin/sh
-# CM2601 Urban Wildlife Rescue Coordination System - Dulith Athukorala (RGU ID 2522834)
+# CM2601 Urban Wildlife Rescue Coordination System - Dulith Atukorala (RGU ID 2522834)
 # Compiles all main source files into the "out" folder. Requires JDK 17 or newer.
 cd "$(dirname "$0")" || exit 1
 rm -rf out
