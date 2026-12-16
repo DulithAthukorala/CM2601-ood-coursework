@@ -539,6 +539,14 @@ def appendix_version_control():
         p = doc.add_paragraph()
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p.add_run().add_picture(os.path.join(ROOT, "report", "git_log", f"gitlog_{n}.png"), width=Cm(16.5))
+    P("The repository is on GitHub at https://github.com/DulithAthukorala/CM2601-ood-coursework. Screenshots 4 to 6 "
+      "show its commit history, newest first. It was pushed to GitHub on 16 December 2026.")
+    for n, label in enumerate(["latest commits", "earlier commits", "first commits"], 1):
+        p = P(f"Screenshot {n + 3} - GitHub, {label}", bold=True, size=10)
+        p.paragraph_format.keep_with_next = True
+        p = doc.add_paragraph()
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.add_run().add_picture(os.path.join(ROOT, "report", "git_log", f"github_{n}.png"), width=Cm(14))
     P("Text copy of the commit log at the time this report was generated:", bold=True)
     try:
         log = subprocess.run(["git", "log", "--reverse", "--date=format:%Y-%m-%d %H:%M",
